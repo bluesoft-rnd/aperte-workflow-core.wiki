@@ -1,7 +1,10 @@
-Like in most of BPM solutions, business process in Aperte Workflow is composed out of states and transitions between them. Aperte Workflow builds on this stable foundation while also extending it with 3rd party solutions like Vaadin or Liferay. This tutorial should show You how to create a simple process with both human and automated task and then deploy it on existing Aperte Workflow installation. 
+Like in most of the BPM solutions, business process in Aperte Workflow is composed out of states and transitions between them. Aperte Workflow is built on this stable foundation while also extending it with features provided by 3rd party frameworks like Vaadin or Liferay. 
+
+This tutorial will show you how to create a simple process with both human and automated tasks and then deploy it onto existing Aperte Workflow installation. 
 
 === Create new Maven project ===
-Because Your process will be distributed as OSGI enabled bundle You won't be able to run it directly from the IDE. That's why it's convenient to set up the project with automatic build system. 
+
+Because your process will be distributed as an OSGi bundle, you won't be able to run it directly from the IDE. That's why it's convenient to set up the project with automatic build system. 
 
 # Select ''New > Other ...'', pick ''Maven Project'' and press Next
 # Currently there are no predefined archetypes for Aperte Workflow bundles so check ''Create Simple Project (skip archetype selection)'' and press Next.
@@ -10,7 +13,8 @@ Because Your process will be distributed as OSGI enabled bundle You won't be abl
 # Open the pom.xml file and add configuration for maven-bundle-plugin as shown below <img src="http://i41.tinypic.com/2rc49j8.png"/>
 
 === Create process definition ===
-Although jPDL can be written by hand here we are going to use Eclipse and jBMN GPD plugin. This approach does not require knowledge of jPDL syntax and is pretty straightforward.
+
+Although jPDL can be written by hand, here we are going to use Eclipse IDE with jBPMv4 GPD plugin. This approach does not require knowledge of jPDL syntax and is pretty straightforward.
 
 # Create new package '''org.aperteworkflow.tutorial.process''' under '''main/resources''' source folder
 # Select ''New > Other ...'', pick ''jBPM4 Process Definition'' from the list and press Next
@@ -25,8 +29,8 @@ Although jPDL can be written by hand here we are going to use Eclipse and jBMN G
 
 === Create queue configuration ===
 
-
 === Create task configuration ===
+
 # Create new processtool-config.xml file under the '''org.aperteworkflow.tutorial.process''' package 
 # Create new state definition with name '''ENTER_DATA'''
 ## Define new '''action''' 
