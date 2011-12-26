@@ -23,7 +23,7 @@ This approach assumes You have previously installed and configured Liferay Porta
 
 ==== Step by step instructions =====
 
-# Update the Vaadin widgetset and library version inside your Liferay installation to 6.7.3
+# [[Updating Vaadin inside Liferay|Update Vaadin version inside your Liferay]] installation
 # Create directory osgi-plugins in ${liferay.home}
 # Make sure nothing runs on port 8080 on Your machine
 # Make sure that there is a JDBC DataSource defined by the JNDI name **jdbc/aperte-workflow-ds**. 
