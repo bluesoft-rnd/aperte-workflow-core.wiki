@@ -16,7 +16,7 @@ For convenience main Liferay Portal webapp directory is referred below as '''$LI
 * Extract '''Vaadin 6 Liferay update package''' and copy the content into '''$LIFERAY_WEBAPP/html/VAADIN''' overwriting all occurring file conflicts. This updates the widgetset.
 * If one is using custom addons it may be required to rebuild the widgetset localy. This however is not in scope of this tutorial.
 
-==== Verifing Vaadin version= ===
+==== Verifing Vaadin version ====
 
 Vaadin version may be verified with handy tool, [https://vaadin.com/directory#addon/vaadin-control-panel-for-liferay Vaadin Control Panel for Liferay].
 
