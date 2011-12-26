@@ -16,11 +16,11 @@ Because your process will be distributed as an OSGi bundle, you won't be able to
 
 Although jPDL can be written by hand, here we are going to use Eclipse IDE with jBPMv4 GPD plugin. This approach does not require knowledge of jPDL syntax and is pretty straightforward.
 
-# Create new package '''org.aperteworkflow.tutorial.process''' under '''main/resources''' source folder
-# Select ''New > Other ...'', pick ''jBPM4 Process Definition'' from the list and press Next
+# Create new package '''org.aperteworkflow.tutorial.process''' under '''src/main/resources''' source folder.
+# Select ''New > Other ...'', pick ''jBPM4 Process Definition'' from the list and press Next.
 # Name the file '''processdefinition.jpdl.xml''' and press Finish.
 # Open the file '''processdefinition.jpdl.xml''' by double clicking it. That should open a new, empty jBPM jPDL4 Editor tab: <img src="http://i39.tinypic.com/2rpqvqo.png"/>
-# Select '''Start''' block from Components palette and add it to the diagram
+# Select '''Start''' block from Components palette and add it to the diagram.
 # Now select '''Task''' block and add it to the diagram. Rename it to ENTER_DATA.
 # Repeat previous step with another '''Task''' block, this time renaming it to REVIEW_DATA. 
 # Select '''End''' symbol and add it to the diagram. 
