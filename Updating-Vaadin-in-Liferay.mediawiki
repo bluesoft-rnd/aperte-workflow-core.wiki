@@ -10,8 +10,8 @@ For convenience main Liferay Portal webapp directory is referred below as '''$LI
 * Download '''Vaadin 6 Jar-only for all platforms''' and '''Vaadin 6 Liferay update package''' jars
 * Delete '''$LIFERAY_WEBAPP/WEB-INF/lib/vaadin.jar''' inside Liferay Portal webapp
 * Move and rename '''Vaadin 6 Jar-only for all platforms''' jar to '''$LIFERAY_WEBAPP/WEB-INF/lib/vaadin.jar'''. This updates the library.
-* Extract '''Vaadin 6 Liferay update package''' and copy the content into $LIFERAY_WEBAPP/html/VAADIN overwriting all occurring file conflicts. This updates the widgetset.
-* If one is using custom addons it may be required to rebuild the widgetset localy. This however is not in scope of this page.
+* Extract '''Vaadin 6 Liferay update package''' and copy the content into '''$LIFERAY_WEBAPP/html/VAADIN''' overwriting all occurring file conflicts. This updates the widgetset.
+* If one is using custom addons it may be required to rebuild the widgetset localy. This however is not in scope of this tutorial.
 
 === Verifing Vaadin version ===
 Vaadin version may be verified with handy tool, [https://vaadin.com/directory#addon/vaadin-control-panel-for-liferay Vaadin Control Panel for Liferay].
