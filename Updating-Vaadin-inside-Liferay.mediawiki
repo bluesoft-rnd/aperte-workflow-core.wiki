@@ -1,4 +1,6 @@
-This page sums up necessary steps one must perform to update Vaadin library inside existing Liferay Portal installation. Aperte Workflow requires Vaadin 6.7.0 or newer. 
+This page sums up necessary steps one must perform to update Vaadin library and widgetset inside existing Liferay Portal installation. 
+
+Aperte Workflow requires Vaadin '''6.7.0''' or newer. 
 
 Vaadin, being a very active project, releases new versions quite often. Most of the time security patches, bug fixes and optimizations are important and useful. However Liferay 6.0.6 ships with outdated version of Vaadin, so one should expect that some portlets are going to be broken after a major upgrade e.g. default Liferay Mail (Vaadin) portlet.
 
