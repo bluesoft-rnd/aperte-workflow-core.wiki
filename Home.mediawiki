@@ -14,3 +14,6 @@
 * [[Setting up development environment with IntelliJ]]
 * [[Creating simple process]]
 * [[Creating simple widgets]]
+
+== Other ==
+* [[Updating Vaadin inside Liferay]]
