@@ -15,5 +15,17 @@
 * [[Creating simple process]]
 * [[Creating simple widgets]]
 
+== Plugins ==
+* [[Base widgets plugin]]
+* [[BPM Notifications plugin]]
+* [[CMIS widget plugin]]
+* [[Drools Step plugin]]
+* [[E-Mail capture plugin]]
+* [[Files capture plugin]]
+* [[Mule ESB plugin]]
+* [[Process Deadlines plugin]]
+* [[Report step plugin]]
+* [[User data widget plugin]]
+
 == Other ==
 * [[Updating Vaadin inside Liferay]]
