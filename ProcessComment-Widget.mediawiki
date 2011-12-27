@@ -1,0 +1,15 @@
+This widget allows user to submit their comments to pending BPM processes. Comments editor supports advanced formatting with [https://vaadin.com/api/com/vaadin/ui/RichTextArea.html com.vaadin.ui.RichTextArea]. 
+
+=== Configurable parameters ===
+
+====== table ======
+
+If set to '''true''' the content will be displayed using [https://vaadin.com/api/com/vaadin/ui/RichTextArea.htm com.vaadin.ui.Table] and the comment text will be visible after clicking on entries. Otherwise multiple [https://vaadin.com/api/com/vaadin/ui/Label.htm com.vaadin.ui.Label] will be used to display everything at once. Default value is '''false'''.
+
+====== mustAddComment ======
+
+If set to '''true''' user must enter the comment in the current process step. Default value is '''false'''. 
+
+=== Screenshot ===
+
+<img src="http://i44.tinypic.com/zpu2r.png"/>
