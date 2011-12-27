@@ -11,7 +11,7 @@ The Mule plugin allows other plugins to:
 
 === Example usage ===
 
-Sample usage scenario, summing up integraion between Aperte Workflow and Twitter service via Mule ESB can be found on our
+Sample usage scenario, explaining integraion between Aperte Workflow and Twitter Web Service via Mule ESB can be found on our
 [https://awdemo.bluesoft.net.pl/web/guest/mule-integration demo page].
 
 === Further lecture ===
