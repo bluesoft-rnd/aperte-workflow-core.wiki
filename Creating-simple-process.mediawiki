@@ -8,15 +8,14 @@ Because your process will be distributed as an OSGi bundle, you won't be able to
 
 # Select ''New > Other ...'', pick ''Maven Project'' and press Next
 # Currently there are no predefined archetypes for Aperte Workflow bundles so check ''Create Simple Project (skip archetype selection)'' and press Next.
-# Enter artifact properties: groupId '''org.aperteworkflow''', artifactId '''tutorial-process''', version '''0.1''' and press Finish.<img src="http://i42.tinypic.com/1giyxg.png" /> 
-# Add new package '''org.aperteworkflow.tutorial.process''' inside src/main/resource
-# Open the pom.xml file and add configuration for maven-bundle-plugin as shown below <img src="http://i41.tinypic.com/2rc49j8.png"/>
+# Enter artifact properties: groupId '''org.aperteworkflow''', artifactId '''tutorial-process''', version '''0.1''' and press Finish.<br/><img src="http://i42.tinypic.com/1giyxg.png" /> 
+# Create new package '''org.aperteworkflow.tutorial.process''' inside '''src/main/resources''' source folder.
+# Open the pom.xml file and add configuration for maven-bundle-plugin. The configuration is shown here [[http://gist.github.com/1523123]]
 
 === Create process definition ===
 
 Although jPDL can be written by hand, here we are going to use Eclipse IDE with jBPMv4 GPD plugin. This approach does not require knowledge of jPDL syntax and is pretty straightforward.
 
-# Create new package '''org.aperteworkflow.tutorial.process''' under '''src/main/resources''' source folder.
 # Select ''New > Other ...'', pick ''jBPM4 Process Definition'' from the list and press Next.
 # Name the file '''processdefinition.jpdl.xml''' and press Finish.
 # Open the file '''processdefinition.jpdl.xml''' by double clicking it. That should open a new, empty jBPM jPDL4 Editor tab: <img src="http://i39.tinypic.com/2rpqvqo.png"/>
@@ -25,16 +24,25 @@ Although jPDL can be written by hand, here we are going to use Eclipse IDE with 
 # Repeat previous step with another '''Task''' block, this time renaming it to REVIEW_DATA. 
 # Select '''End''' symbol and add it to the diagram. 
 # Connect all the previously used blocks with transitions. The result should look like that: <br/><img src="http://i39.tinypic.com/35chnpc.jpg"/>
-# Change the process name to '''tutorial-process''' <br/><img src="http://i40.tinypic.com/1628byw.jpg"/>
+# Change the process name to '''tutorialprocess''' <br/><img src="http://i40.tinypic.com/1628byw.jpg"/>
+# Switch to source view
+# In the task with '''name="ENTER_DATA"''' specify new asignee attribute <br/><code>assignee="#{initiator}"</code>
+# Create new swimline element for the '''REQUEST_QUEUE''' queue <br/><code><swimlane candidate-groups="REQUEST_QUEUE" name="REVIEW"/></code>
 
 === Create queue configuration ===
 
+This tutorial process demonstrates basic use of task queues. One queue with the name REQUEST_QUEUE will be used.
+
+# Create new '''queues-config.xml''' file under the '''org.aperteworkflow.tutorial.process''' package. 
+# Choose the parent folder '''src/main/resources/org/aperteworkflow/tutorial/process''' and name the file '''queues-config.xml''' and press Finish.
+# Open the file queues-config.xml by double clicking it.
+# Create one queue definition with the name '''REQUEST_QUEUE'''. The configuration is shown here [[https://gist.github.com/1523657]]
+
 === Create task configuration ===
 
-# Create new processtool-config.xml file under the '''org.aperteworkflow.tutorial.process''' package 
-# Create new state definition with name '''ENTER_DATA'''
-## Define new '''action''' 
-## Define which '''widgets''' will be used to render the interface
-# Create new state definition with name '''CONFIRM_DATA'''
-## Define new '''action''' 
-## Define which '''widgets''' will be used to render the interface
+# Create new '''processtool-config.xml''' file under the '''org.aperteworkflow.tutorial.process''' package.
+# Create new root element '''config.ProcessDefinitionConfig''' and supply arguments to match the process name provided in jPDL file. Entire configuration is shown here [[https://gist.github.com/1523724]].
+# Create new state definition with name '''ENTER_DATA'''. As one may guess, it's name matches the name of the task. Basic structure is shown here [[https://gist.github.com/1523716]]. 
+# Define new '''action''' 
+# Define which '''widgets''' will be used to render the interface
+# Entire step configuration is shown here [[https://gist.github.com/1523701]]
