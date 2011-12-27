@@ -7,12 +7,15 @@ Base widgets plugin provides the basic set of widgets that can be reused or exte
 
 ==== LocaleCaptureWidget ====
 
-==== PanelWidget (CaptionPanel) ====
-
-
 ==== ProcessCommentsWidget ====
+Allows user to submit comments to pending BPM processes. Comments editor supports advanced formatting with [https://vaadin.com/api/com/vaadin/ui/RichTextArea.html com.vaadin.ui.RichTextArea].
 
-==== ProcessDataBlockWidget ====
+<img src="http://i44.tinypic.com/zpu2r.png"/>
+
+==== ProcessData (ProcessDataBlockWidget) ====
+Allows user to submit or edit process values by hand.
+
+<img src="http://i41.tinypic.com/2mcyrlk.png"/>
 
 ==== ProcessHistoryWidget ====
 Displayes process history entries stored inside ''pt_process_instance_log'' table.
