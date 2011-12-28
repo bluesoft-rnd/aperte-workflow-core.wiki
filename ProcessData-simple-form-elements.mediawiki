@@ -1,16 +1,20 @@
 Simple form elements are used to render one particular form component e.g. input or checkbox field. They provide no means to to influence their relative positions, so [[ProcessData Container Form Elements|container form elements]] should be used for this task.
 
+
 === Common attributes ===
 
 There are no additional attributes common only to simple form elements.
 
+
 === List of elements ===
+
 
 ====== checkbox ======
 Form element used to display a simple two-state switch. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/CheckBox.html CheckBox] component. 
 
 ; attributes
 * '''defaultSelect''' - optional, boolean value. If set to true the check box will be selected upon first display of element.
+
 
 ====== date ====== 
 Form element used to display and edit date and time value. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/DateField.html DateField] component. By default this field is set to [https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY day resolution].
@@ -22,22 +26,69 @@ Form element used to display and edit date and time value. It's based on Vaadin 
 * '''showMinutes''' - optional, boolean value. If set to true the date field [https://vaadin.com/api/com/vaadin/ui/DateField.html#setResolution%28int%29 resolution] will be set to [https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_MIN minute resolution].
 * '''required''' - optional, boolean value. If set to true the user will be required to enter a valid date.
 
+
 ====== input ======
-Form element used to enter short text from keyboard. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/TextField.html TextField].
+Form element used to enter short text from keyboard. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/TextField.html TextField] component.
 
 ; attributes
 * '''secret''' - optional, boolean value. If set to true the element will be created using [https://vaadin.com/api/com/vaadin/ui/PasswordField.html PasswordField], making it suitable for confidential data.
-* '''maxLength''' - optional, integer value. Allows to limit the maximum number of characters user can type into the field.
-* '''regexp''' - required if errorKey attribute was used, string value. It's value will be used to compile regular expression and perform check on user input. 
+* '''maxLength''' - optional, integer value. Allows to limit the maximum number of characters user can type into the element.
+* '''regexp''' - required if errorKey attribute was used, string value. It's value will be used to compile regular expression and perform check on user input. XML special characters are unescaped.
 * '''prompt''' - optional, string value. Allows to display textual prompt when the field would otherwise be empty, to prompt the user for input.
 * '''errorKey''' - required if regexp attribute was used, string value. It's value will be used to show error notification if regular expression in regexp attribute is not matching user input.
 * '''baseText''' - optional, string value. Allows to set default value of field, shown upon first display of element.
-* '''requrired''' - optional, boolean value. If set to true the user will be required to enter a valid text.
+* '''requrired''' - optional, boolean value. If set to true the user will be required to enter text.
 
 
-label
-link
-script
-select
-text
-upload
+====== label ======
+Form element used to display non-editable text. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/Label.html Label] component.
+
+; attributes
+* '''mode''' - optional, integer value. Used to switch Label [https://vaadin.com/api/com/vaadin/ui/Label.html#setContentMode%28int%29 content mode].
+* '''text''' - required, string value. The text of the label. XML special characters are unescaped.
+
+
+====== link ======
+Form element used to display simple textual link to other resource. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/Link.html Link] component.
+
+; attributes
+* '''url''' - required, string value. Target location of the link in URL format.
+
+
+====== script ======
+Form element used to embed scripting into the page. 
+
+; attributes
+* '''lang''' - optional, string value. 
+* '''script''' - optional, string value.
+
+
+====== select ======
+Form element used to select a single item out of predefined set of items. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/Select.html Select] component.
+
+; attributes
+* '''values''' - list of items form elements.
+* '''script''' - not supported yet
+* '''defaultSelect''' - optional, integer value. If set its value will be used as index inside values list to select the field default value.
+* '''required''' - optional, boolean value. If set to true the user will be required to make a valid selection.
+
+
+====== item ======
+Single item inside select form element values list.  
+
+; attributes
+* '''key''' - required, string value. 
+* '''value''' - required, string value.
+
+
+====== text ======
+Form element used to enter multi-line text from keyboard.
+
+* '''rich''' - optional, boolean value. If set to true element is going to be constructed with [https://vaadin.com/api/com/vaadin/ui/RichTextArea.html RichTextArea] and support rich text editing.
+* '''limit''' - optional, integer value. Allows to limit the maximum number of characters user can type into the element.
+* '''visibleLines''' - optinal, integer value. Allows to limit the number of text area rows.
+* '''required''' - optional, boolean value. If set to true the user will be required to enter text.
+
+
+====== upload ======
+Form element used to handle file uploading. This element is constructed with [[File Upload widget]].
