@@ -1,0 +1,17 @@
+Displays process history entries stored inside ''pt_process_instance_log'' table.
+
+=== Configurable parameters ===
+
+====== caption ======
+
+Allows to set the widget caption text.
+
+
+====== table ======
+
+If set to '''true''' the content will be displayed using Vaadin [https://vaadin.com/api/com/vaadin/ui/Table.htm Table]. Otherwise multiple [https://vaadin.com/api/com/vaadin/ui/Label.htm com.vaadin.ui.Label] will be used. Default value is '''false'''.
+
+
+=== Screenshot ===
+
+<img src="http://i41.tinypic.com/261gi0h.png"/>
