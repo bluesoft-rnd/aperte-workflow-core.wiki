@@ -5,7 +5,6 @@ Base widgets plugin provides the basic set of widgets that can be reused or exte
 * [[LocaleCapture Widget]]
 * [[ProcessComment Widget]]
 * [[ProcessData Widget]]
-* [[ProcessData Widget]]
 * [[ProcessHistory Widget]]
 * [[TabSheet Widget]]
 * [[VerticalLayout Widget]]
