@@ -29,41 +29,11 @@ Contains XML definition of form elements that will be used to render the Process
 
 === Available form elements ===
 
-; Simple elements
-checkbox 
-date 
-form 
-input 
-label
-link
-script
-select
-text
-upload
+===== Simple form elements =====
+See dedicated page [[ProcessData Simple Form Elements]].
 
-; Container elements
-Each container element supports additional attributes.
-* '''widgets''' - list of form elements that are contained by this container. Any other form element can be used here, regardless of their nature or nesting.
-* '''spacing''' - boolean value, if true container will provide [https://vaadin.com/api/com/vaadin/ui/Layout.SpacingHandler.html#setSpacing%28boolean%29 additional spacing] between children elements.
-
-====== align ======
-Form element allowing to explicitly define alignment of its children elements. Its usage is constrained by the outer container. The outer container must implement [https://vaadin.com/api/com/vaadin/ui/Layout.AlignmentHandler.html Layout.AlignmentHandler] interface, otherwise this element will have no visible effect. 
-
-; attributes 
-* '''pos''' - required, string value representing alignment. Possible values: left-top, left-middle, left-bottom, center-top, center-middle, center-bottom, right-top, right-middle, right-bottom. 
-
-==== grid ====
-Form element used for grouping other elements into grid structure with defined number of rows and columns. 
-
-; attributes
-* '''rows''' - required, integer value representing the number of rows inside the grid
-* '''cols''' - optional, integer value representing the number of columns inside the grid
-
-==== horizontal layout ===
-Form element used for grouping other elements into horizontal structure.
-
-==== vertical layout ====
-Form element used for grouping other elements into vertical structure.
+===== Container form elements =====
+See dedicated page [[ProcessData Container Form Elements]].
 
 
 === Screenshot ===
