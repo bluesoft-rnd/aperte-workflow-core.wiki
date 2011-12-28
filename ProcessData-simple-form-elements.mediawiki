@@ -1,0 +1,32 @@
+Simple form elements are used to render one particular form component e.g. input or checkbox field. They provide no means to to influence their relative positions, so [[container form elements|ProcessData Container Form Elements]] should be used for this task.
+
+=== Common attributes ===
+
+There are no additional attributes common only to simple form elements.
+
+=== List of elements ===
+
+====== checkbox ======
+Form element used to display a simple two-state switch. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/CheckBox.html CheckBox] component. 
+
+; attributes
+* '''defaultSelect''' - optional, boolean value. If set to true the check box will be selected upon first display of element.
+
+====== date ====== 
+Form element used to display and edit date and time value. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/DateField.html DateField] component. By default this field is set to [https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY day resolution].
+
+; attributes
+* '''format''' - required, string value. The [https://vaadin.com/api/com/vaadin/ui/DateField.html#setDateFormat%28java.lang.String%29 format] of the date field.
+* '''not-before''' - optional, string value. Constrains the date field to accept only dates that are after not-before date. The date format should match format attribute. One can use ''current'' string literal to use current date. 
+* '''not-after''' - optional, string value. Constrains the date field to accept only dates that are before not-after date. The date format should match format attribute. One can use ''current'' string literal to use current date. 
+* '''showMinutes''' - optional, boolean value. If set to true the date field [https://vaadin.com/api/com/vaadin/ui/DateField.html#setResolution%28int%29 resolution] will be set to [https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_MIN minute resolution].
+* '''required''' - optional, boolean value. If set to true the user will be required to enter a valid date.
+
+form 
+input 
+label
+link
+script
+select
+text
+upload
