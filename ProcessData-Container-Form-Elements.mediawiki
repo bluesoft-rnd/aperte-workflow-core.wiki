@@ -21,10 +21,14 @@ Form element used for grouping other elements into grid structure with defined n
 * '''rows''' - required, integer value representing the number of rows inside the grid
 * '''cols''' - optional, integer value representing the number of columns inside the grid
 
-====== horizontal layout ======
-Form element used for grouping other elements into horizontal structure.
-The element has no additional attributes.
+====== form ======
+Form element used for grouping other elements into [https://vaadin.com/api/com/vaadin/ui/FormLayout.html FormLayout].
+<br/><br/>The element has no additional attributes.
 
-====== vertical layout ======
-Form element used for grouping other elements into vertical structure. 
-The element has no additional attributes.
+====== hl (horizontal layout) ======
+Form element used for grouping other elements into horizontal structure.
+<br/><br/>The element has no additional attributes.
+
+====== vl (vertical layout) ======
+Form element used for grouping other elements into vertical structure.
+<br/><br/>The element has no additional attributes.
