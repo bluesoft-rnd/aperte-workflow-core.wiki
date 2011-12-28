@@ -18,7 +18,7 @@ As the example of [[Mule Plugin|https://github.com/bluesoft-rnd/aperte-workflow-
 Complete process definition (for jBPM4 Aperte Workflow package) consists of multiple files:
 * processdefinition.jpdl.xml - formal definition in jPDL language, '''mandatory'''
 * processtool-config.xml - mapping between jPDL steps and Aperte Workspace user interface configuration, '''mandatory''' 
-* queues-config.xml - definition of task queues/groups in the process, optional
+* queues-config.xml - definition of task queues/groups in the process, '''mandatory'''
 * processdefinition.png - image showing process flow, optional
 * processdefinition-logo.png - small process logo displayed inside Activities Portlet, optional
 
