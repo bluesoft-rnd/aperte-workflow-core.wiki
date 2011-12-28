@@ -5,21 +5,65 @@ Allows user to submit new or edit existing process values by hand.
 
 ====== widgetsDefinition ======
 
-Contains XML definition of form elements that will be used to render the ProcessData input fields. 
+Contains XML definition of form elements that will be used to render the ProcessData input fields. Each form element can have following '''optional''' properties.
 
-Each form element can contain following '''optional''' properties:
-* attributeClass - string value, full name of class that stores process attribute
-* bind - string value that represents process property name.
-* caption - string value that will be used as [https://vaadin.com/api/com/vaadin/ui/Component.html#setCaption%28java.lang.String%29 component caption].
-* dict  - string value that represents the dictionaryId for the process dictionary. 
-* fullSize - boolean value, if true the component size will be changed to [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setSizeFull%28%29 100% x 100%].
-* height - string value that will be used as [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setHeight%28java.lang.String%29 component height].
-* provider - string value that represents the providerId for the process dictionary
-* readonly - boolean value, if true the component will be displayed as [https://vaadin.com/api/com/vaadin/ui/Component.html#setReadOnly%28boolean%29 read only].
-* style - string value that will be added as [https://vaadin.com/api/com/vaadin/ui/Component.html#setReadOnly%28boolean%29 component style name] that will be rendered as HTML class name. 
-* undefinedSize - boolean value, if true any size settings on the component are going to be [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setSizeUndefined%28%29 cleared]. 
-* width - string value that will be used as [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setWidth%28java.lang.String%29 component width].
+; workflow
+* '''attributeClass''' - string value, full name of class that stores process attribute.
+* '''bind''' - string value that represents process property name.
 
+; dictionary
+* '''dict'''  - string value that represents the dictionaryId for the process dictionary. 
+* '''provider''' - string value that represents the providerId for the process dictionary.
+
+; ui
+* '''caption''' - string value that will be used as [https://vaadin.com/api/com/vaadin/ui/Component.html#setCaption%28java.lang.String%29 component caption].
+* '''readonly''' - boolean value, if true the component will be displayed as [https://vaadin.com/api/com/vaadin/ui/Component.html#setReadOnly%28boolean%29 read only].
+* '''style''' - string value that will be added as [https://vaadin.com/api/com/vaadin/ui/Component.html#setReadOnly%28boolean%29 component style name] that will be rendered as HTML class name. 
+
+; size
+* '''fullSize''' - boolean value, if true the component size will be changed to [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setSizeFull%28%29 100% x 100%].
+* '''height''' - string value that will be used as [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setHeight%28java.lang.String%29 component height].
+* '''undefinedSize''' - boolean value, if true any size settings on the component are going to be [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setSizeUndefined%28%29 cleared]. 
+* '''width''' - string value that will be used as [https://vaadin.com/api/com/vaadin/terminal/Sizeable.html#setWidth%28java.lang.String%29 component width].
+
+
+=== Available form elements ===
+
+; Simple elements
+checkbox 
+date 
+form 
+input 
+label
+link
+script
+select
+text
+upload
+
+; Container elements
+Each container element supports additional attributes.
+* '''widgets''' - list of form elements that are contained by this container. Any other form element can be used here, regardless of their nature or nesting.
+* '''spacing''' - boolean value, if true container will provide [https://vaadin.com/api/com/vaadin/ui/Layout.SpacingHandler.html#setSpacing%28boolean%29 additional spacing] between children elements.
+
+====== align ======
+Form element allowing to explicitly define alignment of its children elements. Its usage is constrained by the outer container. The outer container must implement [https://vaadin.com/api/com/vaadin/ui/Layout.AlignmentHandler.html Layout.AlignmentHandler] interface, otherwise this element will have no visible effect. 
+
+; attributes 
+* '''pos''' - required, string value representing alignment. Possible values: left-top, left-middle, left-bottom, center-top, center-middle, center-bottom, right-top, right-middle, right-bottom. 
+
+==== grid ====
+Form element used for grouping other elements into grid structure with defined number of rows and columns. 
+
+; attributes
+* '''rows''' - required, integer value representing the number of rows inside the grid
+* '''cols''' - optional, integer value representing the number of columns inside the grid
+
+==== horizontal layout ===
+Form element used for grouping other elements into horizontal structure.
+
+==== vertical layout ====
+Form element used for grouping other elements into vertical structure.
 
 
 === Screenshot ===
