@@ -1,4 +1,4 @@
-Simple form elements are used to render one particular form component e.g. input or checkbox field. They provide no means to to influence their relative positions, so [[container form elements|ProcessData Container Form Elements]] should be used for this task.
+Simple form elements are used to render one particular form component e.g. input or checkbox field. They provide no means to to influence their relative positions, so [[ProcessData Container Form Elements|container form elements]] should be used for this task.
 
 === Common attributes ===
 
@@ -22,8 +22,19 @@ Form element used to display and edit date and time value. It's based on Vaadin 
 * '''showMinutes''' - optional, boolean value. If set to true the date field [https://vaadin.com/api/com/vaadin/ui/DateField.html#setResolution%28int%29 resolution] will be set to [https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_MIN minute resolution].
 * '''required''' - optional, boolean value. If set to true the user will be required to enter a valid date.
 
-form 
-input 
+====== input ======
+Form element used to enter short text from keyboard. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/TextField.html TextField].
+
+; attributes
+* '''secret''' - optional, boolean value. If set to true the element will be created using [https://vaadin.com/api/com/vaadin/ui/PasswordField.html PasswordField], making it suitable for confidential data.
+* '''maxLength''' - optional, integer value. Allows to limit the maximum number of characters user can type into the field.
+* '''regexp''' - required if errorKey attribute was used, string value. It's value will be used to compile regular expression and perform check on user input. 
+* '''prompt''' - optional, string value. Allows to display textual prompt when the field would otherwise be empty, to prompt the user for input.
+* '''errorKey''' - required if regexp attribute was used, string value. It's value will be used to show error notification if regular expression in regexp attribute is not matching user input.
+* '''baseText''' - optional, string value. Allows to set default value of field, shown upon first display of element.
+* '''requrired''' - optional, boolean value. If set to true the user will be required to enter a valid text.
+
+
 label
 link
 script
