@@ -1,7 +1,7 @@
-Container form elements are used to group other form elements into organized structures. Each of provided container elements is based on concrete implementation of Vaadin [https://vaadin.com/api/com/vaadin/ui/ComponentContainer.html ComponentContainer] interface.
+Container form elements are part of [[ProcessData widget]] used to group other form elements into more organized aggregations. Usually each of provided container elements is based on one of concrete implementation of Vaadin [https://vaadin.com/api/com/vaadin/ui/ComponentContainer.html ComponentContainer] interface.
 
 === Common attributes ===
-All container form elements support two common attributes.
+All container form elements support two additional common attributes.
 
 * '''widgets''' - list of form elements that are contained by this container. Any other form element can be used here, regardless of their nature or nesting.
 * '''spacing''' - boolean value, if true container will provide [https://vaadin.com/api/com/vaadin/ui/Layout.SpacingHandler.html#setSpacing%28boolean%29 additional spacing] between children elements.
