@@ -3,7 +3,7 @@ Simple form elements are part of [[ProcessData widget]] used to render one parti
 
 === Common attributes ===
 
-There are no additional attributes common only to simple form elements.
+There are no additional attributes specific only to simple form elements. That means only  [[ProcessData Common Form Element Attributes|common attributes]] are shared.
 
 
 === List of elements ===
