@@ -1,5 +1,6 @@
 BPM Notifications plugin introduces mail notifications that can be sent to workflow users or task owners when process state is changed. Entire implementation is based on BPM engine events and external configuration. That way no additional changes are necessary inside process definitions, cutting down the cost of possible failures and integration tests. 
 
+
 === Plugin capabilities ===
 
 * Matching process names by regular expression.
@@ -10,9 +11,10 @@ BPM Notifications plugin introduces mail notifications that can be sent to workf
 
 === Plugin downloads ===
 
-The plugin source code can be obtained from [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/bpm-notifications/ aperte-workflow-core github repository].
+The plugin source code can be obtained from its Aperte Workflow [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/bpm-notifications/ github repository].
 
-The plugin compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/].
+Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/].
+
 
 === Plugin configuration ===
 
