@@ -5,8 +5,8 @@ BPM Notifications plugin introduces mail notifications that can be sent to workf
 
 * Matching process names by regular expression.
 * Matching process states by regular expression.
-* Independence from any specific mail vendor or protocol thanks to [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
-* Advanced text formatting and transformations by utilizing the [http://freemarker.sourceforge.net Freemarker] template engine.
+* Independence from any specific mail vendor or protocol, by using the [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
+* Advanced text formatting and transformations, by utilizing the [http://freemarker.sourceforge.net Freemarker] template engine.
 
 
 === Plugin downloads ===
@@ -22,6 +22,8 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 
 
 === Plugin configuration ===
+
+==== Database configuration ====
 
 Plugin runtime configuration is based on following database tables. Because the plugin uses Hibernate as DB abstraction layer the types of the fields were listed as Java or JPA types.
 
@@ -101,10 +103,10 @@ Plugin runtime configuration is based on following database tables. Because the 
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Sender address, as expected by Java Mail [http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29 InternetAddress].
 |-
-|style="border-style: solid; border-width: 0 1px 0 0"| Subject
+|style="border-style: solid; border-width: 0 1px 0 0"| SubjectTemplate
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Notification e-mail subject
+|style="border-style: solid; border-width: 0"| Name of the template that will be used to render subject. For each notification content template, the corresponding subject template should have the same name appended with ''__subject''. 
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| TemplateBody
 |style="border-style: solid; border-width: 0"| Lob
@@ -116,3 +118,11 @@ Plugin runtime configuration is based on following database tables. Because the 
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Name of the template
 |}
+
+==== Properties configuration ====
+
+
+=== Sample configuration ===
+
+=== Sample template ===
+
