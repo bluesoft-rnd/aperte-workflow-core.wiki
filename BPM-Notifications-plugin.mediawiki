@@ -1,4 +1,4 @@
-BPM Notifications plugin introduces mail notifications that can be sent to workflow users when process state is changed. Entire implementation is based on BPM engine events and external configuration. That way no additional changes are necessary inside process definitions, cutting down the cost of possible failures and integration tests. 
+BPM Notifications plugin introduces mail notifications that can be sent to workflow users, task owners, when process state is changed. Entire implementation is based on BPM engine events and external configuration. That way no additional changes are necessary inside process definitions, cutting down the cost of possible failures and integration tests. 
 
 === Plugin capabilities ===
 
