@@ -4,12 +4,14 @@ BPM Notifications plugin introduces mail notifications that can be sent to workf
 
 * Matching process names by regular expression.
 * Matching process states by regular expression.
-* Independence from any specific mail vendor or technology thanks to [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
+* Independence from any specific mail vendor or protocol thanks to [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
 * Advanced text formatting and transformations by utilizing the [http://freemarker.sourceforge.net Freemarker] template engine.
 
 === Plugin configuration ===
 
-Plugin runtime configuration is based on following database tables.
+Plugin runtime configuration is based on following database tables. Because the plugin uses Hibernate as DB abstraction layer the types of the fields were listed as Java or JPA types.
+
+
 ; pt_ext_bpm_notify_config
 
 {|style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
@@ -68,7 +70,40 @@ Plugin runtime configuration is based on following database tables.
 
 ; pt_ext_bpm_notify_template
 
-
+{|style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+!style="border-style: solid; border-width: 0 1px 1px 0"| Column name
+!style="border-style: solid; border-width: 0 0 1px 0"| Type
+!style="border-style: solid; border-width: 0 0 1px 0"| Nullable
+!style="border-style: solid; border-width: 0 0 1px 0"| Role
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| Id
+|style="border-style: solid; border-width: 0"| Long
+|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| Primary key
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| Sender
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Sender address, as expected by Java Mail [http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29 InternetAddress].
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| Subject
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Notification e-mail subject
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| TemplateBody
+|style="border-style: solid; border-width: 0"| Lob
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Content of the template, as expected by Freemarker [http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29 TemplateLoader]
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| TemplateName
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Name of the template
+|}
 
 
 === Downloads ===
+
+The plugin source code can be obtained from [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/bpm-notifications aperte-workflow-core github repository].
