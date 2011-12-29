@@ -45,7 +45,7 @@ Plugin runtime configuration is based on following database tables. Because the 
 |style="border-style: solid; border-width: 0 1px 0 0"| Active
 |style="border-style: solid; border-width: 0"| Boolean
 |style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| Deprecated, not used any more 
+|style="border-style: solid; border-width: 0"| Should this configuration be evaluated by plugin
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| NotifyEmailAddresses
 |style="border-style: solid; border-width: 0"| String
@@ -101,15 +101,15 @@ Plugin runtime configuration is based on following database tables. Because the 
 |style="border-style: solid; border-width: 0 1px 0 0"| Sender
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Sender address, as expected by Java Mail [http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29 InternetAddress].
+|style="border-style: solid; border-width: 0"| Sender address, as expected by Java Mail [http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29 InternetAddress]
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| SubjectTemplate
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Name of the template that will be used to render subject. For each notification content template, the corresponding subject template should have the same name appended with ''__subject''. 
+|style="border-style: solid; border-width: 0"| Name of the template that will be used to render subject. Assuming that notification content template name is ''myname'', the corresponding subject template should have it's name constructed like ''myname__subject''.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| TemplateBody
-|style="border-style: solid; border-width: 0"| Lob
+|style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Content of the template, as expected by Freemarker [http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29 TemplateLoader]
 |-
