@@ -16,6 +16,11 @@ The plugin source code can be obtained from its Aperte Workflow [https://github.
 Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/ sourceforge repository].
 
 
+=== Plugin installation ===
+
+Copy the plugin jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either ''${aperte.workflow.home}/osgi-plugins'' or ''${liferay.home}/osgi-plugins''.
+
+
 === Plugin configuration ===
 
 Plugin runtime configuration is based on following database tables. Because the plugin uses Hibernate as DB abstraction layer the types of the fields were listed as Java or JPA types.
