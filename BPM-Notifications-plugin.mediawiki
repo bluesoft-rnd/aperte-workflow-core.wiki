@@ -13,7 +13,7 @@ BPM Notifications plugin introduces mail notifications that can be sent to workf
 
 The plugin source code can be obtained from its Aperte Workflow [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/bpm-notifications/ github repository].
 
-Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/].
+Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/ sourceforge repository].
 
 
 === Plugin configuration ===
