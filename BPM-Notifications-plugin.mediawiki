@@ -1,0 +1,9 @@
+BPM Notifications plugin introduces mail notifications that can be sent to workflow users when process state is changed. Entire implementation is based on BPM engine events and external configuration. That way no additional changes are necessary inside process definitions, cutting down the cost of possible failures and integration tests. 
+
+=== Plugin capabilities ===
+
+* Matching process names by regular expression.
+* Matching process states by regular expression.
+* Independence from any specific mail vendor or technology thanks to [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
+* Advanced text formatting and transformations by utilizing the [http://freemarker.sourceforge.net Freemarker] template engine.
+ 
