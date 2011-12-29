@@ -7,6 +7,13 @@ BPM Notifications plugin introduces mail notifications that can be sent to workf
 * Independence from any specific mail vendor or protocol thanks to [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
 * Advanced text formatting and transformations by utilizing the [http://freemarker.sourceforge.net Freemarker] template engine.
 
+
+=== Plugin downloads ===
+
+The plugin source code can be obtained from [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/bpm-notifications/ aperte-workflow-core github repository].
+
+The plugin compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/].
+
 === Plugin configuration ===
 
 Plugin runtime configuration is based on following database tables. Because the plugin uses Hibernate as DB abstraction layer the types of the fields were listed as Java or JPA types.
@@ -102,8 +109,3 @@ Plugin runtime configuration is based on following database tables. Because the 
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Name of the template
 |}
-
-
-=== Downloads ===
-
-The plugin source code can be obtained from [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/bpm-notifications aperte-workflow-core github repository].
