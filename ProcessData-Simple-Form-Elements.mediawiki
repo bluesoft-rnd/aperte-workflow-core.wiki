@@ -138,5 +138,5 @@ Form element used to handle file uploading. Finished uploads will be stored insi
 
 ; examples
 
-<upload/>
+https://gist.github.com/1533320
 <br/><img src="http://i42.tinypic.com/rutt06.png" alt="Upload form element example">
