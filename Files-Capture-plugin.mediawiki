@@ -45,7 +45,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0 1px 0 0"| filesProperties
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Configuration in [http://docs.oracle.com/javase/tutorial/essential/environment/properties.html Properties] that will be used to connect to find file directory.
+|style="border-style: solid; border-width: 0"| Directory path that contains files to be upload into CMIS. The directory name will be used when evaluating ''processIdSubjectLookupRegexp''.
 |}
 
 ; pt_files_checker_rule_config
