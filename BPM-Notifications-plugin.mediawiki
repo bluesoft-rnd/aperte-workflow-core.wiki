@@ -3,8 +3,8 @@ BPM Notifications plugin introduces mail notifications that can be sent to workf
 
 === Plugin capabilities ===
 
-* Matching process names by regular expression.
-* Matching process states by regular expression.
+* Matching process names with regular expression.
+* Matching process states with regular expression.
 * Independence from any specific mail vendor or protocol, by using the [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
 * Advanced text formatting and transformations, by utilizing the [http://freemarker.sourceforge.net Freemarker] template engine.
 
