@@ -1,8 +1,9 @@
-BPM Notifications plugin introduces mail notifications that can be sent to workflow users or task owners when process state is changed. Entire implementation is based on BPM engine events and external configuration. That way no additional changes are necessary inside process definitions, cutting down the cost of possible failures and integration tests. 
+BPM Notifications plugin introduces email notifications, that can be sent to Aperte Workflow users when process state is changed. Entire implementation is based on BPM engine events and external configuration. That way no additional modifications are necessary inside process definitions, cutting down the cost of possible failures and integration tests when change in notification behaviour is required. 
 
 
 === Plugin capabilities ===
 
+* Sending email notifications to any email addresses.
 * Matching process names with regular expression.
 * Matching process states with regular expression.
 * Independence from any specific mail vendor or protocol, by using the [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
