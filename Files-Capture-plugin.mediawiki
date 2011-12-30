@@ -48,7 +48,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0"| Configuration in [http://docs.oracle.com/javase/tutorial/essential/environment/properties.html Properties] that will be used to connect to find file directory.
 |}
 
-; pt_file_checker_rule_config
+; pt_files_checker_rule_config
 
 {|style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
 |-
@@ -65,7 +65,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0 1px 0 0"| configuration_id
 |style="border-style: solid; border-width: 0"| Long
 |style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| Foreign key to ''pt_email_checker_config.id''
+|style="border-style: solid; border-width: 0"| Foreign key to ''pt_files_checker_config.id''
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| folderAttributeName
 |style="border-style: solid; border-width: 0"| String
