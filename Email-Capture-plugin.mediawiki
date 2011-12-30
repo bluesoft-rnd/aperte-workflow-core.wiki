@@ -1,0 +1,142 @@
+Email Capture plugin empowers users to perform a set of automated actions on Aperte Workflow processes just by sending standard email messages. Each action is stored as separate rule, executed as part of bigger configuration. 
+
+
+=== Plugin capabilities ===
+
+* Starting new process instances.
+* Performing actions on tasks inside running processes.
+* Storing email attachments inside any document repository that supports [http://en.wikipedia.org/wiki/Content_Management_Interoperability_Services CMIS] standard.
+* Matching email message subject, sender and recipients with regular expressions.
+* Matching process name, process task and task actions with regular expressions.
+* Independence from any specific mail vendor or protocol, by using the [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
+
+
+=== Plugin downloads ===
+
+The plugin source code can be obtained from its Aperte Workflow [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/email-capture/ github repository].
+
+Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/ sourceforge repository].
+
+
+=== Plugin installation ===
+
+Copy the plugin jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either ''${aperte.workflow.home}/osgi-plugins'' or ''${liferay.home}/osgi-plugins''.
+
+
+=== Plugin configuration ===
+
+==== Database configuration ====
+
+; pt_email_checker_config
+
+{|style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+!style="border-style: solid; border-width: 0 1px 1px 0"| Column name
+!style="border-style: solid; border-width: 0 0 1px 0"| Type
+!style="border-style: solid; border-width: 0 0 1px 0"| Nullable
+!style="border-style: solid; border-width: 0 0 1px 0"| Role
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| id
+|style="border-style: solid; border-width: 0"| Long
+|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| Primary key
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| automaticUser
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Name of the user that will be visible as the author of all performed operations. It does not have to be an existing user.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| mailSessionProperties
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Configuration in [http://docs.oracle.com/javase/tutorial/essential/environment/properties.html Properties] that will be used to connect to mail server
+|}
+
+; pt_email_checker_rule_config
+
+{|style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
+|-
+!style="border-style: solid; border-width: 0 1px 1px 0"| Column name
+!style="border-style: solid; border-width: 0 0 1px 0"| Type
+!style="border-style: solid; border-width: 0 0 1px 0"| Nullable
+!style="border-style: solid; border-width: 0 0 1px 0"| Role
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| id
+|style="border-style: solid; border-width: 0"| Long
+|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| Primary key
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| subjectRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Java Regular Expression that matches email subject. If the subject does not match, email is ignored for this rule. Empty field means that subject is not validated.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| senderRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Java regular expression that matches email sender (both name and email address). If the sender does not match, email is ignored for this rule. Empty field means that sender is not validated.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| recipientRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Java regular expression that matches email recipient (both name and email address). If the recipient does not match, email is ignored for this rule. Empty field means that recipient is not validated.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| processCode
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Process code to start. Must match ''ProcessDefinitionConfig.bpmDefinitionKey'' value.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| omitTextAttachments
+|style="border-style: solid; border-width: 0"| Boolean
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Should attachments of unknown or text/* content-type be added published do CMIS
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| lookupRunningProcesses
+|style="border-style: solid; border-width: 0"| Boolean
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Lookup running processes. The running process is looked up using email subject (with removed tokens provided by subjectRemovables attribute, removed whitespaces and uppercased) matched to ProcessInstance.keyword.<br/><br/>When the process is initiated by email, ProcessInstance.keyword is filled with email subject using the algorithm presented above.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| startNewProcesses
+|style="border-style: solid; border-width: 0"| Boolean
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Should a new process be started when no running process has been matched.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| subjectRemovables
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Tokens removed from subject. Used for matching of processes using ''lookupRunningProcess'' mechanism. Tokens are separated by ''\\s'' java regular expression.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| repositoryAtomUrl
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| CMIS repository Atom URL. If not provided, email attachments are ignored and not stored in CMIS.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| repositoryId
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| CMIS repository ID. Default value is ''default''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| repositoryUser
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| CMIS repository user. Default value is ''Administrator''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| repositoryPassword
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| CMIS repository password. Default value is ''Administrator''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| rootFolderPath
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.
+
+
+
+
+|}
+
+
+=== Sample configuration ===
+
+=== Sample template ===
