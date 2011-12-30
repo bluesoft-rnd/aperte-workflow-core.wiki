@@ -114,26 +114,52 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0 1px 0 0"| repositoryId
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository ID. Default value is ''default''.
+|style="border-style: solid; border-width: 0"| CMIS repository ID.<br/><br/>Default value is ''default''.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| repositoryUser
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository user. Default value is ''Administrator''.
+|style="border-style: solid; border-width: 0"| CMIS repository user.<br/><br/>Default value is ''Administrator''.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| repositoryPassword
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository password. Default value is ''Administrator''.
+|style="border-style: solid; border-width: 0"| CMIS repository password.<br/><br/>Default value is ''Administrator''.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| rootFolderPath
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.
-
-
-
-
+|style="border-style: solid; border-width: 0"| CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.<br/><br/>Default value is ''/processtool/docs''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| subFolderPath
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| CMIS subfolder name. Documents are stored in ''${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}''.<br/><br/>Default value is ''/processtool/test1''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| newFolderPrefix
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in ${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/.<br/><br/>Default value is ''pt_''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| folderAttributeName
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders).<br/><br/>Default value is ''cmisFolderId''
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| runningProcessActionName
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field processStepName. This action will be performed on the process, propagating further its execution.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process.<br/><br/>Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| processIdSubjectLookupRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field ''processStepName''. This action will be performed on the process, propagating further its execution.<br/><br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process. Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| processTaskName
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| The name of the task. Must match ''BpmTask.taskName''.
 |}
 
 
