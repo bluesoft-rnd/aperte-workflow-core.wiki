@@ -66,40 +66,60 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| Primary key
 |-
-|style="border-style: solid; border-width: 0 1px 0 0"| subjectRegexp
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Java Regular Expression that matches email subject. If the subject does not match, email is ignored for this rule. Empty field means that subject is not validated.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| senderRegexp
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Java regular expression that matches email sender (both name and email address). If the sender does not match, email is ignored for this rule. Empty field means that sender is not validated.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| recipientRegexp
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Java regular expression that matches email recipient (both name and email address). If the recipient does not match, email is ignored for this rule. Empty field means that recipient is not validated.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| processCode
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Process code to start. Must match ''ProcessDefinitionConfig.bpmDefinitionKey'' value.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| omitTextAttachments
-|style="border-style: solid; border-width: 0"| Boolean
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Should attachments of unknown or text/* content-type be added published do CMIS
+|style="border-style: solid; border-width: 0 1px 0 0"| configuration_id
+|style="border-style: solid; border-width: 0"| Long
+|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| Foreign key to ''pt_email_checker_config.id''
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| lookupRunningProcesses
 |style="border-style: solid; border-width: 0"| Boolean
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Lookup running processes. The running process is looked up using email subject (with removed tokens provided by subjectRemovables attribute, removed whitespaces and uppercased) matched to ProcessInstance.keyword.<br/><br/>When the process is initiated by email, ProcessInstance.keyword is filled with email subject using the algorithm presented above.
 |-
+|style="border-style: solid; border-width: 0 1px 0 0"| newFolderPrefix
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in ${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/.<br/><br/>Default value is ''pt_''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| omitTextAttachments
+|style="border-style: solid; border-width: 0"| Boolean
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Should attachments of unknown or text/* content-type be added published do CMIS
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| processCode
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Process code to start. Must match ''ProcessDefinitionConfig.bpmDefinitionKey'' value.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| processIdSubjectLookupRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field ''processStepName''. This action will be performed on the process, propagating further its execution.<br/><br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process. Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| processTaskName
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| The name of the task. Must match ''BpmTask.taskName''.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| recipientRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Java regular expression that matches email recipient (both name and email address). If the recipient does not match, email is ignored for this rule. Empty field means that recipient is not validated.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| senderRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Java regular expression that matches email sender (both name and email address). If the sender does not match, email is ignored for this rule. Empty field means that sender is not validated.
+|-
 |style="border-style: solid; border-width: 0 1px 0 0"| startNewProcesses
 |style="border-style: solid; border-width: 0"| Boolean
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Should a new process be started when no running process has been matched.
+|-
+|style="border-style: solid; border-width: 0 1px 0 0"| subjectRegexp
+|style="border-style: solid; border-width: 0"| String
+|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| Java Regular Expression that matches email subject. If the subject does not match, email is ignored for this rule. Empty field means that subject is not validated.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| subjectRemovables
 |style="border-style: solid; border-width: 0"| String
@@ -136,11 +156,6 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| CMIS subfolder name. Documents are stored in ''${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}''.<br/><br/>Default value is ''/processtool/test1''.
 |-
-|style="border-style: solid; border-width: 0 1px 0 0"| newFolderPrefix
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in ${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/.<br/><br/>Default value is ''pt_''.
-|-
 |style="border-style: solid; border-width: 0 1px 0 0"| folderAttributeName
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
@@ -150,16 +165,6 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field processStepName. This action will be performed on the process, propagating further its execution.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process.<br/><br/>Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| processIdSubjectLookupRegexp
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field ''processStepName''. This action will be performed on the process, propagating further its execution.<br/><br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process. Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| processTaskName
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| The name of the task. Must match ''BpmTask.taskName''.
 |}
 
 
