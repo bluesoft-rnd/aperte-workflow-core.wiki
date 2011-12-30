@@ -1,13 +1,13 @@
-Email Capture plugin empowers users to perform a set of automated actions on Aperte Workflow processes just by sending standard email messages. Each action is stored as separate rule, executed as part of bigger configuration. 
+Email Capture plugin empowers users to perform a set of automated actions on Aperte Workflow processes just by sending standard email messages. Each action is stored as separate rule and executed as part of bigger configuration. 
 
 
 === Plugin capabilities ===
 
 * Starting new process instances.
 * Performing actions on tasks inside running processes.
-* Storing email attachments inside any document repository that supports [http://en.wikipedia.org/wiki/Content_Management_Interoperability_Services CMIS] standard.
+* Storing email attachments as process attachments inside any document repository that supports [http://en.wikipedia.org/wiki/Content_Management_Interoperability_Services CMIS] standard.
 * Matching email message subject, sender and recipients with regular expressions.
-* Matching process name, process task and task actions with regular expressions.
+* Matching process name, process task and actions with regular expressions.
 * Independence from any specific mail vendor or protocol, by using the [http://www.oracle.com/technetwork/java/javamail/index.html Java Mail API].
 
 
