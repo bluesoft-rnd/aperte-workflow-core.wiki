@@ -22,6 +22,6 @@ See dedicated page [[ProcessData Simple Form Elements]].
 See dedicated page [[ProcessData Container Form Elements]].
 
 
-=== Screenshot ===
+=== Example ===
 
 <img src="http://i41.tinypic.com/2mcyrlk.png"/>
