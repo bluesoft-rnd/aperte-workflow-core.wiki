@@ -22,5 +22,19 @@ If one does not have this permission this widget will be displayed as read only.
 
 === Example ===
 
-https://gist.github.com/1550710
-<br/>
+```xml
+<config.ProcessStateWidget className="LiferayUserData" priority="10">
+    <permissions>
+        <config.ProcessStateWidgetPermission priviledgeName="EDIT" roleName=".*"/>
+    </permissions>
+    <attributes>
+        <config.ProcessStateWidgetAttribute name="role-name" value="analyst"/>
+        <config.ProcessStateWidgetAttribute name="caption" value="Analyst"/>
+        <config.ProcessStateWidgetAttribute name="required" value="false"/>
+        <config.ProcessStateWidgetAttribute name="comment" value="This widget does nothing, except showing 
+                us integration with Liferay - fetching users list. The select user's login will be available 
+                to the BPM engine."/>
+    </attributes>
+</config.ProcessStateWidget>
+```
+<br/><br/><img src="http://i44.tinypic.com/20rabs9.jpg"/>
