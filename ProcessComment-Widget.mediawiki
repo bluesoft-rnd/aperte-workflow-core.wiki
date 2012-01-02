@@ -10,6 +10,8 @@ If set to '''true''' the content will be displayed using [https://vaadin.com/api
 
 If set to '''true''' user must enter the comment in the current process step. Default value is '''false'''. 
 
-=== Screenshot ===
+=== Example ===
 
-<img src="http://i44.tinypic.com/zpu2r.png"/>
+https://gist.github.com/1550474
+
+<br/><br/><img src="http://i44.tinypic.com/zpu2r.png"/>
