@@ -5,12 +5,14 @@ It is also possible to combine different plugins into an OSGi bundle - for examp
 
 ## Widget bundle headers
 Aperte Workflow lets bundles to provide additional headers inside standard manifest file /META-INF/MANIFEST.MF:
-* '''ProcessTool-Widget-Enhancement''' - contains comma separated list of provided widget class names, optional
-* '''ProcessTool-Button-Enhancement''' - contains comma separated list of provided button widget class names, optional
-* '''ProcessTool-I18N-Property''' - contains the name of I18N property file used by this bundle
+<ul>
+<li>ProcessTool-Widget-Enhancement - contains comma separated list of provided widget class names, optional</li>
+<li>ProcessTool-Button-Enhancement''' - contains comma separated list of provided button widget class names, optional</li>
+<li>ProcessTool-I18N-Property''' - contains the name of I18N property file used by this bundle</li>
+</ul>
 
-## Deploying widget bundle
-To deploy the widget bundle copy the JAR archive into the directory defined in PluginServlet osgi-plugins-directory init parameter (default ${aperte.workflow.home}/osgi-bundles).
+## Widget bundle installation
+Copy the process bundle jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either _${aperte.workflow.home}/osgi-plugins_ or _${liferay.home}/osgi-plugins_.
 
 ## Example widget bundle
 Example of fully functional widget bundle can be found inside [Aperte Workflow Core](https://github.com/bluesoft-rnd/aperte-workflow-core/) project, in [[CMIS Widget Plugin]].
