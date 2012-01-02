@@ -1,4 +1,4 @@
-This widget provides user list from Liferay database by using the [http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/service/UserService.html UserService] mechanism. User list is narrowed to default company and specific user role.
+This widget provides user list from Liferay database by using the [http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/service/UserService.html UserService] mechanism. User list is narrowed to default company and specific user role. This widget looks exactly like [[LDAP UserData Widget]].
 
 
 === Configurable parameters ===
