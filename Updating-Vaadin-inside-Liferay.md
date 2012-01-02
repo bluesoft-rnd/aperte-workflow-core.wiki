@@ -6,15 +6,17 @@ Currently, Aperte Workflow requires Vaadin **6.7.3**.
 
 For convenience main Liferay Portal webapp directory is referred below as **$LIFERAY_WEBAPP**. If one is using default Tomcat bundle than $LIFERAY_WEBAPP is pointing to $LIFERAY_HOME/tomcat-6.0.29/webapps/ROOT.
 
+
 ## Step by step instruction 
 
-*1. Navigate to [Vaadin Releases](https://vaadin.com/releases)
-*2. Select desired Vaadin version
-*3. Download _Vaadin 6 Jar-only for all platforms_ and _Vaadin 6 Liferay update package_ jars
-*4. Delete _$LIFERAY_WEBAPP/WEB-INF/lib/vaadin.jar_ inside Liferay Portal webapp
-*5. Move and rename _Vaadin 6 Jar-only for all platforms_ jar to _$LIFERAY_WEBAPP/WEB-INF/lib/vaadin.jar_. This updates the library.
-*6. Extract _Vaadin 6 Liferay update package_ and copy the content into _$LIFERAY_WEBAPP/html/VAADIN_ overwriting all occurring file conflicts. This updates the widgetset.
-*7. If one is using custom addons it may be required to rebuild the widgetset localy. This however is not in scope of this tutorial.
+1. Navigate to [Vaadin Releases](https://vaadin.com/releases)
+2. Select desired Vaadin version
+3. Download _Vaadin 6 Jar-only for all platforms_ and _Vaadin 6 Liferay update package_ jars
+4. Delete _$LIFERAY_WEBAPP/WEB-INF/lib/vaadin.jar_ inside Liferay Portal webapp
+5. Move and rename _Vaadin 6 Jar-only for all platforms_ jar to _$LIFERAY_WEBAPP/WEB-INF/lib/vaadin.jar_. This updates the library.
+6. Extract _Vaadin 6 Liferay update package_ and copy the content into _$LIFERAY_WEBAPP/html/VAADIN_ overwriting all occurring file conflicts. This updates the widgetset.
+7. If one is using custom addons it may be required to rebuild the widgetset localy. This however is not in scope of this tutorial.
+
 
 ## Verifing Vaadin version
 
