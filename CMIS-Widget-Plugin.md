@@ -1,0 +1,25 @@
+CMIS Widget plugin provides convenient way to store files correlated with Aperte Workflow process instance. The plugin can utilize any CMIS supporting content repository as it's storage backed, e.g. [Alfresco](http://www.alfresco.com) or [Nuxeo](http://www.nuxeo.com).   
+
+### Plugin capabilities
+
+* Storing and updating files inside CMIS reospitory
+* Integration with CMIS supporting repository over RESTful AtomPub service.
+
+
+### Provided widgets
+
+* [[CMIS Document List Widget]]
+
+
+### Plugin downloads
+
+The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/cmis-widget/).
+
+Compiled version can be downloaded with Aperte Workflow Bundle from [sourceforge repositor](http://sourceforge.net/projects/aperteworkflow/).
+
+
+### Plugin installation
+
+Copy the plugin jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either _${aperte.workflow.home}/osgi-plugins_ or _${liferay.home}/osgi-plugins_.
+
+
