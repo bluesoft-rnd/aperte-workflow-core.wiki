@@ -7,8 +7,8 @@ It is also possible to combine different plugins into an OSGi bundle - for examp
 Aperte Workflow lets bundles to provide additional headers inside standard manifest file /META-INF/MANIFEST.MF:
 <ul>
 <li>ProcessTool-Widget-Enhancement - contains comma separated list of provided widget class names, optional</li>
-<li>ProcessTool-Button-Enhancement''' - contains comma separated list of provided button widget class names, optional</li>
-<li>ProcessTool-I18N-Property''' - contains the name of I18N property file used by this bundle</li>
+<li>ProcessTool-Button-Enhancement - contains comma separated list of provided button widget class names, optional</li>
+<li>ProcessTool-I18N-Property - contains the name of I18N property file used by this bundle</li>
 </ul>
 
 ## Widget bundle installation
