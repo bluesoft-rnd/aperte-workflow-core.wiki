@@ -93,7 +93,7 @@ Form element used to display non-editable text. It's based on Vaadin [Label](htt
 <img src="http://i39.tinypic.com/20p8rau.jpg" alt="Label form element example"/>
 
 
-### link 
+### Link 
 Form element used to display simple textual link to other resource. It's based on Vaadin [Link](https://vaadin.com/api/com/vaadin/ui/Link.html) component. 
 
 ###### attributes
@@ -110,7 +110,7 @@ Form element used to display simple textual link to other resource. It's based o
 
 <img src="http://i39.tinypic.com/ix7gqr.png"/>
 
-### script
+### Script
 Form element used to embed scripting into the page. 
 
 ###### attributes
@@ -160,7 +160,7 @@ Single item inside select form element values list.
 |value|String|false|||
 
 
-### text
+### Text
 Form element used to enter multi-line text from keyboard.
 
 ; attributes
@@ -180,7 +180,7 @@ Form element used to enter multi-line text from keyboard.
 <img src="http://i40.tinypic.com/hrwhzm.png" alt="Text are form element"/>
 
 
-### upload
+### Upload
 Form element used to handle file uploading. Finished uploads will be stored as process attachments inside **pt_process_instance_attch** table.
 
 ###### attributes
