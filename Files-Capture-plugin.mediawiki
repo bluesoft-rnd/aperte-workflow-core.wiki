@@ -85,7 +85,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0 1px 0 0"| processIdSubjectLookupRegexp
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field ''processStepName''. This action will be performed on the process, propagating further its execution.<br/><br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process. Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
+|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field ''processStepName''. This action will be performed on the process, propagating further its execution.<br/><br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| processTaskName
 |style="border-style: solid; border-width: 0"| String
