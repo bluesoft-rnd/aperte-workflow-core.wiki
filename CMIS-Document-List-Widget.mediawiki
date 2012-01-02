@@ -1,4 +1,6 @@
-This widget allows user to submit or update files to pending BPM processes. Please note that documents are stored in ''${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}'' directory.
+This widget allows user to submit or update files to pending BPM processes. 
+
+Please note that documents are stored in ''${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}'' directory.
 
 
 === Configurable parameters ===
