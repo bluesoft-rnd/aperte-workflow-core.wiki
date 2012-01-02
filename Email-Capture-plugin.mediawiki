@@ -170,4 +170,6 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 
 === Sample configuration ===
 
+
+
 === Sample template ===
