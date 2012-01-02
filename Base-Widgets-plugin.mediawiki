@@ -1,4 +1,4 @@
-Base Widgets plugin provides the basic set of widgets that can be reused or extended by other plugins. The most important is [[ProcessData Widget]] which is used to model gui necessary for human tasks inside the process.
+Base Widgets plugin provides the basic set of widgets that can be reused or extended by other plugins. The most important is the [[ProcessData Widget]], which is used to create most of GUI for human tasks inside the process.
 
 === Provided widgets ===
 
