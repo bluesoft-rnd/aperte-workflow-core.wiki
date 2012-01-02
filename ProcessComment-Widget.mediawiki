@@ -12,5 +12,19 @@ If set to '''true''' user must enter the comment in the current process step. De
 
 === Example ===
 
-https://gist.github.com/1550474
+```xml
+<config.ProcessStateWidget className="ProcessComments" priority="99">
+    <permissions>
+        <config.ProcessStateWidgetPermission priviledgeName="ADD" roleName=".*"/>
+    </permissions>
+    <attributes>
+        <config.ProcessStateWidgetAttribute name="caption" value="Comments"/>
+        <config.ProcessStateWidgetAttribute name="comment">
+            <value>
+                If you have any comments about this process, please enter them here.</i>
+            </value>
+        </config.ProcessStateWidgetAttribute>
+    </attributes>
+</config.ProcessStateWidget>
+```
 <br/><br/><img src="http://i44.tinypic.com/zpu2r.png"/>
