@@ -2,7 +2,7 @@ CMIS Widget plugin provides convenient way to store files correlated with Aperte
 
 === Plugin capabilities ===
 
-* Storing and updating files inside ECM
+* Storing and updating files inside CMIS reospitory
 * Integration with CMIS supporting repository over RESTful AtomPub service.
 
 === Provided widgets ===
