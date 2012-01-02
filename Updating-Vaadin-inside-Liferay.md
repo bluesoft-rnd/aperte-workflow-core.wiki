@@ -4,7 +4,7 @@ Vaadin, being a very active project, releases new versions quite often. Most of 
 
 Currently, Aperte Workflow requires Vaadin **6.7.3**. 
 
-For convenience main Liferay Portal webapp directory is referred below as **$LIFERAY_WEBAPP**. If one is using default Tomcat bundle than $LIFERAY_WEBAPP is pointing to $LIFERAY_HOME/tomcat-6.0.29/webapps/ROOT.
+For convenience main Liferay Portal webapp directory is referred below as _$LIFERAY_WEBAPP_. If one is using default Tomcat bundle, than _$LIFERAY_WEBAPP_ is pointing to _$LIFERAY_HOME/tomcat-6.0.29/webapps/ROOT_.
 
 
 ## Step by step instruction 
