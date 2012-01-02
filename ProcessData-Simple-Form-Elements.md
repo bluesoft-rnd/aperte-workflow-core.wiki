@@ -192,4 +192,4 @@ none
 <upload/>
 ```
 
-<img src="http://i42.tinypic.com/rutt06.png" alt="Upload form element example"/>
+<img src="http://i40.tinypic.com/20u1g07.png" alt="Upload form element example"/>
