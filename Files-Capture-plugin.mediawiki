@@ -29,12 +29,12 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |-
 !style="border-style: solid; border-width: 0 1px 1px 0"| Column name
 !style="border-style: solid; border-width: 0 0 1px 0"| Type
-!style="border-style: solid; border-width: 0 0 1px 0"| Nullable
+!style="border-style: solid; border-width: 0 0 1px 0"| Required
 !style="border-style: solid; border-width: 0 0 1px 0"| Role
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| id
 |style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Primary key
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| automaticUser
@@ -45,7 +45,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0 1px 0 0"| filesProperties
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Directory path that contains files to be upload into CMIS. The directory name will be used when evaluating ''processIdSubjectLookupRegexp''.
+|style="border-style: solid; border-width: 0"| Root runtime directory for the plugin. All subdirectories inside this directory are going to be evaluated. Any normal file is going to be deleted.
 |}
 
 ; pt_files_checker_rule_config
@@ -79,7 +79,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| newFolderPrefix
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in ${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/.<br/><br/>Default value is ''pt_''.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| processIdSubjectLookupRegexp
@@ -89,7 +89,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| processTaskName
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| The name of the task. Must match ''BpmTask.taskName''.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| repositoryAtomUrl
@@ -114,17 +114,17 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| rootFolderPath
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| runningProcessActionName
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field processStepName. This action will be performed on the process, propagating further its execution.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process.<br/><br/>Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
+|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field processStepName. This action will be performed on the process, propagating further its execution.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| subFolder
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| CMIS subfolder name. Documents are stored in ''${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}''.
 |}
 
