@@ -35,37 +35,37 @@ Plugin runtime configuration is based on following database tables. Because the 
 |-
 !style="border-style: solid; border-width: 0 1px 1px 0"| Column name
 !style="border-style: solid; border-width: 0 0 1px 0"| Type
-!style="border-style: solid; border-width: 0 0 1px 0"| Nullable
+!style="border-style: solid; border-width: 0 0 1px 0"| Required
 !style="border-style: solid; border-width: 0 0 1px 0"| Role
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| id
 |style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Primary key
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| active
 |style="border-style: solid; border-width: 0"| Boolean
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Should this configuration be evaluated by plugin
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| notifyEmailAddresses
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| Comma separated list of e-mail addresses to notify 
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| notifyTaskAssignee
 |style="border-style: solid; border-width: 0"| Boolean
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Should the task owner be notified 
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| processTypeRegex
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| Standard java regular expression that must be matched by process definition name for the configuration to be effective
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| sendHtml
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| Boolean
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Should the e-mail content be send as HTML 
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| skipNotification
@@ -75,7 +75,7 @@ Plugin runtime configuration is based on following database tables. Because the 
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| stateRegex
 |style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| Standard java regular expression that must be matched by process state name for the configuration to be effective
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| templateName
@@ -91,12 +91,12 @@ Plugin runtime configuration is based on following database tables. Because the 
 |-
 !style="border-style: solid; border-width: 0 1px 1px 0"| Column name
 !style="border-style: solid; border-width: 0 0 1px 0"| Type
-!style="border-style: solid; border-width: 0 0 1px 0"| Nullable
+!style="border-style: solid; border-width: 0 0 1px 0"| Required
 !style="border-style: solid; border-width: 0 0 1px 0"| Role
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| id
 |style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Primary key
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| sender
