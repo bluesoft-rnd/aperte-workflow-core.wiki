@@ -27,7 +27,7 @@ Complete process definition (for jBPM4 Aperte Workflow package) consists of mult
 * processdefinition-logo.png - small process logo displayed inside Activities Portlet, optional
 
 
-### Process bundle installation
+## Process bundle installation
 
 Copy the process bundle jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either _${aperte.workflow.home}/osgi-plugins_ or _${liferay.home}/osgi-plugins_.
 
