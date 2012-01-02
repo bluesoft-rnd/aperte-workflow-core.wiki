@@ -131,8 +131,45 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 
 === Sample configuration ===
 
-; Sample database configuration
-https://gist.github.com/1547456
+```sql
+INSERT INTO PT_FILES_CHECKER_CONFIG
+            (ID,
+             AUTOMATICUSER,
+             FILESPROPERTIES)
+VALUES      (92999931,
+             'test',
+             '/D:/Aperte/tmp');
+
+INSERT INTO PT_FILES_CHECKER_RULE_CONFIG
+            (ID,
+             CONFIGURATION_ID,
+             FOLDERATTRIBUTENAME,
+             LOOKUPRUNNINGPROCESSES,
+             NEWFOLDERPREFIX,
+             PROCESSIDSUBJECTLOOKUPREGEXP,
+             PROCESSTASKNAME,
+             REPOSITORYATOMURL,
+             REPOSITORYID,
+             REPOSITORYUSER,
+             REPOSITORYPASSWORD,
+             ROOTFOLDERPATH,
+             RUNNINGPROCESSACTIONNAME,
+             SUBFOLDER)
+VALUES      (92999932,
+             92999931,
+             'cmisFolderId',
+             TRUE,
+             'my_',
+             'process_(.*)',
+             'REVIEW_SUBMISSION',
+             'http://localhost:12080/alfresco/service/cmis',
+             'bbb7e169-b1c5-4680-bb73-2e38f99432ee',
+             'admin',
+             'alfresco',
+             'my_dir',
+             '',
+             'aw_process');
+```
 
 This configuration takes ''D:/Aperte/tmp'' as plugin root directory. Inside root directory there should be subdirectories with names that contains process identification value e.g. ''process_${ProcessInstance.internalId}'' or ''process-${ProcessInstance.externalKey}''. Inside every process subdirectory one can put any files that should be stored to CMIS repository. However no files are going to be processed, if there is no ''.finish'' file inside this directory. After uploading to CMIS repository all files are going to be deleted.
 
