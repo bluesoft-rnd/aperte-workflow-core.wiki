@@ -9,14 +9,14 @@ There are no additional attributes specific only to simple form elements. That m
 ## List of elements
 
 
-### checkbox
+### Checkbox
 Form element used to display a simple two-state switch. It's based on Vaadin [CheckBox](https://vaadin.com/api/com/vaadin/ui/CheckBox.html) component. 
 
 ###### attributes
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
-|defaultSelect|boolean|false|false|If set to true the check box will be selected upon first display of element.|
+|defaultSelect|Boolean|false|false|If set to true the check box will be selected upon first display of element.|
 
 ###### examples
 
@@ -27,7 +27,7 @@ Form element used to display a simple two-state switch. It's based on Vaadin [Ch
 <img src="http://i43.tinypic.com/23mpkko.png" alt="Checkbox form element"/>
 
 
-### date
+### Date
 Form element used to display and edit date and time value. It's based on Vaadin [DateField](https://vaadin.com/api/com/vaadin/ui/DateField.html) component. By default this field is set to [day resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY).
 
 ###### attributes
@@ -36,8 +36,8 @@ Form element used to display and edit date and time value. It's based on Vaadin 
 |format|String|true||The [format](https://vaadin.com/api/com/vaadin/ui/DateField.html#setDateFormat%28java.lang.String%29) of the date field.|
 |not-before|String|false||Constrains the date field to accept only dates, that are after not-before date. The date format should match format attribute. One can use **current** string literal to use current date.|
 |not-after|String|false||Constrains the date field to accept only dates, that are before not-after date. The date format should match format attribute. One can use **current** string literal to use current date.| 
-|showMinutes|boolean|false|false|If set to true the date field [resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#setResolution%28int%29) will be set to [minute resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_MIN).
-|required|boolean|false|false|If set to true the user will be required to enter a valid date.|
+|showMinutes|Boolean|false|false|If set to true the date field [resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#setResolution%28int%29) will be set to [minute resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_MIN).
+|required|Boolean|false|false|If set to true the user will be required to enter a valid date.|
 
 ###### examples
 
@@ -48,20 +48,20 @@ Form element used to display and edit date and time value. It's based on Vaadin 
 <img src="http://i40.tinypic.com/125qtxd.png"/>
 
 
-### input
+### Input
 Form element used to enter short text from keyboard. It's based on Vaadin [TextField](https://vaadin.com/api/com/vaadin/ui/TextField.html) component.
 
 ###### attributes
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
-|secret|boolean|false|false|If set to true the element will be created using [PasswordField](https://vaadin.com/api/com/vaadin/ui/PasswordField.html), making it suitable for confidential data.|
+|secret|Boolean|false|false|If set to true the element will be created using [PasswordField](https://vaadin.com/api/com/vaadin/ui/PasswordField.html), making it suitable for confidential data.|
 |maxLength|Integer|false||Allows to limit the maximum number of characters user can type into the element.|
 |regexp|String|Required if errorKey attribute was used||Its value will be used to compile java regular expression and perform check on user input. XML special characters are unescaped.|
 |prompt|String|false||Allows to display textual prompt when the field would otherwise be empty, to prompt the user for input.|
 |errorKey|String|Required if regexp attribute was used||Its value will be used to show error notification if regular expression in regexp attribute is not matching user input.|
 |baseText|String|false||Allows to set default value of field, shown upon first display of element.|
-|requrired|boolean|false|false|If set to true the user will be required to enter text.|
+|requrired|Boolean|false|false|If set to true the user will be required to enter text.|
 
 ###### examples
 
@@ -74,7 +74,7 @@ Form element used to enter short text from keyboard. It's based on Vaadin [TextF
 <img src="http://i43.tinypic.com/28sa8g4.png" alt="Input form elements. First name input with additional prompt. "/>
 
 
-### label
+### Label
 Form element used to display non-editable text. It's based on Vaadin [Label](https://vaadin.com/api/com/vaadin/ui/Label.html) component.
 
 ###### attributes
@@ -110,28 +110,34 @@ Form element used to display simple textual link to other resource. It's based o
 
 <img src="http://i39.tinypic.com/ix7gqr.png"/>
 
-====== script ======
+### script
 Form element used to embed scripting into the page. 
 
-; attributes
-* '''lang''' - optional, string value. 
-* '''script''' - optional, string value.
+###### attributes
+|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|:-----------------|:-------|:-----------|:----------------|:-------|
+|lang|String|false|||
+|script|String|false|||
 
 
-====== select ======
-Form element used to select a single item out of predefined set of items. It's based on Vaadin [https://vaadin.com/api/com/vaadin/ui/Select.html Select] component.
+### Select
+Form element used to select a single item out of predefined set of items. It's based on Vaadin [Select](https://vaadin.com/api/com/vaadin/ui/Select.html) component.
 
-; elements
+###### elements
 
-* '''values''' - required. List of item form elements inside this select. 
-* '''script''' - not supported yet
+|**Element name**|**Type**|**Required**|**Default value**|**Role**|
+|:---------------|:-------|:-----------|:----------------|:-------|
+|values|Item|true||List of item form elements inside this select.|
+|script|Script|false||Not supported yet.|
 
-; attributes
+###### attributes
 
-* '''defaultSelect''' - optional, integer value. If set its value will be used as index inside values list to select the field default value.
-* '''required''' - optional, boolean value. If set to true the user will be required to make a valid selection.
+|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|:-----------------|:-------|:-----------|:----------------|:-------|
+|defaultSelect|Integer|false||If set its value will be evaluated as index inside the values list, which allows to select the default value on the displayed list.|
+|required|Boolean|false|false|If set to true the user will be required to make a valid selection.|
 
-; examples
+###### examples
 
 ```xml
 <select caption="Preferred size of coffee" required="true" bind="coffee_size">
@@ -143,25 +149,29 @@ Form element used to select a single item out of predefined set of items. It's b
 
 <img src="http://i40.tinypic.com/2sb8le9.png" alt="Select form element example"/>
 
-====== item ======
+
+### Item
 Single item inside select form element values list.  
 
-; attributes
-* '''key''' - required, string value. 
-* '''value''' - required, string value.
+###### attributes
+|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|:-----------------|:-------|:-----------|:----------------|:-------|
+|key|String|false|||
+|value|String|false|||
 
 
-====== text ======
+### text
 Form element used to enter multi-line text from keyboard.
 
 ; attributes
+|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|:-----------------|:-------|:-----------|:----------------|:-------|
+|rich|Boolean|false|false|If set to true element is going to be constructed with [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) and support rich text editing.|
+|limit|Integer|false||Allows to limit the maximum number of characters user can type into the element.|
+|visibleLines|Integer|false||Allows to limit the number of text area rows.|
+|required|Boolean|false|false|If set to true the user will be required to enter text.|
 
-* '''rich''' - optional, boolean value. If set to true element is going to be constructed with [https://vaadin.com/api/com/vaadin/ui/RichTextArea.html RichTextArea] and support rich text editing.
-* '''limit''' - optional, integer value. Allows to limit the maximum number of characters user can type into the element.
-* '''visibleLines''' - optional, integer value. Allows to limit the number of text area rows.
-* '''required''' - optional, boolean value. If set to true the user will be required to enter text.
-
-; examples
+###### examples
 
 ```xml
 <text caption="Few words about you" bind="info" width="100%" required="true"/>
@@ -170,10 +180,13 @@ Form element used to enter multi-line text from keyboard.
 <img src="http://i40.tinypic.com/hrwhzm.png" alt="Text are form element"/>
 
 
-====== upload ======
-Form element used to handle file uploading. Finished uploads will be stored inside ''pt_process_instance_attch'' table.
+### upload
+Form element used to handle file uploading. Finished uploads will be stored as process attachments inside **pt_process_instance_attch** table.
 
-; examples
+###### attributes
+none
+
+###### examples
 
 ```xml
 <upload/>
