@@ -54,17 +54,17 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |-
 !style="border-style: solid; border-width: 0 1px 1px 0"| Column name
 !style="border-style: solid; border-width: 0 0 1px 0"| Type
-!style="border-style: solid; border-width: 0 0 1px 0"| Nullable
+!style="border-style: solid; border-width: 0 0 1px 0"| Required
 !style="border-style: solid; border-width: 0 0 1px 0"| Role
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| id
 |style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Primary key
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| configuration_id
 |style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| False
+|style="border-style: solid; border-width: 0"| True
 |style="border-style: solid; border-width: 0"| Foreign key to ''pt_files_checker_config.id''
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| folderAttributeName
@@ -74,7 +74,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| lookupRunningProcesses
 |style="border-style: solid; border-width: 0"| Boolean
-|style="border-style: solid; border-width: 0"| True
+|style="border-style: solid; border-width: 0"| False
 |style="border-style: solid; border-width: 0"| Lookup running processes. The running process is looked up using email subject (with removed tokens provided by subjectRemovables attribute, removed whitespaces and uppercased) matched to ProcessInstance.keyword.<br/><br/>When the process is initiated by email, ProcessInstance.keyword is filled with email subject using the algorithm presented above.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| newFolderPrefix
@@ -100,22 +100,22 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0 1px 0 0"| repositoryId
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository ID.<br/><br/>Default value is ''default''.
+|style="border-style: solid; border-width: 0"| CMIS repository ID.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| repositoryUser
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository user.<br/><br/>Default value is ''Administrator''.
+|style="border-style: solid; border-width: 0"| CMIS repository user.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| repositoryPassword
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository password.<br/><br/>Default value is ''Administrator''.
+|style="border-style: solid; border-width: 0"| CMIS repository password.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| rootFolderPath
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.<br/><br/>Default value is ''/processtool/docs''.
+|style="border-style: solid; border-width: 0"| CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.
 |-
 |style="border-style: solid; border-width: 0 1px 0 0"| runningProcessActionName
 |style="border-style: solid; border-width: 0"| String
@@ -125,10 +125,18 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |style="border-style: solid; border-width: 0 1px 0 0"| subFolder
 |style="border-style: solid; border-width: 0"| String
 |style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS subfolder name. Documents are stored in ''${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}''.<br/><br/>Default value is ''/processtool/test1''.
+|style="border-style: solid; border-width: 0"| CMIS subfolder name. Documents are stored in ''${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}''.
 |}
 
 
 === Sample configuration ===
 
-=== Sample template ===
+; Sample database configuration
+https://gist.github.com/1547456
+
+This configuration requires directory ''/D:/Aperte/tmp''. Inside this directory there should be subdirectories with names ''process_${ProcessInstance.internalId}'' or ''process-${ProcessInstance.externalKey}''. Inside every process subdirectory one can put any files that should be stored to CMIS repository. However no files are going to be processed, if there is no ''.finish'' file inside the directory. After uploading to CMIS repository all files are going to be deleted.
+
+=== Known limitations ===
+
+Please do note that on file system with journaling, e.g. NTFS, files may end up not being deleted after uploading to CMIS. This can result in CMIS runtime exception. 
+
