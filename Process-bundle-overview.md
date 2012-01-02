@@ -2,33 +2,30 @@ Aperte Workflow is designed to execute business processes using supplied BPM eng
 
 
 ## Process bundle
-
-Aperte Workflow distinguishes between a normal OSGI bundle and a process bundle by examining the content of standard manifest file, located in /META-INF/MANIFEST.MF. Process bundle must define '''ProcessTool-Process-Deployment''' header with the value of the java package name that provides additional process resources, e.g.:
+Aperte Workflow distinguishes between a normal OSGI bundle and a process bundle by examining the content of standard manifest file, located in /META-INF/MANIFEST.MF. Process bundle must define **ProcessTool-Process-Deployment** header with the value of the java package name that provides additional process resources, e.g.:
 
 ```
 ProcessTool-Process-Deployment: pl.net.bluesoft.rnd.pt.ext.liferayprocess
 ```
 
 Other possible headers include:
-* ProcessTool-Model-Enhancement - comma separated list of domain classes
-* ProcessTool-Step-Enhancement - comma separated list of process step implementation classes
-* ProcessTool-I18N-Property - contains the name of I18N property file used by this bundle
+1. ProcessTool-Model-Enhancement - comma separated list of domain classes
+2. ProcessTool-Step-Enhancement - comma separated list of process step implementation classes
+3. ProcessTool-I18N-Property - contains the name of I18N property file used by this bundle
 
 As the example of [Mule Plugin](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/mule-esb-plugin) shows, it is also possible to support your own headers in your OSGi plugin.
 
 
 ## Process resources
-
 Complete process definition (for jBPM4 Aperte Workflow package) consists of multiple files:
-* processdefinition.jpdl.xml - formal definition in jPDL language, **mandatory**
-* processtool-config.xml - mapping between jPDL steps and Aperte Workspace user interface configuration, **mandatory** 
-* queues-config.xml - definition of task queues/groups in the process, **mandatory**
+* processdefinition.jpdl.xml - formal definition in jPDL language, mandatory
+* processtool-config.xml - mapping between jPDL steps and Aperte Workspace user interface configuration, mandatory
+* queues-config.xml - definition of task queues/groups in the process, mandatory
 * processdefinition.png - image showing process flow, optional
 * processdefinition-logo.png - small process logo displayed inside Activities Portlet, optional
 
 
 ## Process bundle installation
-
 Copy the process bundle jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either _${aperte.workflow.home}/osgi-plugins_ or _${liferay.home}/osgi-plugins_.
 
 
