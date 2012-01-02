@@ -13,7 +13,7 @@ The Mule plugin allows other plugins to:
 
 === Plugin downloads ===
 
-The plugin source code can be obtained from its Aperte Workflow [https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/email-capture/ github repository].
+The plugin source code can be obtained from its Aperte Workflow [https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/mule-esb-plugin github repository].
 
 Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/ sourceforge repository].
 
