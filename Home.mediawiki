@@ -25,7 +25,7 @@
 * [[Mule ESB plugin]]
 * [[Process Deadlines plugin]]
 * [[Report Step plugin]]
-* [[User Data Widget plugin]]
+* [[UserData Widget plugin]]
 
 == Other ==
 * [[Updating Vaadin inside Liferay]]
