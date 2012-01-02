@@ -134,7 +134,8 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 ; Sample database configuration
 https://gist.github.com/1547456
 
-This configuration requires directory ''/D:/Aperte/tmp''. Inside this directory there should be subdirectories with names ''process_${ProcessInstance.internalId}'' or ''process-${ProcessInstance.externalKey}''. Inside every process subdirectory one can put any files that should be stored to CMIS repository. However no files are going to be processed, if there is no ''.finish'' file inside the directory. After uploading to CMIS repository all files are going to be deleted.
+This configuration takes ''D:/Aperte/tmp'' as plugin root directory. Inside root directory there should be subdirectories with names that contains process identification value e.g. ''process_${ProcessInstance.internalId}'' or ''process-${ProcessInstance.externalKey}''. Inside every process subdirectory one can put any files that should be stored to CMIS repository. However no files are going to be processed, if there is no ''.finish'' file inside this directory. After uploading to CMIS repository all files are going to be deleted.
+
 
 === Known limitations ===
 
