@@ -58,4 +58,8 @@ Deprecated, not used.
 Comment text that will be displayed as widget caption.
 
 
-=== Screenshot ===
+=== Example ===
+
+https://gist.github.com/1550331
+
+<br/></br><img src="http://i41.tinypic.com/64ezww.png"/>
