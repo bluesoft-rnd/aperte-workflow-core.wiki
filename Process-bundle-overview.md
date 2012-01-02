@@ -8,16 +8,16 @@ Aperte Workflow distinguishes between a normal OSGI bundle and a process bundle 
 ProcessTool-Process-Deployment: pl.net.bluesoft.rnd.pt.ext.liferayprocess
 ```
 
-Other possible headers include:
-1. ProcessTool-Model-Enhancement - comma separated list of domain classes
-2. ProcessTool-Step-Enhancement - comma separated list of process step implementation classes
-3. ProcessTool-I18N-Property - contains the name of I18N property file used by this bundle
+Other possible headers include
+* ProcessTool-Model-Enhancement - comma separated list of domain classes
+* ProcessTool-Step-Enhancement - comma separated list of process step implementation classes
+* ProcessTool-I18N-Property - contains the name of I18N property file used by this bundle
 
 As the example of [Mule Plugin](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/mule-esb-plugin) shows, it is also possible to support your own headers in your OSGi plugin.
 
 
 ## Process resources
-Complete process definition (for jBPM4 Aperte Workflow package) consists of multiple files:
+Complete process definition (for jBPM4 Aperte Workflow package) consists of multiple files
 * processdefinition.jpdl.xml - formal definition in jPDL language, mandatory
 * processtool-config.xml - mapping between jPDL steps and Aperte Workspace user interface configuration, mandatory
 * queues-config.xml - definition of task queues/groups in the process, mandatory
