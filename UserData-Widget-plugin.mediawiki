@@ -9,8 +9,8 @@ User Data Widget plugin serves as proof of concept integration between Aperte Wo
 
 === Provided widgets ===
 
-* [[Liferay User Data Widget]]
-* [[LDAP User Data Widget]]
+* [[Liferay UserData Widget]]
+* [[LDAP UserData Widget]]
 
 
 === Plugin downloads ===
