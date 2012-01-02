@@ -22,3 +22,5 @@ If one does not have this permission this widget will be displayed as read only.
 
 === Example ===
 
+https://gist.github.com/1550710
+<br/>
