@@ -30,7 +30,7 @@ CMIS repository root folder path. This path should already exist inside CMIS rep
 
 ====== subFolder ======
 
-CMIS subfolder name. If no name is given then no subfolder will be created and documents will be stored directly into process instance dir. 
+CMIS subfolder name. If no value is given then no subfolder is going to be created and documents will be stored directly into process instance directory. 
 
 
 ====== newFolderPrefix ======
