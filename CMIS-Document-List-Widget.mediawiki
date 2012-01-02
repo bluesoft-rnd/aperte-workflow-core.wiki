@@ -74,6 +74,29 @@ This permission is required to view the document list.
 
 === Example ===
 
-https://gist.github.com/1550331
+```xml
+<config.ProcessStateWidget className="CmisDocumentList" priority="20">
+    <permissions>
+        <config.ProcessStateWidgetPermission priviledgeName="EDIT" roleName=".*"/>
+    </permissions>
+    <attributes>
+        <config.ProcessStateWidgetAttribute name="repositoryAtomUrl" 
+                                            value="http://localhost:8080/nuxeo/atom/cmis"/>
+        <config.ProcessStateWidgetAttribute name="repositoryId" value="default"/>
+        <config.ProcessStateWidgetAttribute name="repositoryUser" value="Administrator"/>
+        <config.ProcessStateWidgetAttribute name="repositoryPassword" value="Administrator"/>
+        <config.ProcessStateWidgetAttribute name="rootFolderPath" value="/lr/submissions"/>
+        <config.ProcessStateWidgetAttribute name="subFolder" value="incoming"/>
+        <config.ProcessStateWidgetAttribute name="newFolderPrefix" value=""/>
+        <config.ProcessStateWidgetAttribute name="caption" value="Submission documents"/>
+        <config.ProcessStateWidgetAttribute name="required" value="false"/>
+        <config.ProcessStateWidgetAttribute name="comment">
+            <value>
+                Any documents about the submission should be uploaded here.
+            </value>
+        </config.ProcessStateWidgetAttribute>
+    </attributes>
+</config.ProcessStateWidget>
+```
 
 <br/></br><img src="http://i41.tinypic.com/64ezww.png"/>
