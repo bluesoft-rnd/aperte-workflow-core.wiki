@@ -14,7 +14,7 @@ Base Widgets plugin provides the basic set of widgets that can be reused or exte
 
 === Plugin downloads ===
 
-The plugin source code can be obtained from its Aperte Workflow [https://github.com/kdowbecki/aperte-workflow-core/tree/master/plugins/base-widgets/ github repository].
+The plugin source code can be obtained from its Aperte Workflow [https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/base-widgets/ github repository].
 
 Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/ sourceforge repository].
 
