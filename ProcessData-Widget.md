@@ -1,4 +1,4 @@
-Allows user to submit new or edit existing process values by hand. 
+This widget allows user to submit new or edit existing process instance variable. Because those values can be evaluated as different types (date, text, selection), ProcessData widget requires more flexibility than standard widgets. That's why it aggregates smaller components, that we refer to as _Form Elements_, to render itself.
 
 
 ## Configurable parameters
