@@ -1,7 +1,7 @@
-== Installation ==
+# Installation 
 * [[Quick start guide]]
 
-== Introduction ==
+# Introduction 
 * [[Architecture overview]]
 * [[Process bundle overview]]
 * [[Widget bundle overview]]
@@ -9,13 +9,13 @@
 * [[Automatic step bundle overview]]
 * [[Custom Aperte Workflow API bundle overview]]
 
-== Development ==
+# Development
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ]]
 * [[Creating simple process]]
 * [[Creating simple widgets]]
 
-== Plugins ==
+# Plugins 
 * [[Base Widgets plugin]]
 * [[BPM Notifications plugin]]
 * [[CMIS Widget plugin]]
@@ -27,5 +27,6 @@
 * [[Report Step plugin]]
 * [[UserData Widget plugin]]
 
-== Other ==
+
+# Other 
 * [[Updating Vaadin inside Liferay]]
