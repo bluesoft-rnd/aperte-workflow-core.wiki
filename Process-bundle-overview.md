@@ -1,7 +1,7 @@
 Aperte Workflow is designed to execute business processes using supplied BPM engine - e.g. [jBPM](http://www.jboss.org/jbpm). Although BPM engines provides some functionality out of the box or by 3rd party extensions, there still remains plenty of room for possible improvements especially if one wants to integrate the complete solution with Liferay or Rich User Interface.
 
 
-## Process bundle
+## Process bundle headers
 Aperte Workflow distinguishes between a normal OSGI bundle and a process bundle by examining the content of standard manifest file, located in /META-INF/MANIFEST.MF. Process bundle must define **ProcessTool-Process-Deployment** header with the value of the java package name that provides additional process resources, e.g.:
 
 ```
@@ -19,7 +19,7 @@ Other possible headers include:
 As the example of [Mule Plugin](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/mule-esb-plugin) shows, it is also possible to support your own headers in your OSGi plugin.
 
 
-## Process resources
+## Process bundle resources
 Complete process definition (for jBPM4 Aperte Workflow package) consists of multiple files
 <ul>
 <li>processdefinition.jpdl.xml - formal definition in jPDL language, mandatory</li>
@@ -34,5 +34,4 @@ Copy the process bundle jar into your existing Aperte Workflow installation. Pla
 
 
 ## Example process bundle
-
 Example of fully functional process bundle can be found inside [Aperte Workflow Core](https://github.com/bluesoft-rnd/aperte-workflow-core/) project, in [Liferay PoC Process](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/samples/liferay-poc-process) module.
