@@ -13,5 +13,4 @@ If set to '''true''' user must enter the comment in the current process step. De
 === Example ===
 
 https://gist.github.com/1550474
-
 <br/><br/><img src="http://i44.tinypic.com/zpu2r.png"/>
