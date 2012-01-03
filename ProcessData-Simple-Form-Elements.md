@@ -155,10 +155,7 @@ Form element used to select a single item out of predefined set of items. It's b
 Single item inside select form element values list.  
 
 ###### attributes
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
-|key|String|false|||
-|value|String|false|||
+
 
 ###### examples
 
