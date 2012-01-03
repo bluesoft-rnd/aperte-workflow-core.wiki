@@ -1,9 +1,9 @@
 This widget provides user list from LDAP V3 directory service. This implementation is based on [Java LDAP](http://www.openldap.org/jldap) library. This widget looks exactly like [[Liferay UserData Widget]].
 
 
-## Parameters
+## Attributes
 
-|**Parameter**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:----------:|:----------------|:-------|
 | descriptionAttr | String | False | cn | LDAP entry attribute used to obtain user description. If no attribute is given or the attribute does not exist, ''loginAttr'' will be used as description. |
 | ip | String | True | | LDAP server ip. |
