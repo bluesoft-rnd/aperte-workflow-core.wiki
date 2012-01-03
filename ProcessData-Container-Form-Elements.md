@@ -6,8 +6,8 @@ All container form elements support two attributes in addition to [[common attri
 
 |**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:-----------|:----------------|:-------|
-| spacing | Boolean | False | False | If set to true, container will provide additional [spacing](https://vaadin.com/api/com/vaadin/ui/Layout.SpacingHandler.html#setSpacing%28boolean%29) between children elements. |
-| widgets | Any Form Element | False | | List of form elements that are contained by this container. Any other form element can be used here, regardless of their nature or nesting. |
+| spacing | Boolean | False | False | If set to true, the container will provide additional [spacing](https://vaadin.com/api/com/vaadin/ui/Layout.SpacingHandler.html#setSpacing%28boolean%29) between children elements. |
+| widgets | Any Form Element | False | | List of form elements that are contained by this container. Any other form element can be used here, regardless of its nature or nesting. |
 
 ## List of elements
 
