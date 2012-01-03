@@ -28,7 +28,7 @@ Please note that documents are stored in ''${rootFolderPath}/${newFolderPrefix}$
 | VIEW | This permission is required to view the document list. |
 
 
-## Example
+## Examples
 
 ```xml
 <config.ProcessStateWidget className="CmisDocumentList" priority="20">
