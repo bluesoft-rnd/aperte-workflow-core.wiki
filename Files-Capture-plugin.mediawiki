@@ -1,135 +1,58 @@
 Files Capture plugin allows to perform a set of automated actions on Aperte Workflow processes. Each action is stored as separate rule and executed as part of bigger configuration. 
 
 
-=== Plugin capabilities ===
+## Plugin capabilities
 
 * Performing actions on tasks inside running processes.
-* Storing local files as process attachments inside any document repository that supports [http://en.wikipedia.org/wiki/Content_Management_Interoperability_Services CMIS] standard.
+* Storing local files as process attachments inside any document repository that supports [CMIS](http://en.wikipedia.org/wiki/Content_Management_Interoperability_Services) standard.
 
 
-=== Plugin downloads ===
+## Plugin downloads
 
-The plugin source code can be obtained from its Aperte Workflow [https://github.com/bluesfot-rnd/aperte-workflow-core/tree/master/plugins/files-capture/ github repository].
+The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesfot-rnd/aperte-workflow-core/tree/master/plugins/files-capture/).
 
-Compiled version can be downloaded with Aperte Workflow Bundle from [http://sourceforge.net/projects/aperteworkflow/ sourceforge repository].
-
-
-=== Plugin installation ===
-
-Copy the plugin jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either ''${aperte.workflow.home}/osgi-plugins'' or ''${liferay.home}/osgi-plugins''.
+Compiled version can be downloaded with Aperte Workflow Bundle from [sourceforge repository](http://sourceforge.net/projects/aperteworkflow/).
 
 
-=== Plugin configuration ===
+## Plugin installation
 
-==== Database configuration ====
-
-; pt_files_checker_config
-
-{|style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
-|-
-!style="border-style: solid; border-width: 0 1px 1px 0"| Column name
-!style="border-style: solid; border-width: 0 0 1px 0"| Type
-!style="border-style: solid; border-width: 0 0 1px 0"| Required
-!style="border-style: solid; border-width: 0 0 1px 0"| Role
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| id
-|style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Primary key
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| automaticUser
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Name of the user that will be visible as the author of all performed operations. It does not have to be an existing user.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| filesProperties
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Root runtime directory for the plugin. All subdirectories inside this directory are going to be evaluated. Any normal file is going to be deleted.
-|}
-
-; pt_files_checker_rule_config
-
-{|style="border-collapse: separate; border-spacing: 0; border-width: 1px; border-style: solid; border-color: #000; padding: 0"
-|-
-!style="border-style: solid; border-width: 0 1px 1px 0"| Column name
-!style="border-style: solid; border-width: 0 0 1px 0"| Type
-!style="border-style: solid; border-width: 0 0 1px 0"| Required
-!style="border-style: solid; border-width: 0 0 1px 0"| Role
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| id
-|style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Primary key
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| configuration_id
-|style="border-style: solid; border-width: 0"| Long
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Foreign key to ''pt_files_checker_config.id''
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| folderAttributeName
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders).<br/><br/>Default value is ''cmisFolderId''
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| lookupRunningProcesses
-|style="border-style: solid; border-width: 0"| Boolean
-|style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| Lookup running processes. The running process is looked up using email subject (with removed tokens provided by subjectRemovables attribute, removed whitespaces and uppercased) matched to ProcessInstance.keyword.<br/><br/>When the process is initiated by email, ProcessInstance.keyword is filled with email subject using the algorithm presented above.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| newFolderPrefix
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in ${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/.<br/><br/>Default value is ''pt_''.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| processIdSubjectLookupRegexp
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field ''processStepName''. This action will be performed on the process, propagating further its execution.<br/><br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| processTaskName
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| The name of the task. Must match ''BpmTask.taskName''.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| repositoryAtomUrl
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository Atom URL. If not provided, email attachments are ignored and not stored in CMIS.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| repositoryId
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository ID.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| repositoryUser
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository user.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| repositoryPassword
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| True
-|style="border-style: solid; border-width: 0"| CMIS repository password.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| rootFolderPath
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| runningProcessActionName
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field processStepName. This action will be performed on the process, propagating further its execution.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.
-|-
-|style="border-style: solid; border-width: 0 1px 0 0"| subFolder
-|style="border-style: solid; border-width: 0"| String
-|style="border-style: solid; border-width: 0"| False
-|style="border-style: solid; border-width: 0"| CMIS subfolder name. Documents are stored in ''${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}''.
-|}
+Copy the plugin jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either _${aperte.workflow.home}/osgi-plugins_ or _${liferay.home}/osgi-plugins_.
 
 
-=== Sample configuration ===
+## Plugin configuration 
+
+### Database configuration
+
+#### pt_files_checker_config
+
+|**Column name**|**Type**|**Required**|**Default value**|**Role**|
+|:--------------|:-------|:-----------|:----------------|:-------|
+| id | Long | True | | Primary key |
+| automaticUser | String | True | | Name of the user that will be visible as the author of all performed operations. It does not have to be an existing user. |
+| filesProperties | String | True | Root runtime directory for the plugin. All subdirectories inside this directory are going to be evaluated. Any normal file is going to be deleted. |
+
+#### pt_files_checker_rule_config
+
+|**Column name**|**Type**|**Required**|**Default value**|**Role**|
+|:--------------|:-------|:-----------|:----------------|:-------|
+| id | Long | True | | Primary key |
+| configurationId | Long | True | | Foreign key on _pt_files_checker_config.id_ |
+| folderAttributeName | String | True | cmisFolderId | Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders). |
+| lookupRunningProcesses | Boolean | False | | Lookup running processes. The running process is looked up using email subject (with removed tokens provided by _subjectRemovables_ attribute, removed whitespaces and uppercased) matched to _ProcessInstance.keyword_.|
+| newFolderPrefix | String | False | pt_ | Prefix used when creating a folder dedicated to a process instance on CMIS. |
+| processIdSubjectLookupRegexp | String | True | When _processIdSubjectLookupRegexp_ is defined and matched and also matching process has been found and matches field _processStepName_. This action will be performed on the process, propagating further its execution.<br/>The regexp should contain one grouping, which will allow the engine to extract _ProcessInstance.externalKey_.<br/>The process to be propagated further has to be waiting in a task in a special task. |
+| processTaskName | String | False | The name of the task. Must match _BpmTask.taskName_. |
+| repositoryAtomUrl | String | True | CMIS repository Atom URL. If not provided, email attachments are ignored and not stored in CMIS. | 
+| repositoryId | String | True | | CMIS repository ID. |
+| repositoryUser | String | True | | CMIS repository user. |
+| repositoryPassword | String | True | | CMIS repository password. |
+| rootFolderPath | String | False | | CMIS repository root folder path. In this root folder, a folder with process name and prefixed with _newFolderPrefix_ is created. In this folder, a sub-folder with a name _subFolder_ is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them. |
+| runningProcessActionName | String | False | | When _processIdSubjectLookupRegexp_ is defined and matched and also matching process has been found and matches field _processStepName_. This action will be performed on the process, propagating further its execution.<br/>The process to be propagated further has to be waiting in a task in a special task. | subFolder | String | False | | CMIS subfolder name. |
+
+Documents are stored in _${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/_ inside CMIS repository.
+
+
+## Sample configuration
 
 ```sql
 INSERT INTO PT_FILES_CHECKER_CONFIG
@@ -171,10 +94,10 @@ VALUES      (92999932,
              'aw_process');
 ```
 
-This configuration takes ''D:/Aperte/tmp'' as plugin root directory. Inside root directory there should be subdirectories with names that contains process identification value e.g. ''process_${ProcessInstance.internalId}'' or ''process-${ProcessInstance.externalKey}''. Inside every process subdirectory one can put any files that should be stored to CMIS repository. However no files are going to be processed, if there is no ''.finish'' file inside this directory. After uploading to CMIS repository all files are going to be deleted.
+This configuration takes _D:/Aperte/tmp_ as plugin runtime root directory. Plugin expects subdirectories with names that contains process identification value e.g. _process_${ProcessInstance.internalId}_ or _process-${ProcessInstance.externalKey}_ inside it's runtime root directory. Inside any of mentioned subdirectories one can put any files that should be stored to CMIS repository. However no files are going to be processed, if there is no _.finish_ file inside this directory. After uploading to CMIS repository all files are going to be deleted.
 
 
-=== Known limitations ===
+## Known limitations
 
 Please do note that on file system with journaling, e.g. NTFS, files may end up not being deleted after uploading to CMIS. This can result in CMIS runtime exception. 
 
