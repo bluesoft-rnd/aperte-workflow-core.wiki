@@ -5,7 +5,7 @@ Allows to group other widgets inside a vertical structure.
 
 |**Parameter**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:----------:|:----------------|:-------|
-| caption | String | False | | Value is going to be used as the caption text. |
+| caption | String | False | | Allows to set the caption text |
 
 
 ## Permissions
