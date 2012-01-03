@@ -3,9 +3,9 @@ This widget allows user to submit new or update existing files correlated with p
 Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}_ directory.
 
 
-## Parameters
+## Attributes
 
-|**Parameter**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:----------:|:----------------|:-------|
 | repositoryAtomUrl | String | True | | CMIS repository Atom URL. |
 | repositoryUser | String | True | | CMIS repository user. |
