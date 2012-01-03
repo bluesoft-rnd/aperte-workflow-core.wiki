@@ -9,7 +9,7 @@ There are no additional attributes specific only to simple form elements. That m
 
 
 ### checkbox
-Form element used to display a simple two-state switch. It's based on Vaadin [CheckBox](https://vaadin.com/api/com/vaadin/ui/CheckBox.html) component. 
+Form element used to display a simple two-state switch. It is based on Vaadin [CheckBox](https://vaadin.com/api/com/vaadin/ui/CheckBox.html) component. 
 
 ###### attributes
 
@@ -27,7 +27,7 @@ Form element used to display a simple two-state switch. It's based on Vaadin [Ch
 
 
 ### date
-Form element used to display and edit date and time value. It's based on Vaadin [DateField](https://vaadin.com/api/com/vaadin/ui/DateField.html) component. By default this field is set to [day resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY).
+Form element used to display and edit date and time value. It is based on Vaadin [DateField](https://vaadin.com/api/com/vaadin/ui/DateField.html) component. By default this field is set to [day resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY).
 
 ###### attributes
 
@@ -49,7 +49,7 @@ Form element used to display and edit date and time value. It's based on Vaadin 
 
 
 ### input
-Form element used to enter short text from keyboard. It's based on Vaadin [TextField](https://vaadin.com/api/com/vaadin/ui/TextField.html) component.
+Form element used to enter short text from keyboard. It is based on Vaadin [TextField](https://vaadin.com/api/com/vaadin/ui/TextField.html) component.
 
 ###### attributes
 
@@ -75,7 +75,7 @@ Form element used to enter short text from keyboard. It's based on Vaadin [TextF
 
 
 ### label
-Form element used to display non-editable text. It's based on Vaadin [Label](https://vaadin.com/api/com/vaadin/ui/Label.html) component.
+Form element used to display non-editable text. It is based on Vaadin [Label](https://vaadin.com/api/com/vaadin/ui/Label.html) component.
 
 ###### attributes
 
@@ -94,7 +94,7 @@ Form element used to display non-editable text. It's based on Vaadin [Label](htt
 
 
 ### link 
-Form element used to display simple textual link to other resource. It's based on Vaadin [Link](https://vaadin.com/api/com/vaadin/ui/Link.html) component. 
+Form element used to display simple textual link to other resource. It is based on Vaadin [Link](https://vaadin.com/api/com/vaadin/ui/Link.html) component. 
 
 ###### attributes
 
@@ -122,7 +122,7 @@ Form element used to embed scripting into the page.
 
 
 ### select
-Form element used to select a single item out of predefined set of items. It's based on Vaadin [Select](https://vaadin.com/api/com/vaadin/ui/Select.html) component.
+Form element used to select a single item out of predefined set of items. It is based on Vaadin [Select](https://vaadin.com/api/com/vaadin/ui/Select.html) component.
 
 ###### elements
 
