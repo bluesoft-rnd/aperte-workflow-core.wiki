@@ -1,9 +1,9 @@
 This widget provides user list from Liferay database by using the [UserService](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/service/UserService.html) mechanism. User list is narrowed to default company and specific user role. This widget looks exactly like [[LDAP UserData Widget]].
 
 
-## Parameters
+## Attributes
 
-|**Parameter**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:----------:|:----------------|:-------|
 | roleName | String | True | User | The name of the user role. |
 | required | Boolean | False | False | If set to true, one will be required to select user from the list.
