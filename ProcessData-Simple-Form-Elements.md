@@ -158,8 +158,8 @@ Single item inside select form element values list.
 
 |**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
-|key|String|false|||
-|value|String|false|||
+|key|String|false||key is used to distinguish current selection|
+|value|String|false||value is a text presented in the user interface|
 
 ###### examples
 
@@ -175,7 +175,6 @@ Single item inside select form element values list.
 
 ### text
 Form element used to enter multi-line text from keyboard.
-
 
 ###### attributes
 
