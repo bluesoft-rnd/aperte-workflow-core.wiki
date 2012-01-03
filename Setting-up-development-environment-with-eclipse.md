@@ -1,0 +1,49 @@
+This tutorial covers basic way of creating fully functional Aperte Workflow development environment with Eclipse IDE. Most important steps were covered here, however it's assumed one already have some experience with Eclipse. That's why some trivial steps are not explained here.
+
+## Install Eclipse IDE
+1. Download [Eclipse IDE](http://www.eclipse.org). Although one can choose from many preconfigured bundles we suggest _Eclipse IDE for Java EE Developers_ because it comes with quite a lot of useful features already installed, some of which are essential during development in Aperte Workflow environment. 
+2. Unpack Eclipse (from now on we refer to this directory as _$ECLIPSE_HOME_)
+3. Make sure Eclipse is running using JDK. You can ensure this by adding _-vm_ option to _$ECLIPSE_HOME/eclipse.ini_ e.g.
+```-vm C:/Program Files (x86)/Java/jdk1.6.0_30/bin```
+
+## Install optional Eclipse Plugins 
+To speed up the development process by automating some common operations, one may want to consider installing few additional Eclipse plugins.
+
+### Maven integrtion (M2 plugin)
+[Plugin home page](http://eclipse.org/m2e/)
+
+Entire Aperte Workflow Core is build with Maven.
+
+### Liferay integration (Liferay IDE plugin) 
+[Plugin home page](http://www.liferay.com/community/wiki/-/wiki/Main/Liferay+IDE)
+
+This plugin provides some useful features for developing Liferay specific projects, as well as provides integration with Your local portal installation. If You do not plan to manage Liferay instance from Your IDE it might not be needed.
+
+### jBPM v4.4 designer (GPD plugin) 
+[Plugin installation guide](http://docs.jboss.com/jbpm/v4/userguide/html_single/#d0e660)
+
+Provides graphical interface for designing processes with jPDL.
+
+### Git integration (EGit plugin)
+[Plugin home page](http://eclipse.org/egit/)
+
+Aperte Workflow Core is hosted with Git and one may want to access it's repository on Github. Otherwise, this plugin is not needed.
+
+
+## Configure runtime environment with Liferay
+1. Download [Liferay Portal](http://www.liferay.com). We suggest using _Liferat Portal Community Edition 6.0.6 bundled with Tomcat_ for development environment.
+2. Unpack Liferay  (from now on we refer to this directory as _$LIFERAY_HOME_).
+3. [[Update Vaadin|Updating Vaadin inside Liferay]] to the version used by Aperte Workflow.
+
+### Starting Liferay from Eclipse
+1. Open _File > New > Other ..._
+2. Select _Server_. Press Next.
+3. Choose _Liferay, Inc > Liferay v6.0 CE Server (Tomcat 6)_. Press Next.
+4. Set _Liferay Tomcat Directory_ 
+
+### Starting Liferay from Tomcat scripts
+
+## Supported versions
+This tutorial was prepared and tested on:
+* Eclipse 3.6 Helios
+* Apache Maven 3.0.3
