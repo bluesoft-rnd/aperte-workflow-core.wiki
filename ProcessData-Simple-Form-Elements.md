@@ -151,7 +151,6 @@ Form element used to select a single item out of predefined set of items. It's b
 
 <img src="http://i40.tinypic.com/2sb8le9.png" alt="Select form element example"/>
 
-
 ### item
 Single item inside select form element values list.  
 
@@ -161,7 +160,19 @@ Single item inside select form element values list.
 |key|String|false|||
 |value|String|false|||
 
-### <text>
+###### examples
+
+```xml
+<select caption="Preferred size of coffee" required="true" bind="coffee_size">
+    <item key="1" value="Small" />
+    <item key="2" value="Medium" />
+    <item key="5" value="Huge" />
+</select>
+```
+
+<img src="http://i40.tinypic.com/2sb8le9.png" alt="Select form element example"/>
+
+### text
 Form element used to enter multi-line text from keyboard.
 
 
