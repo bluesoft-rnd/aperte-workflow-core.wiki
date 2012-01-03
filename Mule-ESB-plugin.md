@@ -6,6 +6,7 @@ Mule ESB version 3.2 (CE) is provided as one of OSGi Aperte Workflow plugins, wi
 ## Plugin capabilities
 
 The Mule plugin allows other plugins to:
+
 * Deploy simple Mule services as OSGi plugins - with any kind of inbound endpoint, not only vm:// 
 * Access powerful MuleClient instance directly
 * Invoke services provided by Mule as a process step. These services will receive process instance data as an input. The result of the process step can be used to update process instance data or to direct further process execution.
