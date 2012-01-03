@@ -29,38 +29,42 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 
 #### pt_email_checker_config
 
-|**Column name**|**Type**|**Required**|**Role**|
-|:--------------|:-------|:-----------|:-------|
-|id|Long|True|Primary key|
-|automaticUser|String|True|Name of the user that will be visible as the author of all performed operations. It does not have to be an existing Aperte Worklflow user.|
-|mailSessionProperties|String|True|Configuration in properties format that will be used to connect to mail server. See Java Mail specification for details.|
+|**Column name**|**Type**|**Required**|**Default value**|**Role**|
+|:--------------|:-------|:-----------|:----------------|:-------|
+| id | Long | True | | Primary key |
+| automaticUser | String | True | | Name of the user that will be visible as the author of all performed operations. It does not have to be an existing Aperte Worklflow user. |
+| mailSessionProperties | String | True | | Configuration in properties format that will be used to connect to mail server. See Java Mail specification for details. |
 
 #### pt_email_checker_rule_config
 
-|**Column name**|**Type**|**Required**|**Role**|
-|:--------------|:-------|:-----------|:-------|
-| id | Long | True | Primary key |
-| configuration_id | Long | True | Foreign key on _pt_email_checker_config.id_ |
-| folderAttributeName | String | True | Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders). Default value is ''cmisFolderId''. |
-| lookupRunningProcesses | Boolean | True | Lookup running processes. The running process is looked up using email subject (with removed tokens provided by subjectRemovables attribute, removed whitespaces and uppercased) matched to ProcessInstance.keyword.<br/>When the process is initiated by email, ProcessInstance.keyword is filled with email subject using the algorithm presented above. |
-| newFolderPrefix | String | True | Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in _${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/_. Default value is ''pt_''.|
-| omitTextAttachments | Boolean | True | Should attachments of unknown or text/* content-type be added published do CMIS
-| processCode |String|True|Process code to start. Must match _ProcessDefinitionConfig.bpmDefinitionKey_ value.
-| processIdSubjectLookupRegexp | String | True |When _processIdSubjectLookupRegexp_ is defined and matched and also matching process has been found and matches field _processStepName_. This action will be performed on the process, propagating further its execution.<br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of _runningProcessActionName_ and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process. Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.|
-| processTaskName | String | True | The name of the task. Must match _BpmTask.taskName_. |
-| recipientRegexp | String | True | Java regular expression that matches email recipient (both name and email address). If the recipient does not match, email is ignored for this rule. Empty field means that recipient is not validated. |
-| repositoryAtomUrl | String | True | CMIS repository Atom URL. If not provided, email attachments are ignored and not stored in CMIS. |
-| repositoryId | String | True | CMIS repository ID.<br/><br/>Default value is ''default''. |
-| repositoryUser | String | True | CMIS repository user.<br/><br/>Default value is ''Administrator''. |
-| repositoryPassword | String| True| CMIS repository password.<br/><br/>Default value is ''Administrator''. |
-| rootFolderPath | String | True | CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them.<br/><br/>Default value is ''/processtool/docs''. |
-| runningProcessActionName | String | True | When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field processStepName. This action will be performed on the process, propagating further its execution.<br/><br/>The process to be propagated further has to be waiting in a task in a special task.<br/><br/>It is worth mentioning, that different combinations of ''runningProcessActionName'' and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process.<br/><br/>Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used. |
-| senderRegexp | String | True | Java regular expression that matches email sender (both name and email address). If the sender does not match, email is ignored for this rule. Empty field means that sender is not validated. |
-| startNewProcesses | Boolean | True | Should a new process be started when no running process has been matched. |
-| subjectRegexp | String| True | Java Regular Expression that matches email subject. If the subject does not match, email is ignored for this rule. Empty field means that subject is not validated. |
-| subFolder | String | True | CMIS subfolder name. Documents are stored in ''${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}''.<br/><br/>Default value is ''/processtool/test1''.|
-| subjectRemovables | String| True | Tokens removed from subject. Used for matching of processes using ''lookupRunningProcess'' mechanism. Tokens are separated by ''\\s'' java regular expression. |
+|**Column name**|**Type**|**Required**|**Default value**|**Role**|
+|:--------------|:-------|:-----------|:----------------|:-------|
+| id | Long | True | | Primary key |
+| configuration_id | Long | True | | Foreign key on _pt_email_checker_config.id_ |
+| folderAttributeName | String | True | cmisFolderId | Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders). |
+| lookupRunningProcesses | Boolean | True | | Lookup running processes. The running process is looked up using email subject (with removed tokens provided by _subjectRemovables_ attribute, removed whitespaces and uppercased) matched to _ProcessInstance.keyword_.<br/>When the process is initiated by email, ProcessInstance.keyword is filled with email subject using the algorithm presented above. |
+| newFolderPrefix | String | True | pt_ | Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in _${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/_. |
+| omitTextAttachments | Boolean | True | | Should attachments of unknown or text/* content-type be added published do CMIS
+| processCode | String | True | | Process code to start. Must match _ProcessDefinitionConfig.bpmDefinitionKey_ value.
+| processIdSubjectLookupRegexp | String | True | | When _processIdSubjectLookupRegexp_ is defined and matched and also matching process has been found and matches field _processStepName_. This action will be performed on the process, propagating further its execution.<br/>The regexp should contain one grouping, which will allow the engine to extract ''ProcessInstance.externalKey''.<br/>The process to be propagated further has to be waiting in a task in a special task. |
+| processTaskName | String | True | | The name of the task. Must match _BpmTask.taskName_. |
+| recipientRegexp | String | True | | Java regular expression that matches email recipient (both name and email address). If the recipient does not match, email is ignored for this rule. Empty field means that recipient is not validated. |
+| repositoryAtomUrl | String | True | | CMIS repository Atom URL. If not provided, email attachments are ignored and not stored in CMIS. |
+| repositoryId | String | True | default | CMIS repository ID. |
+| repositoryUser | String | True | Administrator | CMIS repository user. |
+| repositoryPassword | String| True | Administrator | CMIS repository password. |
+| rootFolderPath | String | True | /processtool/<br/>docs | CMIS repository root folder path. In this root folder, a folder with process name and prefixed with ''newFolderPrefix'' is created. In this folder, a sub-folder with a name ''subFolder'' is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them. |
+| runningProcessActionName | String | True | | When ''processIdSubjectLookupRegexp'' is defined and matched and also matching process has been found and matches field processStepName. This action will be performed on the process, propagating further its execution.<br/>The process to be propagated further has to be waiting in a task in a special task.|
+| senderRegexp | String | True | | Java regular expression that matches email sender (both name and email address). If the sender does not match, email is ignored for this rule. Empty field means that sender is not validated. |
+| startNewProcesses | Boolean | True | | Should a new process be started when no running process has been matched. |
+| subjectRegexp | String| True | | Java Regular Expression that matches email subject. If the subject does not match, email is ignored for this rule. Empty field means that subject is not validated. |
+| subFolder | String | True | /processtool/<br/>test1 | CMIS subfolder name. |
+| subjectRemovables | String| True | | Tokens removed from subject. Used for matching of processes using _lookupRunningProcess_ mechanism. Tokens are separated by _\\s_ java regular expression. |
 
+
+Documents are stored in _${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}_ path inside CMIS repository.
+
+It is worth mentioning, that different combinations of _runningProcessActionName_ and ''processIdSubjectLookupRegexp'' can provide simple decisions for a process. Email's sender address will be marked as a decision source, so there should exist some kind of regexp on sender's email and some verification of sender (e.g. SMTP AUTH) should be used.
 
 
 ## Sample configuration
