@@ -15,7 +15,7 @@ CMIS Widget plugin provides convenient way to store files correlated with Aperte
 
 The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/cmis-widget/).
 
-Compiled version can be downloaded with Aperte Workflow Bundle from [sourceforge repositor](http://sourceforge.net/projects/aperteworkflow/).
+Compiled version can be downloaded with Aperte Workflow Bundle from [sourceforge repository](http://sourceforge.net/projects/aperteworkflow/).
 
 
 ## Plugin installation
