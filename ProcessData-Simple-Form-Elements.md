@@ -31,6 +31,7 @@ Form element used to display a simple two-state switch. It's based on Vaadin [Ch
 Form element used to display and edit date and time value. It's based on Vaadin [DateField](https://vaadin.com/api/com/vaadin/ui/DateField.html) component. By default this field is set to [day resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY).
 
 ###### attributes
+
 |**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |format|String|true||The [format](https://vaadin.com/api/com/vaadin/ui/DateField.html#setDateFormat%28java.lang.String%29) of the date field.|
