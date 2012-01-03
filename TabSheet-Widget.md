@@ -1,8 +1,8 @@
 Allows to group other widgets in tab structures, using Vaadin [TabSheet](https://vaadin.com/api/com/vaadin/ui/TabSheet.html) component. For each tab name inside, caption of underlying children component is going to be used.
 
-## Parameters
+## Attributes
 
-This widget does not support parameters.
+This widget does not support attributes.
 
 ## Permissions
 
