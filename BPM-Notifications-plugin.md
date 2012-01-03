@@ -49,8 +49,8 @@ Plugin runtime configuration is based on following database tables. Because the 
 |:--------------|:-------|:-----------|:----------------|:-------|
 | id | Long | True | | Primary key |
 | sender | String | True | | Sender address, as expected by Java Mail [InternetAddress](http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29) |
-| subjectTemplate | String | True | | Name of the template that will be used to render subject. Assuming that notification content template name is _myname_, the corresponding subject template should have it's name matching _myname__subject_. |
-| templateBody | String | True | | Content of the template, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29)|
+| subjectTemplate | String | True | | Content of the template that will be rendered as message subject, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29) |
+| templateBody | String | True | | Content of the template, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29) |
 | templateName | String | True | |  Name of the template |
 
 ### Properties configuration 
