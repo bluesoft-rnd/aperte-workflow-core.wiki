@@ -40,7 +40,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |**Column name**|**Type**|**Required**|**Default value**|**Role**|
 |:--------------|:-------|:-----------|:----------------|:-------|
 | id | Long | True | | Primary key |
-| configuration_id | Long | True | | Foreign key on _pt_email_checker_config.id_ |
+| configurationId | Long | True | | Foreign key on _pt_email_checker_config.id_ |
 | folderAttributeName | String | True | cmisFolderId | Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders). |
 | lookupRunningProcesses | Boolean | True | | Lookup running processes. The running process is looked up using email subject (with removed tokens provided by _subjectRemovables_ attribute, removed whitespaces and uppercased) matched to _ProcessInstance.keyword_.<br/>When the process is initiated by email, ProcessInstance.keyword is filled with email subject using the algorithm presented above. |
 | newFolderPrefix | String | True | pt_ | Prefix used when creating a folder dedicated to a process instance on CMIS. Documents are stored in _${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/_. |
