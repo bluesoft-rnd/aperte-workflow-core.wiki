@@ -29,6 +29,6 @@ This approach assumes one have previously installed and configured Liferay Porta
 4. Download the latest WAR archive from [[http://sourceforge.net/projects/aperteworkflow/]].
 5. Copy the WAR archive into _$LIFERAY_HOME/deploy_ directory. The portlet should be installed by Liferay shortly after this.
 6. Navigate to Liferay page inside browser.
-7. From the top bar select _Add > More_. Now You should see new Aperte Workflow group with four portlets, as in the picture below <img src="http://i44.tinypic.com/4gvh0.png" alt="Aperte Workflow Portlets" />
+7. From the top bar select _Add > More_. Now You should see new Aperte Workflow group with four portlets, as in the picture below [[/images/liferay/aperte-workflow-portlets-adding.png]]
 8. Drag or add the _Aperte Workflow Activities portlet_ to the page.
 9. You can put any additional Aperte Workflow plugins (widgets, mule plugin, process definitions) into _osgi-plugins_ directory - they should be detected and deployed automatically.
