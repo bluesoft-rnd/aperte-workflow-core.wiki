@@ -1,3 +1,5 @@
+[[/images/logo.png]]
+
 ## Installation 
 * [[Quick start guide]]
 
