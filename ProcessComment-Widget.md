@@ -1,6 +1,6 @@
 This widget allows user to submit their comments to pending BPM processes. Comments editor supports advanced formatting with [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) component. 
 
-## Configurable parameters
+## Parameters
 
 |**Parameter**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:----------:|:----------------|:-------|
@@ -18,7 +18,7 @@ This widget allows user to submit their comments to pending BPM processes. Comme
 | VIEW | Allows to view comment list. |
 
 
-## Example
+## Examples
 
 ```xml
 <config.ProcessStateWidget className="ProcessComments" priority="99">
