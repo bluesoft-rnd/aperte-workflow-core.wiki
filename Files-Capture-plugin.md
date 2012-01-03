@@ -94,7 +94,11 @@ VALUES      (92999932,
              'aw_process');
 ```
 
-This configuration takes _D:/Aperte/tmp_ as plugin runtime root directory. Plugin expects subdirectories with names that contains process identification value e.g. _process_${ProcessInstance.internalId}_ or _process-${ProcessInstance.externalKey}_ inside it's runtime root directory. Inside any of mentioned subdirectories one can put any files that should be stored to CMIS repository. However no files are going to be processed, if there is no _.finish_ file inside this directory. After uploading to CMIS repository all files are going to be deleted.
+This configuration takes _D:/Aperte/tmp_ as plugin runtime root directory. 
+
+Plugin expects subdirectories with names that contains process identification value e.g. _process_${ProcessInstance.internalId}_ or _process-${ProcessInstance.externalKey}_ inside it's runtime root directory. Inside any of mentioned subdirectories one can put any files that should be stored to CMIS repository. 
+
+However no files are going to be processed, if there is no _.finish_ file inside this directory. After uploading to CMIS repository all files are going to be deleted.
 
 
 ## Known limitations
