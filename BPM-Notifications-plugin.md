@@ -71,5 +71,4 @@ INSERT INTO PT_EXT_BPM_NOTIFY_TEMPLATE(ID, SENDER, SUBJECTTEMPLATE, TEMPLATENAME
 VALUES (9999973, 'test@aperteworkflow.org', NULL, 'my-bpm-notification__subject', 'New notification for ${process.externalKey} process');
 ```
 
-## Sample template 
 
