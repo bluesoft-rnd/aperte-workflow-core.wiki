@@ -62,13 +62,13 @@ Plugin runtime configuration is based on following database tables. Because the 
 
 ```sql
 INSERT INTO PT_EXT_BPM_NOTIFY_CONFIG(ID, ACTIVE, NOTIFYEMAILADDRESSES, NOTIFYTASKASSIGNEE, PROCESSTYPEREGEX, SENDHTML, SKIPNOTIFICATION, STATEREGEX, TEMPLATENAME)
-VALUES (9999971, TRUE, 'someone1@aperteworkflow.org,someone2@aperteworkflow.org', TRUE, 'liferaysymposium', TRUE, FALSE, '.*', 'my-bpm-notification');
+VALUES (9999971, TRUE, 'someone1@aperteworkflow.org,someone2@aperteworkflow.org', TRUE, '.*', TRUE, FALSE, '.*', 'state-bpm-notification');
 
 INSERT INTO PT_EXT_BPM_NOTIFY_TEMPLATE(ID, SENDER, SUBJECTTEMPLATE, TEMPLATENAME, TEMPLATEBODY)
-VALUES (9999972, 'test@aperteworkflow.org', 'my-bpm-notification__subject', 'my-bpm-notification', 'This notification is send because of process with externalKey <b>${process.externalKey}</b> experienced a state change triggered by user <b>${user.login}</b>.<br/><br/>This is also a valid Freemarker template, one can use most of the language features.<br/><br/><#assign x=3><#list 1..x as i>${i}</#list>');
+VALUES (9999972, 'test@aperteworkflow.org', 'New state of ${process.internalId} - ${process.state}', 'state-bpm-notification', 'Process <b>${process.internalId}</b> experienced a state change to <b>${process.state}</b>, triggered by user <b>${user.login}</b>.<br/><br/>This is also a valid Freemarker template, one can use most of the language features.<br/><br/><#assign x=3><#list 1..x as i>${i}</#list>');
 
-INSERT INTO PT_EXT_BPM_NOTIFY_TEMPLATE(ID, SENDER, SUBJECTTEMPLATE, TEMPLATENAME, TEMPLATEBODY)
-VALUES (9999973, 'test@aperteworkflow.org', NULL, 'my-bpm-notification__subject', 'New notification for ${process.externalKey} process');
+
+
 ```
 
 
