@@ -4,7 +4,7 @@ This tutorial will show you how to create a simple process with both human and a
 
 ## Create new Maven project
 
-Because your process will be distributed as an OSGi bundle, you won't be able to run it directly from the IDE. That's why it's convenient to set up the project with automatic build system. 
+Because your process will be distributed as an OSGi bundle, it won't be easy to run it directly from the IDE. That's why it's convenient to set up the project with automatic build system. 
 
 1. Select _New > Other ..._, pick _Maven Project_ and press Next
 2. Currently there are no predefined archetypes for Aperte Workflow bundles so check _Create Simple Project (skip archetype selection)_ and press Next.
