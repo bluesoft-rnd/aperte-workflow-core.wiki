@@ -1,5 +1,6 @@
 Simple form elements, as a part of [[ProcessData widget]], are used to render one particular form component e.g. input or checkbox field. They provide no means to to influence their relative positions, so [[container form elements|ProcessData Container Form Elements]] should be used for this task.
 
+[TOC]
 
 ## Common attributes
 
