@@ -25,3 +25,21 @@ This widget provides user list from LDAP V3 directory service. This implementati
 
 ## Example
 
+```xml
+<config.ProcessStateWidget className="LdapUserData" priority="10">
+    <permissions>
+        <config.ProcessStateWidgetPermission priviledgeName="EDIT" roleName=".*"/>
+    </permissions>
+    <attributes>
+        <config.ProcessStateWidgetAttribute name="ip" value="127.0.0.1"/>
+        <config.ProcessStateWidgetAttribute name="port" value="389"/>
+        <config.ProcessStateWidgetAttribute name="loginDN" value="admin"/>
+        <config.ProcessStateWidgetAttribute name="password" value="admin"/>
+        <config.ProcessStateWidgetAttribute name="caption" value="Analyst"/>
+        <config.ProcessStateWidgetAttribute name="required" value="false"/>
+        <config.ProcessStateWidgetAttribute name="comment" value="This widget does nothing, except showing 
+                us integration with LDAP - fetching users list. The select user's login will be available 
+                to the BPM engine."/>
+    </attributes>
+</config.ProcessStateWidget>
+```
