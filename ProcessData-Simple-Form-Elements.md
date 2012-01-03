@@ -165,7 +165,8 @@ Single item inside select form element values list.
 ### text
 Form element used to enter multi-line text from keyboard.
 
-; attributes
+###### attributes
+
 |**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |rich|Boolean|false|false|If set to true element is going to be constructed with [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) and support rich text editing.|
