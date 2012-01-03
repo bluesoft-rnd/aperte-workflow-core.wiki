@@ -13,9 +13,9 @@
 
 ## Development
 * [[Setting up development environment with Eclipse]]
-* [[Setting up development environment with IntelliJ]]
+* [[Setting up development environment with IntelliJ IDEA Community Edition]]
 * [[Creating simple process]]
-* [[Creating simple widgets]]
+* [[Creating sample widgets]]
 
 
 ## Plugins 
