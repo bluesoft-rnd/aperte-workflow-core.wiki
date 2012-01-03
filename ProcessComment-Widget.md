@@ -8,6 +8,16 @@ This widget allows user to submit their comments to pending BPM processes. Comme
 | mustAddComment | Boolean | False | False | If set to true, user must enter the comment in the current process step. |
 
 
+## Permissions
+
+|**Permission**|**Role**|
+|:-------------|:-------|
+| ADD | Required to add new comments. Allows to view comment list. |
+| EDIT | Required to edit own comments. Allows to view comment list. |
+| EDIT_ALL | Required to edit all comments. Allows to view comment list. |
+| VIEW | Allows to view comment list. |
+
+
 ## Example
 
 ```xml
