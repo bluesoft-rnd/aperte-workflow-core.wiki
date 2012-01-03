@@ -1,7 +1,7 @@
 This widget provides user list from Liferay database by using the [UserService](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/service/UserService.html) mechanism. User list is narrowed to default company and specific user role. This widget looks exactly like [[LDAP UserData Widget]].
 
 
-## Configurable parameters
+## Parameters
 
 |**Parameter**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:----------:|:----------------|:-------|
@@ -16,7 +16,7 @@ This widget provides user list from Liferay database by using the [UserService](
 | EDIT | If one does not have this permission this widget will be displayed as read only. |
 
 
-## Example
+## Examples
 
 ```xml
 <config.ProcessStateWidget className="LiferayUserData" priority="10">
