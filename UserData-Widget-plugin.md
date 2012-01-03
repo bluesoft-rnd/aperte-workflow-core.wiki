@@ -4,7 +4,7 @@ User Data Widget plugin serves as proof of concept integration between Aperte Wo
 ## Plugin capabilities
 
 * Accessing user accounts in LDAP directory service
-* Accessing user accounts in Liferay database
+* Accessing user accounts with [Liferay API](http://docs.liferay.com/portal/6.0/javadocs/com/liferay/portal/service/UserService.html)
 
 
 ## Provided widgets
