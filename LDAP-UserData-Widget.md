@@ -1,7 +1,7 @@
 This widget provides user list from LDAP V3 directory service. This implementation is based on [Java LDAP](http://www.openldap.org/jldap) library. This widget looks exactly like [[Liferay UserData Widget]].
 
 
-## Configurable parameters
+## Parameters
 
 |**Parameter**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:----------:|:----------------|:-------|
@@ -23,7 +23,7 @@ This widget provides user list from LDAP V3 directory service. This implementati
 | EDIT | If one does not have this permission this widget will be displayed as read only. |
 
 
-## Example
+## Examples
 
 ```xml
 <config.ProcessStateWidget className="LdapUserData" priority="10">
