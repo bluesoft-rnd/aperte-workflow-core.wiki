@@ -1,10 +1,10 @@
 This widget allows to display latest comments in the process. Unlike [[ProcessComment Widget]] it does not provide way to add new comments, making displayed data read only. 
 
 
-## Parameters 
+## Attributes 
 
-|**Parameter**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:----------:|:----------------|:-------|
+|**Attributes**|**Type**|**Required**|**Default value**|**Role**|
+|:-------------|:-------|:----------:|:----------------|:-------|
 |displayedComments | Integer | False | 1 | Allows to limit the number of displayed comments. |
 
 
