@@ -27,6 +27,8 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 
 ### Database configuration
 
+Plugin runtime configuration is based on following database tables. Because the plugin uses Hibernate as DB abstraction layer the types of the fields were listed as Java types.
+
 #### pt_email_checker_config
 
 |**Column name**|**Type**|**Required**|**Default value**|**Role**|
