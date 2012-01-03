@@ -1,0 +1,29 @@
+This widget allows user to submit their comments to pending BPM processes. Comments editor supports advanced formatting with [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) component. 
+
+## Configurable parameters
+
+|**Parameter**|**Type**|**Required**|**Default value**|**Role**|
+|:------------|:-------|:----------:|:----------------|:-------|
+| table | Boolean | False | False | If set to true, the content will be displayed using [com.vaadin.ui.Table](https://vaadin.com/api/com/vaadin/ui/Table.html) component and the comment text will be visible after clicking on entries. Otherwise multiple [Label](https://vaadin.com/api/com/vaadin/ui/Label.htm) components will be used to display everything at once. |
+| mustAddComment | Boolean | False | False | If set to true, user must enter the comment in the current process step. |
+
+
+## Example
+
+```xml
+<config.ProcessStateWidget className="ProcessComments" priority="99">
+    <permissions>
+        <config.ProcessStateWidgetPermission priviledgeName="ADD" roleName=".*"/>
+    </permissions>
+    <attributes>
+        <config.ProcessStateWidgetAttribute name="caption" value="Comments"/>
+        <config.ProcessStateWidgetAttribute name="comment">
+            <value>
+                If you have any comments about this process, please enter them here.
+            </value>
+        </config.ProcessStateWidgetAttribute>
+    </attributes>
+</config.ProcessStateWidget>
+```
+
+<img src="http://i44.tinypic.com/zpu2r.png"/>
