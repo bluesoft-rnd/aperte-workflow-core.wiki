@@ -1,6 +1,6 @@
 This widget allows user to submit new or update existing files correlated with pending BPM processes. For every process instance a separate folder is maintained inside CMIS repository. All the files inside this directory are listed by this widget. 
 
-Please note that documents are stored in ''${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}'' directory.
+Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}_ directory.
 
 
 ## Parameters
