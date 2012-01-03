@@ -29,7 +29,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 |:--------------|:-------|:-----------|:----------------|:-------|
 | id | Long | True | | Primary key |
 | automaticUser | String | True | | Name of the user that will be visible as the author of all performed operations. It does not have to be an existing user. |
-| filesProperties | String | True | Root runtime directory for the plugin. All subdirectories inside this directory are going to be evaluated. Any normal file is going to be deleted. |
+| filesProperties | String | True | | Root runtime directory for the plugin. All subdirectories inside this directory are going to be evaluated. Any normal file is going to be deleted. |
 
 #### pt_files_checker_rule_config
 
@@ -40,9 +40,9 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 | folderAttributeName | String | True | cmisFolderId | Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders). |
 | lookupRunningProcesses | Boolean | False | | Lookup running processes. The running process is looked up using email subject (with removed tokens provided by _subjectRemovables_ attribute, removed whitespaces and uppercased) matched to _ProcessInstance.keyword_.|
 | newFolderPrefix | String | False | pt_ | Prefix used when creating a folder dedicated to a process instance on CMIS. |
-| processIdSubjectLookupRegexp | String | True | When _processIdSubjectLookupRegexp_ is defined and matched and also matching process has been found and matches field _processStepName_. This action will be performed on the process, propagating further its execution.<br/>The regexp should contain one grouping, which will allow the engine to extract _ProcessInstance.externalKey_.<br/>The process to be propagated further has to be waiting in a task in a special task. |
-| processTaskName | String | False | The name of the task. Must match _BpmTask.taskName_. |
-| repositoryAtomUrl | String | True | CMIS repository Atom URL. If not provided, email attachments are ignored and not stored in CMIS. | 
+| processIdSubjectLookupRegexp | String | True | | When _processIdSubjectLookupRegexp_ is defined and matched and also matching process has been found and matches field _processStepName_. This action will be performed on the process, propagating further its execution.<br/>The regexp should contain one grouping, which will allow the engine to extract _ProcessInstance.externalKey_.<br/>The process to be propagated further has to be waiting in a task in a special task. |
+| processTaskName | String | False | | The name of the task. Must match _BpmTask.taskName_. |
+| repositoryAtomUrl | String | True | | CMIS repository Atom URL. If not provided, email attachments are ignored and not stored in CMIS. | 
 | repositoryId | String | True | | CMIS repository ID. |
 | repositoryUser | String | True | | CMIS repository user. |
 | repositoryPassword | String | True | | CMIS repository password. |
