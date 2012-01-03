@@ -1,4 +1,4 @@
-CMIS Widget plugin provides convenient way to store files correlated with Aperte Workflow process instance. The plugin can utilize any CMIS supporting content repository as it's storage backed, e.g. [Alfresco](http://www.alfresco.com) or [Nuxeo](http://www.nuxeo.com).   
+CMIS Widget plugin provides convenient way to store files correlated with Aperte Workflow process instance. The plugin through the use of [Apache Chemistry library](http://chemistry.apache.org/) can support any CMIS  content repository, e.g. [Alfresco](http://www.alfresco.com) or [Nuxeo](http://www.nuxeo.com).
 
 ## Plugin capabilities
 
