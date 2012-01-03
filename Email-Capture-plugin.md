@@ -13,7 +13,7 @@ Email Capture plugin empowers users to perform a set of automated actions on Ape
 
 ## Plugin downloads
 
-The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/email-capture/).
+The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/email-capture/files/).
 
 Compiled version can be downloaded with Aperte Workflow Bundle from [sourceforge repository](http://sourceforge.net/projects/aperteworkflow/).
 
