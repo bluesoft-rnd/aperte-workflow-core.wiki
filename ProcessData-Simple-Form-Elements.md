@@ -9,7 +9,7 @@ There are no additional attributes specific only to simple form elements. That m
 ## List of elements
 
 
-### Checkbox
+### checkbox
 Form element used to display a simple two-state switch. It's based on Vaadin [CheckBox](https://vaadin.com/api/com/vaadin/ui/CheckBox.html) component. 
 
 ###### attributes
@@ -27,7 +27,7 @@ Form element used to display a simple two-state switch. It's based on Vaadin [Ch
 <img src="http://i43.tinypic.com/23mpkko.png" alt="Checkbox form element"/>
 
 
-### Date
+### date
 Form element used to display and edit date and time value. It's based on Vaadin [DateField](https://vaadin.com/api/com/vaadin/ui/DateField.html) component. By default this field is set to [day resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY).
 
 ###### attributes
@@ -48,7 +48,7 @@ Form element used to display and edit date and time value. It's based on Vaadin 
 <img src="http://i40.tinypic.com/125qtxd.png"/>
 
 
-### Input
+### input
 Form element used to enter short text from keyboard. It's based on Vaadin [TextField](https://vaadin.com/api/com/vaadin/ui/TextField.html) component.
 
 ###### attributes
@@ -74,7 +74,7 @@ Form element used to enter short text from keyboard. It's based on Vaadin [TextF
 <img src="http://i43.tinypic.com/28sa8g4.png" alt="Input form elements. First name input with additional prompt. "/>
 
 
-### Label
+### label
 Form element used to display non-editable text. It's based on Vaadin [Label](https://vaadin.com/api/com/vaadin/ui/Label.html) component.
 
 ###### attributes
@@ -93,7 +93,7 @@ Form element used to display non-editable text. It's based on Vaadin [Label](htt
 <img src="http://i39.tinypic.com/20p8rau.jpg" alt="Label form element example"/>
 
 
-### Link 
+### link 
 Form element used to display simple textual link to other resource. It's based on Vaadin [Link](https://vaadin.com/api/com/vaadin/ui/Link.html) component. 
 
 ###### attributes
@@ -110,7 +110,8 @@ Form element used to display simple textual link to other resource. It's based o
 
 <img src="http://i39.tinypic.com/ix7gqr.png"/>
 
-### Script
+
+### script
 Form element used to embed scripting into the page. 
 
 ###### attributes
@@ -120,7 +121,7 @@ Form element used to embed scripting into the page.
 |script|String|false|||
 
 
-### Select
+### select
 Form element used to select a single item out of predefined set of items. It's based on Vaadin [Select](https://vaadin.com/api/com/vaadin/ui/Select.html) component.
 
 ###### elements
@@ -150,7 +151,7 @@ Form element used to select a single item out of predefined set of items. It's b
 <img src="http://i40.tinypic.com/2sb8le9.png" alt="Select form element example"/>
 
 
-### Item
+### item
 Single item inside select form element values list.  
 
 ###### attributes
@@ -160,7 +161,7 @@ Single item inside select form element values list.
 |value|String|false|||
 
 
-### Text
+### text
 Form element used to enter multi-line text from keyboard.
 
 ; attributes
@@ -180,7 +181,7 @@ Form element used to enter multi-line text from keyboard.
 <img src="http://i40.tinypic.com/hrwhzm.png" alt="Text are form element"/>
 
 
-### Upload
+### upload
 Form element used to handle file uploading. Finished uploads will be stored as process attachments inside **pt_process_instance_attch** table.
 
 ###### attributes
