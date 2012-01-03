@@ -14,7 +14,7 @@ Form element used to display a simple two-state switch. It's based on Vaadin [Ch
 
 ###### attributes
 
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |defaultSelect|Boolean|false|false|If set to true the check box will be selected upon first display of element.|
 
@@ -31,7 +31,7 @@ Form element used to display a simple two-state switch. It's based on Vaadin [Ch
 Form element used to display and edit date and time value. It's based on Vaadin [DateField](https://vaadin.com/api/com/vaadin/ui/DateField.html) component. By default this field is set to [day resolution](https://vaadin.com/api/com/vaadin/ui/DateField.html#RESOLUTION_DAY).
 
 ###### attributes
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |format|String|true||The [format](https://vaadin.com/api/com/vaadin/ui/DateField.html#setDateFormat%28java.lang.String%29) of the date field.|
 |not-before|String|false||Constrains the date field to accept only dates, that are after not-before date. The date format should match format attribute. One can use **current** string literal to use current date.|
@@ -53,7 +53,7 @@ Form element used to enter short text from keyboard. It's based on Vaadin [TextF
 
 ###### attributes
 
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |secret|Boolean|false|false|If set to true the element will be created using [PasswordField](https://vaadin.com/api/com/vaadin/ui/PasswordField.html), making it suitable for confidential data.|
 |maxLength|Integer|false||Allows to limit the maximum number of characters user can type into the element.|
@@ -79,7 +79,7 @@ Form element used to display non-editable text. It's based on Vaadin [Label](htt
 
 ###### attributes
 
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |mode|Integer|false||Used to switch Label [content mode](https://vaadin.com/api/com/vaadin/ui/Label.html#setContentMode%28int%29).|
 |text|String|true||The displayed text of the label. XML special characters are unescaped.|
@@ -98,7 +98,7 @@ Form element used to display simple textual link to other resource. It's based o
 
 ###### attributes
 
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |url|String|true||Target location of the link in URL format.|
 
@@ -114,7 +114,7 @@ Form element used to display simple textual link to other resource. It's based o
 Form element used to embed scripting into the page. 
 
 ###### attributes
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |lang|String|false|||
 |script|String|false|||
@@ -132,7 +132,7 @@ Form element used to select a single item out of predefined set of items. It's b
 
 ###### attributes
 
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |defaultSelect|Integer|false||If set its value will be evaluated as index inside the values list, which allows to select the default value on the displayed list.|
 |required|Boolean|false|false|If set to true the user will be required to make a valid selection.|
@@ -154,7 +154,7 @@ Form element used to select a single item out of predefined set of items. It's b
 Single item inside select form element values list.  
 
 ###### attributes
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |key|String|false|||
 |value|String|false|||
@@ -164,7 +164,7 @@ Single item inside select form element values list.
 Form element used to enter multi-line text from keyboard.
 
 ; attributes
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
+|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:-----------------|:-------|:-----------|:----------------|:-------|
 |rich|Boolean|false|false|If set to true element is going to be constructed with [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) and support rich text editing.|
 |limit|Integer|false||Allows to limit the maximum number of characters user can type into the element.|
