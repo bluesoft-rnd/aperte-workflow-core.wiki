@@ -3,8 +3,7 @@ This tutorial covers basic way of creating fully functional Aperte Workflow deve
 ## Install Eclipse IDE
 1. Download [Eclipse IDE](http://www.eclipse.org). Although one can choose from many preconfigured bundles we suggest _Eclipse IDE for Java EE Developers_ because it comes with quite a lot of useful features already installed, some of which are essential during development in Aperte Workflow environment. 
 2. Unpack Eclipse (from now on we refer to this directory as _$ECLIPSE_HOME_)
-3. Make sure Eclipse is running using JDK. You can ensure this by adding _-vm_ option to _$ECLIPSE_HOME/eclipse.ini_ e.g.
-```-vm C:/Program Files (x86)/Java/jdk1.6.0_30/bin```
+3. Make sure Eclipse is running using JDK. You can ensure this by adding _-vm_ option to _$ECLIPSE_HOME/eclipse.ini_ e.g.<br/>```-vm C:/Program Files (x86)/Java/jdk1.6.0_30/bin```
 
 ## Install optional Eclipse Plugins 
 To speed up the development process by automating some common operations, one may want to consider installing few additional Eclipse plugins.
