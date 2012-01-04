@@ -3,8 +3,8 @@ This widget provides user list from LDAP V3 directory service. This implementati
 
 ## Attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:----------:|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
 | descriptionAttr | String | False | cn | LDAP entry attribute used to obtain user description. If no attribute is given or the attribute does not exist, ''loginAttr'' will be used as description. |
 | ip | String | True | | LDAP server ip. |
 | loginAttr | String | False | uid | LDAP entry attribute used to obtain user login. |
