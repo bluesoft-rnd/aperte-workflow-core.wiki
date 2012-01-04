@@ -1,4 +1,5 @@
-
+This step implementation is part of [[Report Step plugin] and provides means to generate documents using Jasper Reports template engine.
+ 
 
 ## Parameters
 
@@ -20,4 +21,8 @@
 | subFolder | String | False | | CMIS subfolder name. If no value is given then no subfolder is going to be created and documents will be stored directly into process instance directory. |
 | newFolderPrefix | String | False | | Prefix used when creating a folder dedicated to a process instance on CMIS. |
 | popup | String | False | | Should the uploaded content be displayed by [[CMIS DocumentList Wiget]] as popup window. Allowed values are: ALWAYS, ONCE. If no value is given this won't be used. |
+
+
+
+## Example
 
