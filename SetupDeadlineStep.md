@@ -30,7 +30,7 @@ Please note, that no date parsing is performed, so all parameters and attributes
 
 This example was created with jBPM 4.
 
-[[/images/plugin/process-deadlines.png]]
+[[/images/plugin/process-deadlines/setup-deadline-step-jbpm.png]]
 
 ```xml
 <java auto-wire="true" cache="false" 
