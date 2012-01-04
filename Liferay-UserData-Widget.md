@@ -3,16 +3,16 @@ This widget provides user list from Liferay database by using the [UserService](
 
 ## Attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:----------:|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
 | roleName | String | True | User | The name of the user role. |
 | required | Boolean | False | False | If set to true, one will be required to select user from the list.
 
 
 ## Permissions
 
-|**Permission**|**Role**|
-|:-------------|:-------|
+|**Permission name**|**Description**|
+|:------------------|:--------------|
 | EDIT | If one does not have this permission this widget will be displayed as read only. |
 
 
