@@ -5,7 +5,7 @@ This plugin is part of [[CMIS Widget plugin]].
 
 ## Attributes
 
-Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}_ directory.
+Please note that documents are stored in ${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder} directory.
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
@@ -29,7 +29,7 @@ Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${
 | EDIT | Allows to submit new files. If one does not have VIEW permission this permission will also grant the ability to view the document list. |
 | VIEW | This permission is required to view the document list. |
 
-
+ 
 ## Examples
 
 This example demonstrates usage of CMIS Document List widget.
