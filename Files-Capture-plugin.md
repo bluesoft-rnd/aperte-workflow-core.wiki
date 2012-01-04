@@ -27,16 +27,16 @@ Plugin runtime configuration is based on following database tables. Because the 
 
 #### pt_files_checker_config
 
-|**Column name**|**Type**|**Required**|**Default value**|**Role**|
-|:--------------|:-------|:-----------|:----------------|:-------|
+|**Column name**|**Type**|**Required**|**Default value**|**Description**|
+|:--------------|:-------|:-----------|:----------------|:--------------|
 | id | Long | True | | Primary key |
 | automaticUser | String | True | | Name of the user that will be visible as the author of all performed operations. It does not have to be an existing user. |
 | filesProperties | String | True | | Root runtime directory for the plugin. All subdirectories inside this directory are going to be evaluated. Any normal file is going to be deleted. |
 
 #### pt_files_checker_rule_config
 
-|**Column name**|**Type**|**Required**|**Default value**|**Role**|
-|:--------------|:-------|:-----------|:----------------|:-------|
+|**Column name**|**Type**|**Required**|**Default value**|**Description**|
+|:--------------|:-------|:-----------|:----------------|:--------------|
 | id | Long | True | | Primary key |
 | configurationId | Long | True | | Foreign key on _pt_files_checker_config.id_ |
 | folderAttributeName | String | True | cmisFolderId | Under which process attribute a CMIS folder ID for the documents is stored. Use of this attribute is suggested only when process uses a single CMIS folder (without subfolders). |
