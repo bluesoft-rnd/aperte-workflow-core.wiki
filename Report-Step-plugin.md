@@ -3,7 +3,7 @@ Report Step plugin integrates [Jasper Reports](http://jasperforge.org/projects/j
 
 ## Plugin capabilites
 
-* Ability to create graphical reports that can be exported in variety of formats.
+* Ability to create graphical reports, that can be exported in variety of formats.
 * Integration with Jasper Reports template engine.
 * Integration with CMIS supporting repository over RESTful AtomPub service.
 
