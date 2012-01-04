@@ -7,6 +7,11 @@ This widget is part of [[Base Widgets plugin]].
 
 This widget does not support attributes.
 
+## Elements
+
+|**Element name**|**Type**|**Required**|**Default value**|**Description**|
+|:---------------|:-------|:----------:|:----------------|:--------------|
+| chrildren | _mixed_ | Fase | | Definitions of children elements. |
 
 ## Children attributes
 
