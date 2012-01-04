@@ -5,8 +5,8 @@ Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${
 
 ## Attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:----------:|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
 | repositoryAtomUrl | String | True | | CMIS repository Atom URL. |
 | repositoryUser | String | True | | CMIS repository user. |
 | repositoryPassword | String | True | | CMIS repository password. |
@@ -22,8 +22,8 @@ Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${
 
 ## Permissions
 
-|**Permission**|**Role**|
-|:-------------|:-------|
+|**Permission name**|**Description**|
+|:------------------|:--------------|
 | EDIT | Allows to submit new files. If one does not have VIEW permission this permission will also grant the ability to view the document list. |
 | VIEW | This permission is required to view the document list. |
 
