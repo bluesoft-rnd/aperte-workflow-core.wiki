@@ -1,10 +1,10 @@
 SetupDeadlineStep is part of [[Process Deadlines plugin]] that provides means to calculate and persist Aperte Workflow process deadlines by executing custom step logic. 
 
 
-## Attributes
+## Parameters
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:-----------|:----------------|:-------|
+|**Parameter name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 | taskName | String | False | _all outgoing process transition names_ | Comma separated list of task names that should have their deadlines set. | 
 | templateName | String | False | deadlineEmailTemplate | The name of the template that is going to be rendered. |
 | unit | String | False | day | Time unit symbol used to evaluate the deadline. Allowed values are _day_ or _min_. |
@@ -20,8 +20,8 @@ The step implementation uses several dates to create the deadline. Date value is
 
 Please note, that no date parsing is performed, so all parameters and attributes used should be assignable to [Date](http://docs.oracle.com/javase/6/docs/api/java/util/Date.html) reference.
 
-|**Date name**|**Required**|**Default value**|**Role**|
-|:------------|:-----------|:----------------|:-------|
+|**Date name**|**Required**|**Default value**|**Description**|
+|:------------|:-----------|:----------------|:--------------|
 | baseDate | False | _current date_ | This date is used as starting point from calculating the dueDate. |
 | dueDate | False | _calucated_ | Deadline date. If not specified in parameters, it's going to be calculated using the baseDate date and step attributes. |
 
