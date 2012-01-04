@@ -1,4 +1,4 @@
-This step implementation is part of [[Report Step plugin] and provides means to generate documents using Jasper Reports template engine.
+This step implementation is part of [[Report Step plugin]] and provides means to generate documents using Jasper Reports template engine.
  
 
 ## Parameters
@@ -25,4 +25,62 @@ This step implementation is part of [[Report Step plugin] and provides means to 
 
 
 ## Example
+
+```xml
+<java auto-wire="true" cache="false" class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction" method="invoke"
+      name="PRINT" var="result" g="1003,984,80,40">
+    <field name="stepName">
+        <string value="GenerateDocumentStep"/>
+    </field>
+    <field name="params">
+        <map>
+            <entry>
+                <key><string value="reportName"/></key>
+                <value><string value="summary"/></value>
+            </entry>
+            <entry>
+                <key><string value="repositoryUser"/></key>
+                <value><string value="Administrator"/></value>
+            </entry>
+            <entry>
+                <key><string value="repositoryPassword"/></key>
+                <value><string value="Administrator"/></value>
+            </entry>
+            <entry>
+                <key><string value="repositoryId"/></key>
+                <value><string value="6f37b3de-310d-46f8-a6f6-78ac16888c78"/></value>
+            </entry>
+            <entry>
+                <key><string value="repositoryAtomUrl"/></key>
+                <value><string value="http://localhost:8080/alfresco/service/cmis"/></value>
+            </entry>
+            <entry>
+                <key><string value="rootFolderPath"/></key>
+                <value><string value="/aw/samples"/></value>
+            </entry>
+            <entry>
+                <key><string value="subFolder"/></key>
+                <value><string value="businesstrip_summary"/></value>
+            </entry>
+            <entry>
+                <key><string value="newFolderPrefix"/></key>
+                <value><string value=""/></value>
+            </entry>
+            <entry>
+                <key><string value="popup"/></key>
+                <value><string value="once"/></value>
+            </entry>
+            <entry>
+                <key><string value="outputFileName"/></key>
+                <value><string value="sample #{processId} #{datetime}.pdf"/></value>
+            </entry>
+            <entry>
+                <key><string value="format"/></key>
+                 <value><string value="pdf"/></value>
+            </entry>
+        </map>
+    </field>
+    <transition name="WAITING_FOR_DOCS" to="WAITING_FOR_DOCS" g="992,926:-75,-32"/>
+</java>
+```
 
