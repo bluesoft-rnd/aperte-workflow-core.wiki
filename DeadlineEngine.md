@@ -1,4 +1,4 @@
-DeadlineEngine provides the core of the [[Process Deadlines plugin]] evaluation functionality
+DeadlineEngine provides the core of the [[Process Deadlines plugin]] evaluation functionality. By utilizing [Quartz Scheduler](http://quartz-scheduler.org) it provides scalable solution that can process considerable amounts of jobs.
 
 
 ## Configuration
@@ -26,5 +26,5 @@ This properties are used to construct [Java Mail](http://www.oracle.com/technetw
 
 #### quartz.properties
 
-This properties are used to construct Quartz SchedulerFactory. For further information refer to StdSchedulerFactory documentation.
+This properties are used to construct Quartz SchedulerFactory. For further information refer to [StdSchedulerFactory](http://quartz-scheduler.org/api/2.0.0/org/quartz/impl/StdSchedulerFactory.html) documentation.
 
