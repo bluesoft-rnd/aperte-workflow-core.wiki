@@ -1,6 +1,6 @@
 VerticalLayout widget allows to group other widgets inside a vertical structure. That kind of behaviour can in fact be achieved without this widget, because by default all widgets are added in vertical order and orientation. VerticalLayout widget however utilizes its children widget attributes to create common layout elements, like captions. 
 
-This widget is part of [[BaseWidgets plugin]].
+This widget is part of [[Base Widgets plugin]].
 
 
 ## Attributes
