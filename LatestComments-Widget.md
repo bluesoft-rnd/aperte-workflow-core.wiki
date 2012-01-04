@@ -1,11 +1,10 @@
-This widget allows to display latest comments in the process. Unlike [[ProcessComment Widget]] it does not provide way to add new comments, making displayed data read only. 
+This widget allows to display latest comments in the process. Unlike [[ProcessComment widget]] it does not provide way to add new comments, making displayed data read only. 
 
 
 ## Attributes 
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
-| caption | String 
 | displayedComments | Integer | False | 1 | Allows to limit the number of displayed comments. |
 
 
@@ -16,7 +15,7 @@ This widget does not support permissions.
 
 ## Examples
 
-This example demonstrates the LatestComments Widget nested inside parent [[VerticalLayout Widget]].
+This example demonstrates the LatestComments widget nested inside parent [[VerticalLayout widget]].
 
 ```xml
 <config.ProcessStateWidget className="VerticalLayout" priority="1">
