@@ -39,13 +39,15 @@ This example demonstrates usage of ProcessData widget. Please do note, that the 
     <attributes>
         <config.ProcessStateWidgetAttribute name="caption" value="Your details" />
         <config.ProcessStateWidgetAttribute name="widgetsDefinition">
-            <value><![CDATA[
+            <value>
+                <![CDATA[
                 <widgetsDefinition>
                     <input caption="First name" bind="first_name" width="100%" required="true" prompt="Please enter Your first name"/>
                     <input caption="Last name" bind="last_name" width="100%" required="true"/>
                     <text  caption="Few words about you" bind="info" width="100%" required="true"/>
                 </widgetsDefinition>
-            ]]></value>
+                ]]>
+            </value>
         </config.ProcessStateWidgetAttribute>
     </attributes>
 </config.ProcessStateWidget>
