@@ -1,9 +1,18 @@
-Process Deadlines plugin allows to setup task deadlines for Aperte Workflow processes. This mechanism consists of two main components: process step implementation that calculates the deadline and [Quartz Scheduler](http://quartz-scheduler.org/) job that handles the deadline evaluation.  
+Process Deadlines plugin allows to setup task deadlines for Aperte Workflow processes. This mechanism consists of two main components: process step implementation that calculates the deadline and underlying engine that handles the deadline evaluation and notification. Upon reaching the deadline this plugin sends email notification to workflow users. 
+
+
+## Plugin capabilities
+
+* Calculating desired deadlines for process steps.
+* Processing deadlines without colliding with workflow activities.
+* Independence from any specific mail vendor or protocol, by using the [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html).
+* Advanced text formatting and transformations, by utilizing the [Freemarker](http://freemarker.sourceforge.net) template engine.
+
 
 ## Provided components
 
-* [[SetupDeadlineStep]]
 * [[DeadlineEngine]]
+* [[SetupDeadlineStep]]
 
 
 ## Plugin downloads
