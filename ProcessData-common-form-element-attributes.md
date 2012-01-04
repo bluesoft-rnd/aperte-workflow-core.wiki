@@ -2,8 +2,8 @@ Each of form elements can use following attributes. By default all of them are o
 
 
 ### Workflow attributes
-|**Attribute name**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |attributeClass|String|false||Full name of implementation class that stores process attributes.|
 |bind|String|true|Name of the process value that will be binded to the element.|
 |caption|String|false||Value that will be used as [component caption](https://vaadin.com/api/com/vaadin/ui/Component.html#setCaption%28java.lang.String%29 component caption).|
