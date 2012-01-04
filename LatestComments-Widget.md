@@ -1,5 +1,7 @@
 This widget allows to display latest comments in the process. Unlike [[ProcessComments widget]] it does not provide way to add new comments, making displayed data read only. 
 
+This widget is part of [[Base Widgets plugin]].
+
 
 ## Attributes 
 
