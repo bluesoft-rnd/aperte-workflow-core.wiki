@@ -30,4 +30,4 @@ This example demonstrates the LatestComments Widget nested inside parent [[Verti
 </config.ProcessStateWidget>
 ```
 
-[[/images/plugins/base-widgets/latest-process-comments.png]]
+[[/images/plugin/base-widgets/latest-process-comments.png]]
