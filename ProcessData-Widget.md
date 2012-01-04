@@ -3,16 +3,16 @@ This widget allows user to submit new or edit existing process instance variable
 
 ## Attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:----------:|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
 |caption|String|False||Allows to set the widget caption text.|
 |widgetsDefinition|String|True||Contains XML definition of form elements that will be used to render the ProcessData widget fields. Form elements are described in ''Available form elements'' section on this page.|
 
 
 ## Permissions
 
-|**Permission**|**Role**|
-|:-------------|:-------|
+|**Permission name**|**Description**|
+|:------------------|:--------------|
 | EDIT | Required to edit any form element inside this widget. Otherwise the form element is read only. |
 
 
