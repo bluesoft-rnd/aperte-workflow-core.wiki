@@ -1,9 +1,11 @@
 This widget allows user to submit new or update existing files correlated with pending BPM processes. For every process instance a separate folder is maintained inside CMIS repository. All the files inside this directory are listed by this widget. 
 
-Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}_ directory.
+This plugin is part of [[CMIS Widget plugin]].
 
 
 ## Attributes
+
+Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}_ directory.
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
@@ -30,6 +32,8 @@ Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${
 
 ## Examples
 
+This example demonstrates usage of CMIS Document List widget.
+
 ```xml
 <config.ProcessStateWidget className="CmisDocumentList" priority="20">
     <permissions>
@@ -55,4 +59,4 @@ Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${
 </config.ProcessStateWidget>
 ```
 
-<img src="http://i41.tinypic.com/64ezww.png"/>
+[[/images/plugin/cmis-widget/cmis-document-list-widget.png]]
