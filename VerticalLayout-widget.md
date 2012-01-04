@@ -7,11 +7,6 @@ This widget is part of [[Base Widgets plugin]].
 
 This widget does not support attributes.
 
-## Elements
-
-|**Element name**|**Type**|**Required**|**Default value**|**Description**|
-|:---------------|:-------|:----------:|:----------------|:--------------|
-| chrildren | _mixed_ | Fase | | Definitions of children elements. |
 
 ## Children attributes
 
@@ -19,6 +14,13 @@ This widget does not support attributes.
 |:-----------------|:-------|:----------:|:----------------|:--------------|
 | caption | String | False | | Allows to set the caption text, displayed above the children widget. |
 | comment | String | False | | Allows to set the comment text, displayed above the children widget. The text can contain|
+
+
+## Elements
+
+|**Element name**|**Type**|**Required**|**Default value**|**Description**|
+|:---------------|:-------|:----------:|:----------------|:--------------|
+| chrildren | _mixed_ | Fase | | Definitions of children elements. |
 
 
 ## Permissions
