@@ -3,6 +3,8 @@ This step implementation is part of [[Report Step plugin]]. It provides means to
 
 ## Parameters
 
+Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${ProcessInstance.internalId}/${subFolder}_ directory.
+
 |**Parameter name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
 | reportName | String | True | | Name of the report that is going to be used. |
