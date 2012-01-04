@@ -28,9 +28,11 @@ Please note, that no date parsing is performed, so all parameters and attributes
 
 ## Examples
 
-This example was created with jBPM 4.
+This example shows how to use Aperte Workflow deadlines with process running on jBPM engine. Below one can see fragment of a bigger process, with DEADLINE_SETTLEMENT step:
 
 [[/images/plugin/process-deadlines/setup-deadline-step-jbpm.png]]
+
+This step uses SetupDeadlineStep, embedded inside the process definition using the <java/> node as show below:
 
 ```xml
 <java auto-wire="true" cache="false" 
@@ -59,6 +61,3 @@ This example was created with jBPM 4.
     <transition name="WAITING_ACCEPTED" to="WAITING_ACCEPTED" g="-11,-12"/>
 </java>
 ```
-
-
-
