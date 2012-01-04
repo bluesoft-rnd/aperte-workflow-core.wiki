@@ -23,7 +23,7 @@ Please note, that no date parsing is performed, so all parameters and attributes
 |**Date name**|**Required**|**Default value**|**Role**|
 |:------------|:-----------|:----------------|:-------|
 | baseDate | False | _current date_ | This date is used as starting point from calculating the dueDate.
-| dueDate | False | _calucated_ | The date of the deadline. If it's not specified it's going to be calculated using the baseDate and step attributes. |
+| dueDate | False | _calucated_ | Deadline date. If not specified in parameters, it's going to be calculated using the _baseDate_ date and step attributes. |
 
 
 ## Examples
