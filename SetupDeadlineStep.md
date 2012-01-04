@@ -4,7 +4,7 @@ Setup Deadline Step implementation allows to set deadlines as process instance a
 
 |**Attribute**|**Type**|**Required**|**Default value**|**Role**|
 |:------------|:-------|:-----------|:----------------|:-------|
-| taskName | String | False | all outgoing process transition names | Comma separated list of task names that should have their deadlines set. | 
+| taskName | String | False | _all outgoing process transition names_ | Comma separated list of task names that should have their deadlines set. | 
 | templateName | String | False | deadlineEmailTemplate | The name of the template that is going to be rendered. |
 | unit | String | False | day | Time unit symbol used to evaluate the deadline. Allowed values are _day_ or _min_. |
 | value | String | False | | Numeric value used to evaluate the deadline. Only integer values are supported. |
