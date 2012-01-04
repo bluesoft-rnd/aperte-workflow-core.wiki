@@ -9,8 +9,8 @@ This configuration is based on following database tables. Because the DeadlineEn
 
 #### pt_ext_pi_deadline_template
 
-|**Column name**|**Type**|**Required**|**Default value**|**Role**|
-|:--------------|:-------|:-----------|:----------------|:-------|
+|**Column name**|**Type**|**Required**|**Default value**|**Description**|
+|:--------------|:-------|:-----------|:----------------|:--------------|
 | id | Long | True | | Primary key |
 | sender | String | True | | Sender address, as expected by Java Mail [InternetAddress](http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29) |
 | subjectTemplate | String | True | | Content of the template that will be rendered as message subject, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29) |
