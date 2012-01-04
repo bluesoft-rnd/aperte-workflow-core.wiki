@@ -20,7 +20,7 @@ This widget does not support attributes.
 
 |**Element name**|**Type**|**Required**|**Default value**|**Description**|
 |:---------------|:-------|:----------:|:----------------|:--------------|
-| chrildren | _mixed_ | Fase | | Definitions of children elements. |
+| chrildren | _mixed_ | False | | Definitions of children elements. |
 
 
 ## Permissions
