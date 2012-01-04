@@ -1,0 +1,42 @@
+Allows to group other widgets in tab structures, using Vaadin [TabSheet](https://vaadin.com/api/com/vaadin/ui/TabSheet.html) component. For each tab name inside, caption of underlying children component is going to be used.
+
+This widget is part of [[Base Widgets plugin]].
+
+## Attributes
+
+This widget does not support attributes.
+
+## Children attributes
+
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
+| caption | String | False | | Allows to set the caption text, displayed as the tab name |
+
+## Permissions
+
+This widget does not support permissions.
+
+## Examples
+
+This example shows how to put together three widgets: [[Liferay UserData widget]], [[ProcessHistory widget]] and [[ProcessComments Widget]] into one VerticalLayout widget.
+
+```xml
+<config.ProcessStateWidget className="TabSheet">
+    <children>
+        <config.ProcessStateWidget className="VerticalLayout" priority="1">
+            <attributes>
+                <config.ProcessStateWidgetAttribute name="caption" value="Submission data"/>
+            </attributes>
+            <!-- rest of the widget definition ... -->
+        </config.ProcessStateWidget>
+        <config.ProcessStateWidget className="VerticalLayout" priority="5">
+            <attributes>
+                <config.ProcessStateWidgetAttribute name="caption" value="Process data"/>
+            </attributes>
+            <!-- rest of the widget definition ... -->
+        </config.ProcessStateWidget>
+    </children>
+</config.ProcessStateWidget>
+```
+
+[[/images/plugin/base-widgets/tab-sheet-widget.png]]
