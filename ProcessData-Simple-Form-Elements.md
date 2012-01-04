@@ -13,8 +13,8 @@ Form element used to display a simple two-state switch. It is based on Vaadin [C
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |defaultSelect|Boolean|false|false|If set to true the check box will be selected upon first display of element.|
 
 ###### examples
@@ -31,8 +31,8 @@ Form element used to display and edit date and time value. It is based on Vaadin
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |format|String|true||The [format](https://vaadin.com/api/com/vaadin/ui/DateField.html#setDateFormat%28java.lang.String%29) of the date field.|
 |not-before|String|false||Constrains the date field to accept only dates, that are after not-before date. The date format should match format attribute. One can use **current** string literal to use current date.|
 |not-after|String|false||Constrains the date field to accept only dates, that are before not-after date. The date format should match format attribute. One can use **current** string literal to use current date.| 
@@ -53,8 +53,8 @@ Form element used to enter short text from keyboard. It is based on Vaadin [Text
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |secret|Boolean|false|false|If set to true the element will be created using [PasswordField](https://vaadin.com/api/com/vaadin/ui/PasswordField.html), making it suitable for confidential data.|
 |maxLength|Integer|false||Allows to limit the maximum number of characters user can type into the element.|
 |regexp|String|Required if errorKey attribute was used||Its value will be used to compile java regular expression and perform check on user input. XML special characters are unescaped.|
@@ -79,8 +79,8 @@ Form element used to display non-editable text. It is based on Vaadin [Label](ht
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |mode|Integer|false||Used to switch Label [content mode](https://vaadin.com/api/com/vaadin/ui/Label.html#setContentMode%28int%29).|
 |text|String|true||The displayed text of the label. XML special characters are unescaped.|
 
@@ -98,8 +98,8 @@ Form element used to display simple textual link to other resource. It is based 
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |url|String|true||Target location of the link in URL format.|
 
 ###### examples
@@ -115,8 +115,8 @@ Form element used to display simple textual link to other resource. It is based 
 Form element used to embed scripting into the page. 
 
 ###### attributes
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |lang|String|false|||
 |script|String|false|||
 
@@ -126,15 +126,15 @@ Form element used to select a single item out of predefined set of items. It is 
 
 ###### elements
 
-|**Element name**|**Type**|**Required**|**Default value**|**Role**|
-|:---------------|:-------|:-----------|:----------------|:-------|
+|**Element name**|**Type**|**Required**|**Default value**|**Description**|
+|:---------------|:-------|:-----------|:----------------|:--------------|
 |values|Item|true||List of item form elements inside this select.|
 |script|Script|false||Not supported yet.|
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |defaultSelect|Integer|false||If set its value will be evaluated as index inside the values list, which allows to select the default value on the displayed list.|
 |required|Boolean|false|false|If set to true the user will be required to make a valid selection.|
 
@@ -155,8 +155,8 @@ Single item inside select form element values list.
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |key|String|false||key is used to distinguish current selection|
 |value|String|false||value is a text presented in the user interface|
 
@@ -177,8 +177,8 @@ Form element used to enter multi-line text from keyboard.
 
 ###### attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:-----------------|:-------|:-----------|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
 |rich|Boolean|false|false|If set to true element is going to be constructed with [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) and support rich text editing.|
 |limit|Integer|false||Allows to limit the maximum number of characters user can type into the element.|
 |visibleLines|Integer|false||Allows to limit the number of text area rows.|
