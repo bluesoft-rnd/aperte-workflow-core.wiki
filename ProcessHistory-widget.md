@@ -1,4 +1,6 @@
-Displays process history entries stored inside _pt_process_instance_log_ table.
+Displays process instance history entries, stored inside _pt_process_instance_log_ table.
+
+This widget is part of [[Base Widgets plugin]].
 
 
 ## Attributes
@@ -16,6 +18,8 @@ This widget does not support permissions.
 
 ## Examples 
 
+This example demonstrates usage of ProcessHistory widget. Please do note, that the screenshot below shows this widget nested inside parent [[VerticalLayout widget]].
+
 ```xml
 <config.ProcessStateWidget className="ProcessHistory" priority="98">
     <permissions>
@@ -27,4 +31,4 @@ This widget does not support permissions.
 </config.ProcessStateWidget>
 ```
 
-<img src="http://i41.tinypic.com/261gi0h.png"/>
+[[/images/plugin/base-widgets/process-history-widget.png]]
