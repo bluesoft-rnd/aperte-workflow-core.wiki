@@ -1,4 +1,7 @@
-This widget allows user to submit their comments to pending BPM processes. Comments editor supports advanced formatting with [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) component. 
+ProcessComments widget allows user to submit their comments to pending BPM processes in form of short textual messages. If enabled, comments editor supports advanced text formatting with Vaadin [RichTextArea](https://vaadin.com/api/com/vaadin/ui/RichTextArea.html) component. 
+
+This widget is part of [[Base Widgets plugin]].
+
 
 ## Attributes
 
