@@ -7,7 +7,7 @@ This widget is part of [[Base Widgets plugin]].
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
-| table | Boolean | False | False | If set to true, the content will be displayed using [com.vaadin.ui.Table](https://vaadin.com/api/com/vaadin/ui/Table.html) component and the comment text will be visible after clicking on entries. Otherwise multiple [Label](https://vaadin.com/api/com/vaadin/ui/Label.htm) components will be used to display everything at once. |
+| table | Boolean | False | False | If set to true, the content will be displayed using [Table](https://vaadin.com/api/com/vaadin/ui/Table.html) component and the comment text will be visible after clicking on entries. Otherwise multiple [Label](https://vaadin.com/api/com/vaadin/ui/Label.htm) components will be used to display everything at once. |
 | mustAddComment | Boolean | False | False | If set to true, user must enter the comment in the current process step. |
 
 
