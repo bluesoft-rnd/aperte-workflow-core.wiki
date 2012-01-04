@@ -1,4 +1,5 @@
-Setup Deadline Step implementation allows to set deadlines as process instance attributes
+SetupDeadlineStep is part of [[Process Deadlines plugin]] that provides means to calculate and persist Aperte Workflow process deadlines by executing custom step logic. 
+
 
 ## Attributes
 
@@ -25,6 +26,39 @@ Please note, that no date parsing is performed, so all parameters and attributes
 | dueDate | False | _calucated_ | The date of the deadline. If it's not specified it's going to be calculated using the baseDate and step attributes. |
 
 
+## Examples
+
+This example was created with jBPM 4.
+
+[[/images/plugin/process-deadlines.png]]
+
+```xml
+<java auto-wire="true" cache="false" 
+      class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction" method="invoke"
+      name="DEADLINE_SETTLEMENT" var="result" 
+      g="780,386,197,40">
+    <field name="stepName">
+        <string value="SetupDeadlineStep"/>
+    </field>
+    <field name="params">
+        <map>
+            <entry>
+                <key><string value="taskName"/></key>
+                <value><string value="WAITING_ACCEPTED,REFILL_TRIP,REFILL_DETAILS"/></value>
+            </entry>
+            <entry>
+                <key><string value="value"/></key>
+                <value><string value="3"/></value>
+            </entry>
+            <entry>
+                <key><string value="baseDateAttribute"/></key>
+                <value><string value="ProcessInstanceTrip_START.endDate"/></value>
+            </entry>
+        </map>
+    </field>
+    <transition name="WAITING_ACCEPTED" to="WAITING_ACCEPTED" g="-11,-12"/>
+</java>
+```
 
 
 
