@@ -1,5 +1,5 @@
-This step implementation is part of [[Report Step plugin]] and provides means to generate documents using Jasper Reports template engine.
- 
+This step implementation is part of [[Report Step plugin]]. It provides means to generate documents using Jasper Reports template engine and store results into CMIS repository.
+
 
 ## Parameters
 
