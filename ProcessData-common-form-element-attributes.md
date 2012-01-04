@@ -1,7 +1,7 @@
 Each of form elements can use following attributes. By default all of them are optional, some form elements may change this and decide to require their particular subset. When in doubt, always check the concrete form element to make sure what is actually needed. 
 
+### Attributes
 
-### Workflow attributes
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
 |attributeClass|String|false||Full name of implementation class that stores process attributes.|
