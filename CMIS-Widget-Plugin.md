@@ -2,7 +2,7 @@ CMIS Widget plugin provides convenient way to store files correlated with Aperte
 
 ## Plugin capabilities
 
-* Storing and updating files inside CMIS reospitory
+* Storing and updating documents inside CMIS reospitory.
 * Integration with CMIS supporting repository over RESTful AtomPub service.
 
 
@@ -13,7 +13,7 @@ CMIS Widget plugin provides convenient way to store files correlated with Aperte
 
 ## Plugin downloads
 
-The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/cmis-widget/).
+The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/report-step/).
 
 Compiled version can be downloaded with Aperte Workflow Bundle from [sourceforge repository](http://sourceforge.net/projects/aperteworkflow/files/).
 
