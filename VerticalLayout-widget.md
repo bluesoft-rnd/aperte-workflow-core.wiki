@@ -21,6 +21,8 @@ This widget does not support permissions
 
 ## Examples
 
+This example shows how to put together three widgets: [[Liferay UserData Widget]], [[ProcessHistory Widget]] and [[ProcessComments Widget]] into one VerticalLayout widget.
+
 ```xml
 <config.ProcessStateWidget className="VerticalLayout" priority="5">
     <attributes>
