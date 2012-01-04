@@ -18,8 +18,8 @@ This widget provides user list from LDAP V3 directory service. This implementati
 
 ## Permissions 
 
-|**Permission**|**Role**|
-|:-------------|:-------|
+|**Permission name**|**Description**|
+|:------------------|:--------------|
 | EDIT | If one does not have this permission this widget will be displayed as read only. |
 
 
