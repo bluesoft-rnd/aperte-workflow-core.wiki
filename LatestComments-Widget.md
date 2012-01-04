@@ -15,7 +15,7 @@ This widget does not support permissions.
 
 ## Examples
 
-This example demonstrates the LatestComments widget, nested inside parent [[VerticalLayout widget]].
+This example demonstrates usage of LatestsComments widget. Please do note that the screenshot below, shows this widget nested inside parent [[VerticalLayout widget]].
 
 ```xml
 <config.ProcessStateWidget className="LatestComments" priority="1">
