@@ -2,15 +2,25 @@ Allows to group other widgets in tab structures, using Vaadin [TabSheet](https:/
 
 This widget is part of [[Base Widgets plugin]].
 
+
 ## Attributes
 
 This widget does not support attributes.
+
 
 ## Children attributes
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
 | caption | String | False | | Allows to set the caption text, displayed as the tab name |
+
+
+## Elements
+
+|**Element name**|**Type**|**Required**|**Default value**|**Description**|
+|:---------------|:-------|:----------:|:----------------|:--------------|
+| chrildren | _mixed_ | False | | Definitions of children elements. |
+
 
 ## Permissions
 
