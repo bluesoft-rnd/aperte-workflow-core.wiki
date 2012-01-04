@@ -35,6 +35,8 @@ Plugin runtime configuration is based on following database tables. Because the 
 
 #### pt_files_checker_rule_config
 
+Documents are stored in _${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/_ inside CMIS repository.
+
 |**Column name**|**Type**|**Required**|**Default value**|**Description**|
 |:--------------|:-------|:-----------|:----------------|:--------------|
 | id | Long | True | | Primary key |
@@ -50,8 +52,6 @@ Plugin runtime configuration is based on following database tables. Because the 
 | repositoryPassword | String | True | | CMIS repository password. |
 | rootFolderPath | String | False | | CMIS repository root folder path. In this root folder, a folder with process name and prefixed with _newFolderPrefix_ is created. In this folder, a sub-folder with a name _subFolder_ is created and email attachments are stored there. If the folders on the path do not exist, the mechanism attempts to create them. |
 | runningProcessActionName | String | False | | When _processIdSubjectLookupRegexp_ is defined and matched and also matching process has been found and matches field _processStepName_. This action will be performed on the process, propagating further its execution.<br/>The process to be propagated further has to be waiting in a task in a special task. | subFolder | String | False | | CMIS subfolder name. |
-
-Documents are stored in _${rootFolderPath}/${newFolderPrefix}${processCode}/${subFolder}/_ inside CMIS repository.
 
 
 ## Sample configuration
