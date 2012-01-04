@@ -18,15 +18,12 @@ This widget does not support permissions.
 This example demonstrates the LatestComments widget nested inside parent [[VerticalLayout widget]].
 
 ```xml
-<config.ProcessStateWidget className="VerticalLayout" priority="1">
-    <config.ProcessStateWidget className="LatestComments" priority="1">
-        <attributes>
-            <config.ProcessStateWidgetAttribute name="caption" value="Latest 3 process comments" />
-            <config.ProcessStateWidgetAttribute name="displayedComments" value="3" />
-        </attributes>
-     </config.ProcessStateWidget>
-     <!-- other widget definitions ... -->
+<config.ProcessStateWidget className="LatestComments" priority="1">
+    <attributes>
+        <config.ProcessStateWidgetAttribute name="caption" value="Latest 3 process comments" />
+        <config.ProcessStateWidgetAttribute name="displayedComments" value="3" />
+    </attributes>
 </config.ProcessStateWidget>
 ```
 
-[[/images/plugin/base-widgets/latest-process-comments.png]]
+[[/images/plugin/base-widgets/latest-process-comments-widget.png]]
