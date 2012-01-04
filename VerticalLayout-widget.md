@@ -3,8 +3,8 @@ Allows to group other widgets inside a vertical structure.
 
 ## Attributes
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:----------:|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
 | caption | String | False | | Allows to set the caption text |
 
 
