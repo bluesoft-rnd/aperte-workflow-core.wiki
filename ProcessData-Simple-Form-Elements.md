@@ -24,7 +24,7 @@ Form element used to display a simple two-state switch. It is based on Vaadin [C
 <checkbox caption="Have you read license?" bind="license_accepted"/>
 ```
 
-<img src="http://i43.tinypic.com/23mpkko.png" alt="Checkbox form element"/>
+[[/images/plugin/base-widgets/process-data-form-elements/checkbox.png]]
 
 
 ### date
@@ -46,7 +46,7 @@ Form element used to display and edit date and time value. It is based on Vaadin
 <date caption="Birth date" format="yyyy-MM-dd" not-after="current" required="true"/>
 ```
 
-<img src="http://i40.tinypic.com/125qtxd.png"/>
+[[/images/plugin/base-widgets/process-data-form-elements/date.png]]
 
 
 ### input
@@ -72,7 +72,7 @@ Form element used to enter short text from keyboard. It is based on Vaadin [Text
 <input caption="Last name" bind="last_name" width="100%" required="true"/>
 ```
 
-<img src="http://i43.tinypic.com/28sa8g4.png" alt="Input form elements. First name input with additional prompt. "/>
+[[/images/plugin/base-widgets/process-data-form-elements/input.png]]
 
 
 ### label
@@ -91,7 +91,7 @@ Form element used to display non-editable text. It is based on Vaadin [Label](ht
 <label text="This is the text"/>
 ```
 
-<img src="http://i39.tinypic.com/20p8rau.jpg" alt="Label form element example"/>
+[[/images/plugin/base-widgets/process-data-form-elements/label.png]]
 
 
 ### link 
@@ -109,7 +109,7 @@ Form element used to display simple textual link to other resource. It is based 
 <link caption="Aperte Workflow Homepage" url="http://www.aperteworkflow.org"/>
 ```
 
-<img src="http://i39.tinypic.com/ix7gqr.png"/>
+[[/images/plugin/base-widgets/process-data-form-elements/link.png]]
 
 
 ### script
@@ -149,7 +149,7 @@ Form element used to select a single item out of predefined set of items. It is 
 </select>
 ```
 
-<img src="http://i40.tinypic.com/2sb8le9.png" alt="Select form element example"/>
+[[/images/plugin/base-widgets/process-data-form-elements/select.png]]
 
 ### item
 Single item inside select form element values list.  
@@ -171,7 +171,7 @@ Single item inside select form element values list.
 </select>
 ```
 
-<img src="http://i40.tinypic.com/2sb8le9.png" alt="Select form element example"/>
+[[/images/plugin/base-widgets/process-data-form-elements/select.png]]
 
 ### text
 Form element used to enter multi-line text from keyboard.
@@ -191,7 +191,7 @@ Form element used to enter multi-line text from keyboard.
 <text caption="Few words about you" bind="info" width="100%" required="true"/>
 ```
 
-<img src="http://i40.tinypic.com/hrwhzm.png" alt="Text are form element"/>
+[[/images/plugin/base-widgets/process-data-form-elements/text.png]]
 
 
 ### upload
@@ -206,4 +206,4 @@ none
 <upload/>
 ```
 
-<img src="http://i40.tinypic.com/20u1g07.png" alt="Upload form element example"/>
+[[/images/plugin/base-widgets/process-data-form-elements/upload.png]]
