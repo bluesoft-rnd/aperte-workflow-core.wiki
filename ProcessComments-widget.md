@@ -23,21 +23,19 @@ This widget is part of [[Base Widgets plugin]].
 
 ## Examples
 
-This example demonstrates the ProcessComments widget nested inside parent [[VerticalLayout widget]].
+This example demonstrates usage of ProcessComments widget. Please do note that the screenshot below, shows this widget nested inside parent [[VerticalLayout widget]].
 
 ```xml
-<config.ProcessStateWidget className="VerticalLayout" priority="1">
-    <config.ProcessStateWidget className="ProcessComments" priority="99">
-        <permissions>
-            <config.ProcessStateWidgetPermission priviledgeName="ADD" roleName=".*"/>
-        </permissions>
-        <attributes>
-            <config.ProcessStateWidgetAttribute name="caption" value="Comments"/>
-            <config.ProcessStateWidgetAttribute name="comment" value="If you have any comments about this 
-                    process, please enter them here."/>
-            </config.ProcessStateWidgetAttribute>
-        </attributes>
-    </config.ProcessStateWidget>
+<config.ProcessStateWidget className="ProcessComments" priority="99">
+    <permissions>
+        <config.ProcessStateWidgetPermission priviledgeName="ADD" roleName=".*"/>
+    </permissions>
+    <attributes>
+        <config.ProcessStateWidgetAttribute name="caption" value="Comments"/>
+        <config.ProcessStateWidgetAttribute name="comment" value="If you have any comments about this 
+                process, please enter them here."/>
+        </config.ProcessStateWidgetAttribute>
+    </attributes>
 </config.ProcessStateWidget>
 ```
 
