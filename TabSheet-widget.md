@@ -27,13 +27,13 @@ This example shows how to put together two [[VerticalLayout widgets|VerticalLayo
             <attributes>
                 <config.ProcessStateWidgetAttribute name="caption" value="Submission data"/>
             </attributes>
-            <!-- rest of the widget definition ... -->
+            <!--- rest of children widget definition ... --->
         </config.ProcessStateWidget>
         <config.ProcessStateWidget className="VerticalLayout" priority="5">
             <attributes>
                 <config.ProcessStateWidgetAttribute name="caption" value="Process data"/>
             </attributes>
-            <!-- rest of the widget definition ... -->
+            <!--- rest of children widget definition ... --->
         </config.ProcessStateWidget>
     </children>
 </config.ProcessStateWidget>
