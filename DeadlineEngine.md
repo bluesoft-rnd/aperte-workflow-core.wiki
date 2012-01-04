@@ -28,3 +28,6 @@ This properties are used to construct [Java Mail](http://www.oracle.com/technetw
 
 This properties are used to construct Quartz SchedulerFactory. For further information refer to [StdSchedulerFactory](http://quartz-scheduler.org/api/2.0.0/org/quartz/impl/StdSchedulerFactory.html) documentation.
 
+
+## Examples
+
