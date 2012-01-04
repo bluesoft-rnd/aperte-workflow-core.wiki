@@ -18,7 +18,7 @@ This widget does not support permissions.
 
 ## Examples
 
-This example shows how to put together three widgets: [[Liferay UserData widget]], [[ProcessHistory widget]] and [[ProcessComments Widget]] into one VerticalLayout widget.
+This example shows how to put together two [[VerticalLayout widgets|VerticalLayout widget]] inside one TabSheet widget.
 
 ```xml
 <config.ProcessStateWidget className="TabSheet">
