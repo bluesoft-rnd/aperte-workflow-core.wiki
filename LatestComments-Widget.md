@@ -3,8 +3,8 @@ This widget allows to display latest comments in the process. Unlike [[ProcessCo
 
 ## Attributes 
 
-|**Attribute**|**Type**|**Required**|**Default value**|**Role**|
-|:------------|:-------|:----------:|:----------------|:-------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
 |displayedComments | Integer | False | 1 | Allows to limit the number of displayed comments. |
 
 
