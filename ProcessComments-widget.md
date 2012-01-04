@@ -23,7 +23,7 @@ This widget is part of [[Base Widgets plugin]].
 
 ## Examples
 
-This example demonstrates usage of ProcessComments widget. Please do note that the screenshot below, shows this widget nested inside parent [[VerticalLayout widget]].
+This example demonstrates usage of ProcessComments widget. Please do note, that the screenshot below shows this widget nested inside parent [[VerticalLayout widget]].
 
 ```xml
 <config.ProcessStateWidget className="ProcessComments" priority="99">
