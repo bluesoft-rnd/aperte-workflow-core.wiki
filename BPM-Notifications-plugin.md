@@ -57,6 +57,8 @@ Plugin runtime configuration is based on following database tables. Because the 
 
 #### mail.properties
 
+This properties are used to construct [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) session with password authentication. User name is stored inside _mail.smtp.user_ and password is stored inside the _mail.smtp.password_ property. For further informations refer to Appendix A of Java Mail Specification.
+
 
 ## Sample configuration
 
