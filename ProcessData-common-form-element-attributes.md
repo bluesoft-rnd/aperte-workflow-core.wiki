@@ -1,5 +1,7 @@
 Each of form elements can use following attributes. By default all of them are optional, some form elements may change this and decide to require their particular subset. When in doubt, always check the concrete form element to make sure what is actually needed. 
 
+This attributes can be used in [[ProcessData simple form elements]] and [[ProcessData container form elements]]
+
 ### Attributes
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
