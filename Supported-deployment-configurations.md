@@ -42,7 +42,7 @@ Aperte Workflow is made to run on Liferay Portal (mostly due to Liferay's awesom
 | Liferay 6.0.6 CE | OK | |
 | Liferay 6.1 CE | needs testing | tests can be done on RC1 released on 20th Dec |
 | Liferay 6.0.12 EE | needs testing | |
-| Liferay 6.1 EE | needs testin | waiting for release of 6.1 EE|
+| Liferay 6.1 EE | needs testing | waiting for release of 6.1 EE|
 
 ## BPM engines
 
