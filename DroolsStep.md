@@ -59,7 +59,6 @@ then
     attr.setValue("MANUAL_ACCEPT_QUEUE");
     $pi.addAttribute(attr);
 end
-
 ```
 
 ```xml
