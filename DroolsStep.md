@@ -10,8 +10,8 @@ This step implementation is part of [[Drools Step plugin]]. It provides means to
 
 ## Example
 
-```xml
-package pl.net.bluesoft.awf.rule.financialacc;
+```java
+package org.aperteworkflow.drools.rule;
 
 import java.util.Map;
 import java.lang.Double;
@@ -20,44 +20,43 @@ import pl.net.bluesoft.rnd.processtool.model.ProcessInstanceSimpleAttribute;
 
 global Map result;
 
-rule 'below 10000'
+rule 'below 5000'
 dialect 'mvel'
 when
 	$pi : ProcessInstance()
-	$inAttr : ProcessInstanceSimpleAttribute(key=="estimatedCost", eval(Double.parseDouble(value) <= 10000.0))
+	$inAttr : ProcessInstanceSimpleAttribute(key=="estimatedCost", eval(Double.parseDouble(value) <= 5000.0))
 then
-    result.put("logEntry", "process.log.ext.financial.below_10000");
-    result.put("value", "AUTO_ACCEPT");
+    result.put("value", "AUTO");
 end
 
-rule 'between 10000 and 100000'
+rule 'between 5000 and 10000'
 dialect 'mvel'
 when
 	$pi : ProcessInstance()
 	$inAttr : ProcessInstanceSimpleAttribute(key=="estimatedCost",
-	                    eval(Double.parseDouble(value) > 10000.0 && Double.parseDouble(value) <= 100000.0))
+	                    eval(Double.parseDouble(value) > 5000.0 && Double.parseDouble(value) <= 10000.0))
 then
-    result.put("logEntry", "process.log.ext.axa.financial.10000_100000");
     result.put("value", "GROUP");
+
     ProcessInstanceSimpleAttribute attr = new ProcessInstanceSimpleAttribute();
     attr.setKey("financialAcceptanceGroup");
     attr.setBpmVariableName("financialAcceptanceGroup");
-    attr.setValue("FINANCIAL_ACCEPT_QUEUE");
+    attr.setValue("GROUP_ACCEPT_QUEUE");
     $pi.addAttribute(attr);
 end
 
-rule 'above 100000'
+rule 'above 10000'
 dialect 'mvel'
 when
 	$pi : ProcessInstance()
-	$inAttr : ProcessInstanceSimpleAttribute(key=="estimatedCost", eval(Double.parseDouble(value) > 100000.0))
+	$inAttr : ProcessInstanceSimpleAttribute(key=="estimatedCost", eval(Double.parseDouble(value) > 10000.0))
 then
-    result.put("logEntry", "process.log.ext.financial.above_100000");
-    result.put("value", "USER");
+    result.put("value", "MANUAL");
+
     ProcessInstanceSimpleAttribute attr = new ProcessInstanceSimpleAttribute();
-    attr.setKey("financialAcceptanceUser");
-    attr.setBpmVariableName("financialAcceptanceUser");
-    attr.setValue("bbabacki");
+    attr.setKey("financialAcceptanceGroup");
+    attr.setBpmVariableName("financialAcceptanceGroup");
+    attr.setValue("MANUAL_ACCEPT_QUEUE");
     $pi.addAttribute(attr);
 end
 
