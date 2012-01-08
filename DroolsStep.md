@@ -79,7 +79,7 @@ end
                         <string value="ruleUrl"/>
                     </key>
                     <value>
-                        <string value="file:///home/awf/aperte/awf-poc/osgi-plugins/axa-procurement-process/src/main/resources/rules/decideSubstAcc.drl"/>
+                        <string value="decideAcc.drl"/>
                     </value>
                 </entry>
             </map>
