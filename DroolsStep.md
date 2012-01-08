@@ -12,7 +12,7 @@ This step implementation is part of [[Drools Step plugin]]. It provides means to
 
 This example shows how to define a new Drools rule and use it as jBPM automatic step with DroolsStep. This simple rule shown below, provides a decision mechanism for processing monetary transactions. After evaluating the _estimatedCost_ process attribute the result value can be set to _AUTO_, _GROUP_ or _MANUAL_ string literal. In two latter casses a new process attribute is going to be set.
 
-
+###### rule source file
 ```java
 package org.aperteworkflow.drools.rule;
 
@@ -64,7 +64,7 @@ then
 end
 ```
 
-
+###### automatic step implementation source
 ```xml
 <java name="RULES_DECIDE_ACC" g="232,185,221,52"
           class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction"
