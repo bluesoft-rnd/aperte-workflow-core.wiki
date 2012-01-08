@@ -10,6 +10,8 @@ This step implementation is part of [[Drools Step plugin]]. It provides means to
 
 ## Example
 
+This example shows how to define a simple Drools rule and use it with jBPM automatic step via DroolsStep. 
+
 ```java
 package org.aperteworkflow.drools.rule;
 
