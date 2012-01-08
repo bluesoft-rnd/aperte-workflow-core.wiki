@@ -63,7 +63,7 @@ end
 ```
 
 ```xml
-<java name="RULES_DECIDE_SUBST_ACC" g="232,185,221,52"
+<java name="RULES_DECIDE_ACC" g="232,185,221,52"
           class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction"
           method="invoke"
           var="result"
