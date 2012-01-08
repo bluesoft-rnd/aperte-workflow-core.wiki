@@ -11,5 +11,27 @@ This step implementation is part of [[Drools Step plugin]]. It provides means to
 ## Example
 
 ```xml
-
+<java name="RULES_DECIDE_SUBST_ACC" g="232,185,221,52"
+          class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction"
+          method="invoke"
+          var="result"
+          auto-wire="true"
+          cache="false">
+        <field name="stepName">
+            <string value="DroolsStep"/>
+        </field>
+        <field name="params">
+            <map>
+                <entry>
+                    <key>
+                        <string value="ruleUrl"/>
+                    </key>
+                    <value>
+                        <string value="file:///home/awf/aperte/awf-poc/osgi-plugins/axa-procurement-process/src/main/resources/rules/decideSubstAcc.drl"/>
+                    </value>
+                </entry>
+            </map>
+        </field>
+        <transition name="to exclusive1" to="exclusive1" g="20,-14"/>
+    </java>
 ```
