@@ -1,4 +1,4 @@
-This step implementation is part of [[Drools Step plugin]]. It provides means to invoke a predefined [Drools](http://www.jboss.org/drools) rule. During rule evaluation process instance object and all of it's attributes are available as rule facts. The result is stored in _result_ process variable.
+This step implementation is part of [[Drools Step plugin]]. It provides means to invoke a predefined [Drools](http://www.jboss.org/drools) rule. During rule evaluation process instance object and all of it's attributes are available as rule facts. This not only provides an easy way to read process information, but also allows rules to set new attributes, if something more than just one atomic rule result is desired. The rule result is stored inside _result_ process variable.
 
 
 ## Parameters
@@ -10,7 +10,8 @@ This step implementation is part of [[Drools Step plugin]]. It provides means to
 
 ## Example
 
-This example shows how to define a simple Drools rule and use it with jBPM automatic step via DroolsStep. 
+This example shows how to define a new Drools rule and use it as jBPM automatic step with DroolsStep. This simple rule shown below, provides a decision mechanism for processing monetary transactions. After evaluating the _estimatedCost_ process attribute the result value can be set to _AUTO_, _GROUP_ or _MANUAL_ string literal. In two latter casses a new process attribute is going to be set.
+
 
 ```java
 package org.aperteworkflow.drools.rule;
@@ -63,6 +64,7 @@ then
 end
 ```
 
+
 ```xml
 <java name="RULES_DECIDE_ACC" g="232,185,221,52"
           class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction"
@@ -70,21 +72,17 @@ end
           var="result"
           auto-wire="true"
           cache="false">
-        <field name="stepName">
-            <string value="DroolsStep"/>
-        </field>
-        <field name="params">
-            <map>
-                <entry>
-                    <key>
-                        <string value="ruleUrl"/>
-                    </key>
-                    <value>
-                        <string value="decideAcc.drl"/>
-                    </value>
-                </entry>
-            </map>
-        </field>
-        <transition name="to exclusive1" to="exclusive1" g="20,-14"/>
-    </java>
+    <field name="stepName">
+        <string value="DroolsStep"/>
+    </field>
+    <field name="params">
+        <map>
+            <entry>
+                <key><string value="ruleUrl"/></key>
+                <value><string value="decideAcc.drl"/></value>
+            </entry>
+        </map>
+    </field>
+    <transition name="to exclusive1" to="exclusive1" g="20,-14"/>
+</java>
 ```
