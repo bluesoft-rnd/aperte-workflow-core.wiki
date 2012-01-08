@@ -5,6 +5,11 @@
 * Executing Drools rules as process steps
 
 
+## Provided components
+
+* [[DroolsStep]]
+
+
 ## Plugin downloads
 
 The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/drools-step).
