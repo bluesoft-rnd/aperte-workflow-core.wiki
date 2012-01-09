@@ -10,4 +10,4 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 
 ## Example
 
-[[/images/modeler/modeler-process-window-medium.png|/images/modeler/modeler-process-window-big.png]]
+[[/images/modeler/modeler-process-window-medium.png]]
