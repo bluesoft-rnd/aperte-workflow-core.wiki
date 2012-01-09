@@ -12,3 +12,11 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 * Allows to export creadted processes as [[process bundle|Process bundle overview]],
 * Web based, no software installation is required on developer machines,
 * Central storage for all artifacts created during modeling.
+
+
+## User guide
+
+* [[Getting started with Aperte Workflow Modeler]]
+* [[BPMN 2.0 overview]]
+* [[Aperte Workflow integration overview]]
+* [[Sample process]]
