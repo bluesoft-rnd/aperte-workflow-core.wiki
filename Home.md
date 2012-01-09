@@ -19,6 +19,7 @@
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
 * [[Creating simple process]]
 * [[Creating sample widgets]]
+* [[Aperte Workflow Modeler]]
 
 
 ## Plugins 
