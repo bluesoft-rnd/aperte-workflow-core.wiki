@@ -3,7 +3,7 @@
 ## Installation 
 * [[Quick start guide]]
 * [[Supported deployment configurations]]
-
+* [[Demo environment]]
 
 ## Overview
 * [[Architecture overview]]
