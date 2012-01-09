@@ -14,9 +14,9 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 * Central storage for all artifacts created during modeling.
 
 
-## User guide
+## Further lecture
 
 * [[Getting started with Aperte Workflow Modeler]]
-* [[BPMN 2.0 overview]]
-* [[Aperte Workflow integration overview]]
-* [[Sample process]]
+* [[BPMN 2.0 functionality overview]]
+* [[Aperte Workflow supported functionality overview]]
+* [[Sample process with Aperte Workflow Modeler]]
