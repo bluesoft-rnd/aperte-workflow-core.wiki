@@ -17,6 +17,5 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 ## Further lecture
 
 * [[Getting started with Aperte Workflow Modeler]]
-* [[BPMN 2.0 functionality overview]]
-* [[Aperte Workflow supported functionality overview]]
+* [[Aperte Workflow Modeler functionality overview]]
 * [[Sample process with Aperte Workflow Modeler]]
