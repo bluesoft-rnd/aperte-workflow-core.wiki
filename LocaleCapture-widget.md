@@ -1,4 +1,4 @@
-This widget allows to capture current system locale and store it inside specific process instance attribute.
+This widget allows to capture current system locale and store it inside specific process instance attribute. The locale is obtained as a simple String where language is always lower case, and country is always upper case. If the language is missing, the string will begin with an underbar.
 
 This widget is part of [[Base Widgets plugin]].
 
@@ -7,7 +7,7 @@ This widget is part of [[Base Widgets plugin]].
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
-| localeKey | String | False | java.util.Locale | The key of process instance attribute where the locale object should be stored |
+| localeKey | String | False | java.util.Locale | Name of the process instance attribute where obtained value object should be stored |
 
 
 ## Examples
