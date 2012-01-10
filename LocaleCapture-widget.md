@@ -1,4 +1,4 @@
-This widget allows to capture current system locale and store it inside specific process instance attribute. The locale is obtained as a simple String where language is always lower case, and country is always upper case. If the language is missing, the string will begin with an underbar.
+This widget allows to capture current system locale and store it inside specific process instance attribute. The locale is obtained as a simple String where language is always lower case, and country is always upper case. If the language is missing, the string will begin with an underbar e.g. "ru", "de_DE", "_GB".
 
 This widget is part of [[Base Widgets plugin]].
 
