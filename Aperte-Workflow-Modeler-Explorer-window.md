@@ -1,4 +1,4 @@
-The explorer window is the default window one is seeing after logging in. It provides the user with means to manage and organize process diagrams stored on the servers. For modeling process diagrams [[editor window|Aperte Workflow Modeler Editor window]] is used. 
+The explorer window is the default window one is seeing after logging in. It provides the user with means to manage and organize process diagrams stored on the servers. For modeling process diagrams, [[editor window|Aperte Workflow Modeler Editor window]] is used. 
 
 
 # Using the workspace
