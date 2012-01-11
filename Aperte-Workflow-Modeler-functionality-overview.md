@@ -9,27 +9,10 @@ This article serves as basic overview for diagram constructs that are supported 
 Events provide a way for reacting to particular lifetime situations that can arise during process execution. In BPMN 2.0 events are represented by circles on the diagram.
 
 
-### Start event
-
-Start event marks the entry point for the process. No incoming sequence flow is allowed to that type of event. On the diagram start event is represented by circle with thin borders.
-
-Currently Aperte Workflow Modeler supports only _none_ process start events. _None_ start event indicates that Aperte Workflow engine is not aware how the process is started, leaving this operation to other components e.g. Aperte Workflow plugins that call the engine API.
-
-<center>
-[[/images/modeler/constructs/start.png]]
-</center>
+[[Start event]]
+[[End event]]
 
 
-### End event
-
-End event marks the exit point in the process. Upon reaching that kind of event, process result is returned. No outgoing sequence flow is allowed from that type of event. On the diagram end event is represented by circle with thick borders.
-
-Currently Aperte Workflow Modeler supports only _none_ process end event. _None_ end event means that the returned value is not  distinguished by the Aperte Workflow engine and its interpretation is yet to be decided.
-
-
-<center>
-[[/images/modeler/constructs/end.png]]
-</center>
 
 
 
