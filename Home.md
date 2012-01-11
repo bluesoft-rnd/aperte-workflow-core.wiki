@@ -24,9 +24,6 @@
 
 ## Aperte Workflow Modeler
 * [[Aperte Workflow Modeler]]
-* [[Getting started with Aperte Workflow Modeler]]
-* [[Aperte Workflow Modeler functionality overview]]
-* [[Sample process with Aperte Workflow Modeler]]
 
 
 # Plugins 
