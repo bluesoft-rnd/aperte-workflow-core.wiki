@@ -1,11 +1,13 @@
 [[/images/logo.png]]
 
-## Installation 
+
+# Installation 
 * [[Quick start guide]]
 * [[Supported deployment configurations]]
+* [[Demonstration environment]]
 
 
-## Overview
+# Overview
 * [[Architecture overview]]
 * [[Process bundle overview]]
 * [[Widget bundle overview]]
@@ -14,15 +16,20 @@
 * [[Custom Aperte Workflow API bundle overview]]
 
 
-## Development
+# Development
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
 * [[Creating simple process]]
 * [[Creating sample widgets]]
+
+## Aperte Workflow Modeler
 * [[Aperte Workflow Modeler]]
+* [[Getting started with Aperte Workflow Modeler]]
+* [[Aperte Workflow Modeler functionality overview]]
+* [[Sample process with Aperte Workflow Modeler]]
 
 
-## Plugins 
+# Plugins 
 * [[Base Widgets plugin]]
 * [[BPM Notifications plugin]]
 * [[CMIS Widget plugin]]
@@ -35,5 +42,5 @@
 * [[UserData Widget plugin]]
 
 
-## Other 
+# Other 
 * [[Updating Vaadin inside Liferay]]

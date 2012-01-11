@@ -1,6 +1,6 @@
 This article presents two basic ways of installing Aperte Workflow. 
 
-## Download provided bundle 
+# Download provided bundle 
 
 By downloading this bundle one will get out-of-the-box functionality of Aperte Workflow. That way it's very easy to setup new runtime environment, consisting of:
 
@@ -17,7 +17,8 @@ By downloading this bundle one will get out-of-the-box functionality of Aperte W
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
 5. Navigate to [[http://localhost:8080]].
 
-## Setup using other application server
+
+# Setup using other application server
 
 This approach assumes one have previously installed and configured Liferay Portal 6.0.X with portlet autodeploy functionality. Although the instruction provided below was prepared only for Apache Tomcat 6 chances are, that no additional steps will be required on Your application server of choice.
 
