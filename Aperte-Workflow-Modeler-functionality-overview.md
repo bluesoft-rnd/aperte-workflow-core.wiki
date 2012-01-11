@@ -3,27 +3,17 @@ This article serves as basic overview for diagram constructs that are supported 
 
 # BPMN 2.0 constructs
 
-
 ## Events
+Events provide a way for reacting to particular lifetime situations that can arise during process execution.
 
-Events provide a way for reacting to particular lifetime situations that can arise during process execution. In BPMN 2.0 events are represented by circles on the diagram.
-
-
-[[Start event]]
-[[End event]]
-
-
-
-
+* [[Start event]]
+* [[End event]]
 
 ## Gateways
 
 Gateways are used to split, join or recombine the sequence flow inside the process. 
 
-
-### Data based XOR gateway
-
-When splitting, it routes the sequence flow to exactly one of the outgoing branches based on conditions. When merging, it awaits one incoming branch to complete before triggering the outgoing flow.
+* [[Data based XOR gateway]]
 
 
 ### Parallel gateway
