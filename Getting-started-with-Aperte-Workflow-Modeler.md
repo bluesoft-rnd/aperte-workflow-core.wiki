@@ -1,4 +1,4 @@
-# Prerequisites 
+### Prerequisites 
 
 The Aperte Workflow Modeler requires both JavaScript and cookie accepting to be activated in your web browser. Otherwise the application may misbehave.
 
@@ -25,7 +25,7 @@ The Aperte Workflow Modeler requires both JavaScript and cookie accepting to be 
 
 ### Editing existing process diagrams
 
-###### The simply way
+###### The simple way
 
 1. Double click the desired process diagram.
 2. New browser tab will be opened with process editor view.
