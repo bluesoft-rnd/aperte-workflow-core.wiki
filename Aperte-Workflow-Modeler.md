@@ -6,11 +6,11 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 
 ## Key features
 
-* Graphical editor for modeling with JPDL4 notation,
-* Graphical editor supporting Aperte Workflow widgets, 
-* Graphical editor supporting Aperte Workflow queues,
-* Allows to export creadted processes as [[process bundle|Process bundle overview]],
-* Web based, no software installation is required on developer machines,
+* Graphical editor for modeling with JPDL4 notation.
+* Graphical editor supporting Aperte Workflow widgets. 
+* Graphical editor supporting Aperte Workflow queues.
+* Allows to export creadted processes as [[process bundle|Process bundle overview]].
+* Web based, no software installation is required on developer machines.
 * Central storage for all artifacts created during modeling.
 
 
