@@ -1,4 +1,4 @@
-Decision is a visual, diamond shaped, symbol used in process flow diagram to influence business process sequence flow. A decision has multiple outgoing transitions and when an execution arrives in a decision activity, an automatic evaluation will decide which outgoing transition is taken. 
+Decision activity is a visual, diamond shaped, symbol used in process flow diagram to influence business process sequence flow. A decision has multiple outgoing transitions and when an execution arrives in a decision activity, an automatic evaluation will decide which outgoing transition is taken. 
 
 
 ## General rules
