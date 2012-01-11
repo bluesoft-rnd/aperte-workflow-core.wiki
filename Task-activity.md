@@ -11,9 +11,10 @@ Task activity is a visual symbol used in process flow diagram to represent atomi
 
 ## Aperte Modeler examples
 
-### Working with common task properties
+### Working with task attributes
+
+[[/images/modeler/constructs/task-attributes.png]]
 
 
-
-### Working with widget editor
+### Working with task widget editor
 

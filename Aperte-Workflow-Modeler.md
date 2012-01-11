@@ -1,12 +1,12 @@
 [[/images/modeler/logo.jpg]]
 
 
-Aperte Workflow Modeler provides fully functional development environment, designed to work with Aperte Workflow processes in BPMN 2.0 notation. Entire solution is provided as web based application that can be deployed on most of modern J2EE application servers. Modeler is based on [Signavio Core Components](http://code.google.com/p/signavio-core-components/) open source library, tailored to match specific needs of Aperte Workflow engine. 
+Aperte Workflow Modeler provides fully functional development environment, designed to work with Aperte Workflow processes in JPDL notation. Entire solution is provided as web based application that can be deployed on most of modern J2EE application servers. Modeler is based on [Signavio Core Components](http://code.google.com/p/signavio-core-components/) open source library, tailored to match specific needs of Aperte Workflow engine. 
 
 
 ## Key features
 
-* Graphical editor for modeling wtith BPMN 2.0 notation,
+* Graphical editor for modeling with JPDL4 notation,
 * Graphical editor supporting Aperte Workflow widgets, 
 * Graphical editor supporting Aperte Workflow queues,
 * Allows to export creadted processes as [[process bundle|Process bundle overview]],
