@@ -1,4 +1,4 @@
-### Prerequisites 
+## Prerequisites 
 
 The Aperte Workflow Modeler requires both JavaScript and cookie accepting to be activated in your web browser. Otherwise the application may misbehave.
 
