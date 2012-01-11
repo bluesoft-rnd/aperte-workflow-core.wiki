@@ -15,7 +15,7 @@ Decision is a visual, diamond shaped, symbol used in process flow diagram to inf
 1. Select the desired sequence flow coming out of the decision activity by left clicking it.
 2. Open the _Attributes_ palette on the right side of editor.
 3. Under the _More attributes_ section, click the value of the _Condition expression_ attribute.
-4. Enter the condition to be evaluated. Example is show below:
+4. Enter the condition to be evaluated. Example is shown below:
 
 [[/images/modeler/constructs/decision-condition.png]]
 
