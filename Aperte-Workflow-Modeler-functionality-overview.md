@@ -1,50 +1,20 @@
-This article serves as basic overview for diagram constructs that are supported by Aperte Workflow Modeler. Both BPMN 2.0 and Aperte Workflow specific functionality is described here.
+This article serves as basic overview for diagram constructs that are supported by Aperte Workflow Modeler. Both JPDL4 and Aperte Workflow specific functionality is described here.
 
 
-# BPMN 2.0 constructs
-
-## Events
-Events provide a way for reacting to particular lifetime situations that can arise during process execution.
+# JPDL4 constructs
 
 * [[Start event]]
 * [[End event]]
-
-## Gateways
-
-Gateways are used to split, join or recombine the sequence flow inside the process. 
-
-* [[Data based XOR gateway]]
-
-
-### Parallel gateway
-
-When used to split sequence flow, all outgoing branches are activated simultaneously. When merging parallel branches it waits for all incoming branches to complete before triggering the outgoing flow.
-
-
-## Lane
-
-
-## Pool
-
-
-## Sequence flow
-
-
-## Tasks
-
-### Human task
-
-### Automatic task
+* [[Decision activity]]
+* [[Task activity]]
+* [[Transition]]
 
 
 # Aperte Workflow constructs
 
-
 ## Steps
 
-
 ## Queues
-
 
 ## Widgets
 
