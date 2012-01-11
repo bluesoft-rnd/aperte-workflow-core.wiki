@@ -4,7 +4,7 @@
 2. The workspace can consist of multiple folders, grouping together separate process diagrams.
 3. One can navigate the workspace using the folder tree on the left. This is shown below:
 [[/images/modeler/screenshots/modeler-explorer-window.png|alt=Browsing the workspace|frame|align=center]]
-4. Currently no drag and drop functionality is supported. All file and folder operations are performed using the _Edit_ menu, after selecting the element as shown below:
+4. Currently no drag and drop functionality is supported inside the explorer. All file and folder operations are performed using the _Edit_ menu, after selecting the desired element, as shown below:
 [[/images/modeler/screenshots/modeler-explorer-edit.png|alt=Using the Edit menu on liferayrocess diagram|frame|align=center]]
 
 
