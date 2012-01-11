@@ -1,4 +1,10 @@
-A start event is used on process diagrams to mark the entry point for the business process. Because of that, no incoming sequence flow is allowed to that type of event. On the diagram start event is represented by circle with thin borders.
+A start event is a visual symbol used on process flow diagrams to mark the entry point for the business process. On the diagram, start event is represented by circle with thin borders.
+
+
+## General rules
+
+No incoming sequence flow is allowed to that type of event.
+
 
 ## Types of start events
 
