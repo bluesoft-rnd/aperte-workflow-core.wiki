@@ -21,4 +21,4 @@ The editor window is split into three main sections: the shape repository (left)
 
 # Further lecture
 
-Aperte Workflow Modeler is based on Signavio Core Components library. For more detailed instructions on how to work with the editor, please visit the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
+Aperte Workflow Modeler is based on Signavio Core Components library. Although the editor is intuitive, one may want to read more detailed instructions on how to work with it's advanced functionalities. If so, one can visit the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
