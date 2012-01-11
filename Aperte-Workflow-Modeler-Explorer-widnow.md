@@ -1,10 +1,3 @@
-## Prerequisites 
-
-The Aperte Workflow Modeler requires both JavaScript and cookie accepting to be activated in your web browser. Otherwise the application may misbehave.
-
-
-# Explorer window
-
 ### Using the workspace
 
 1. All the process diagrams created by Aperte Workflow Modeler are stored on the central server inside the Workspace
@@ -36,7 +29,4 @@ The Aperte Workflow Modeler requires both JavaScript and cookie accepting to be 
 2. From the top menu click _Edit_.
 3. From the drop down list select _Edit diagram_. 
 4. New browser tab will be opened with process editor view.
-
-
-# Editor window
 
