@@ -1,4 +1,7 @@
-### Using the workspace
+The explorer window is the default window one is seeing after logging in. It provides the user with means to manage and organize process diagrams stored on the servers. For modeling process diagrams [[editor window|Aperte Workflow Modeler Editor window]] is used. 
+
+
+# Using the workspace
 
 1. All the process diagrams created by Aperte Workflow Modeler are stored on the central server inside the Workspace
 2. The workspace can consist of multiple folders, grouping together separate process diagrams.
@@ -8,7 +11,7 @@
 [[/images/modeler/screenshots/modeler-explorer-edit.png|alt=Using the Edit menu on liferayrocess diagram|frame|align=center]]
 
 
-### Creating new process diagram
+# Creating new process diagram
 
 1. From the top menu click _Next_.
 2. From the drop down list select _Business Process Diagram (BPMN2.0) for Aperte Workflow_.
@@ -16,7 +19,7 @@
 3. New browser tab will be opened with process editor view containing empty process definition.
 
 
-### Editing existing process diagrams
+# Editing existing process diagrams
 
 ###### The simple way
 
