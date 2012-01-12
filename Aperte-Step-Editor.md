@@ -50,4 +50,4 @@ Aperte Step Editor can be invoked on any automatic step. This operation is shown
 
 Upon accessing the Aperte Step Editor on an automatic step a new popup window is opened. The window allows to edit step attributes that are not directly represented in the Aperte Workflow Modeler Editor window. These additional attributes are then stored inside _Aperte Configuration_ attribute. 
 
-[[/images/modeler/screenshots/modeler-aperte-editor-popup-automatic.png|alt=Editor popup window for automatic task|frame|align=center]]
+[[/images/modeler/screenshots/modeler-aperte-editor-popup-automatic.png|alt=Editor popup window for automatic step|frame|align=center]]
