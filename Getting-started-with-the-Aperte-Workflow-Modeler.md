@@ -29,7 +29,7 @@ Aperte Workflow Modeler is accessible from every web browser supported by Signav
 |**Web browser**|**Status**|**Notes**|
 |:--------------|:---------|:--------|
 | Firefox 3+ | OK | |
-| Chrome | OK | |
+| Chrome 12+ | OK | |
 | Opera 9+ | OK | |
 | any browser based on AppleWebKit | OK | |
 
