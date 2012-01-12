@@ -38,7 +38,7 @@ The list below consists servlet containers/application servers that Aperte Workf
 Aperte Workflow is made to run on Liferay Portal (mostly due to Liferay's awesomeness). Liferay gives us a lot of out-of-the-box features and standards and let's users build their intranets around Aperte Workflow deployment.
 
 |**Portlet Container**|**Status**|**Notes**|
-|:--------------|:-------|:--------------|
+|:--------------------|:---------|:--------|
 | Liferay 6.0.6 CE | OK | |
 | Liferay 6.1 CE | needs testing | tests can be done on RC1 released on 20th Dec |
 | Liferay 6.0.12 EE | needs testing | |
