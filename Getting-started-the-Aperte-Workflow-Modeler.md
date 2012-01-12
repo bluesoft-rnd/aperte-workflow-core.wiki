@@ -8,12 +8,14 @@ Modeler source code can be obtained from its Aperte Workflow [github repository]
 
 ## Modeler installation
 
-Unlike most of other Aperte Workflow components, that are OSGi enabled plugins, modeler is a standalone J2EE application. 
+Unlike most of other Aperte Workflow components, that are OSGi enabled plugins, modeler is a standalone J2EE application distributed as separate WAR archive. Please refer to Your application server of choice instruction on how to deploy the WAR archive.
 
 
 ## Supported configuration
 
 ### Servlet Containers/Application Servers
+
+The list below consists servlet containers/application servers that Aperte Workflow Modeler is regularly tested against.
 
 |**Container**|**Status**|**Notes**|
 |:------------|:---------|:--------|
