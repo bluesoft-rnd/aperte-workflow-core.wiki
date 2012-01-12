@@ -3,7 +3,13 @@ The editor window provides the main modeling interface for the [[Aperte Workflow
 
 # Core functionality overview
 
-The editor window is split into three main sections: the shape repository (left), the drawing canvas (center) and the attributes palette (right). All of those sections are shown below:
+The editor window is split into three main functional areas: 
+
+* the shape repository (left),
+* the drawing canvas (center),
+* the attributes palette (right). 
+
+All of those areas are visible below:
 [[/images/modeler/screenshots/modeler-editor-window.png|alt=The editor window|frame|align=center]]
 
 
@@ -40,12 +46,14 @@ Aperte Workflow Modeler is based on Signavio Core Components library. Although t
 # Aperte Workflow functionality overview
 
 
-## Aperte Editor
-The widget editor is available from the shortcut menu on the elements that support it. The editor is indicated by the Aperte Workflow circle logo.
+## Aperte Step Editor
+Aperte Step Editor is available from the shortcut menu on the process diagram elements that support it. The editor is indicated by the Aperte Workflow circular logo, usually on the bottom of the element. 
 
+For more information visit the [[main article|Aperte Step Editor]].
 
+## Aperte Queue Editor
+Aperte Queue Editor is accessible from the diagram top bar menu. 
 
-## Queue Editor
-
+For more information visit the [[main artice|Aperte Queue Editor]].
 
 
