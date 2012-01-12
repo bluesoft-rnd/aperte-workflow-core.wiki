@@ -3,27 +3,23 @@ Aperte Step Editor is part of the [[Aperte Workflow Modeler Editor window]], foc
 Aperte Step Editor is tightly integrated with Aperte Workflow runtime infrastructure. This requires a fully working and running Aperte Workflow installation to be accessible via HTTP to the step editor. Otherwise, the editor won't function. Although this may introduces certain restrictions, it allows the editor to browse all the widgets and automatic steps deployed as OSGi bundles.
 
 
-## Supported diagram elements
+# Human task
 
-## Human task
-
-Aperte Step Editor can be invoked on any human task. That kind of task can recognized by person silhouette in the top left corner and _Tasktype_ attribute set to _USER_.
-
+Aperte Step Editor can be invoked on any human task. This operation is shown below:
 [[/images/modeler/screenshots/modeler-aperte-editor-human.png|alt=Accessing the Aperte Step Editor on the human task element|frame|align=center]]
 
-
-Upon accessing the Aperte Step Editor on a human task a new popup window is opened. The window is split into three main parts:
+Upon accessing the Aperte Step Editor on a human task a new popup window is opened. The window is split into three main components:
 
 * Attribute editor (left)
 * Widget browser (right)
-* Step structure (below)
+* Step structure (bottom)
 
 [[/images/modeler/screenshots/modeler-aperte-editor-popup-user.png|alt=Editor popup window for human task|frame|align=center]]
 
 
-### Attribute editor
+## Attribute editor
 
-Attribute editor provides means to edit some step attributes that are not directly represented in the Aperte Workflow Modeler Editor window. 
+Attribute editor provides means to edit step attributes that are not directly represented in the Aperte Workflow Modeler Editor window. These additional attributes are then stored inside _Aperte Configuration_ attribute. 
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
@@ -35,23 +31,23 @@ Attribute editor provides means to edit some step attributes that are not direct
 | Step structure | 
 
 
-### Widget browser
+## Widget browser
 
 Widget browser allows to browse installed Aperte Workflow widgets. Those widgets are displayed in tree structure, grouped by the bundle package that provides them. Widgets can be dragged into Step structure view. 
 
 
-### Step structure
+## Step structure
 
 Step structure allows to visualize hierarchical widget structure inside the step. It also provides a simple interface for editing widget attributes. This is demonstrated below:
 
 [[/images/modeler/screenshots/modeler-aperte-editor-step-structure.png|alt=Step structure displaying the LiferayUserData wiget parameters|frame|align=center]]
 
 
-## Automatic step
+# Automatic step
 
-Aperte Step Editor can be invoked on Task with _Tasktype_ attribute set to _USER_.
+Aperte Step Editor can be invoked on any automatic step. This operation is shown below:
+[[/images/modeler/screenshots/modeler-aperte-editor-automatic.png|alt=Accessing the Aperte Step Editor on the automatic step element|frame|align=center]]
 
-[[/images/modeler/screenshots/modeler-aperte-editor-automatic.png|alt=Accessing the Aperte Step Editor on the automatic task element|frame|align=center]]
+Upon accessing the Aperte Step Editor on an automatic step a new popup window is opened. The window allows to edit step attributes that are not directly represented in the Aperte Workflow Modeler Editor window. These additional attributes are then stored inside _Aperte Configuration_ attribute. 
 
-
-[[/images/modeler/screenshots/modeler-aperte-editor-popup-automatic.png|alt=Editor popup window for autmatic task|frame|align=center]]
+[[/images/modeler/screenshots/modeler-aperte-editor-popup-automatic.png|alt=Editor popup window for automatic task|frame|align=center]]
