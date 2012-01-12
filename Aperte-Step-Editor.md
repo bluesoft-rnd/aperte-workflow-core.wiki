@@ -1,6 +1,6 @@
 Aperte Step Editor is part of the [[Aperte Workflow Modeler Editor window]], focused on providing functionality to design the graphical user interface with widgets and use deployed automatic process steps. Because the editor must be applied to existing process step, it's only available from the element shortcut menu. The editor presence is indicated by the Aperte Workflow logo, usually on the bottom of the element.
 
-Aperte Step Editor is tightly integrated with rest of the Aperte Workflow infrastructure. A working Aperte Workflow installation must be accessible via HTTP to the step editor, otherwise it won't function. Although this introduces certain restrictions, it allows the editor to browse all the widgets and automatic steps deployed as OSGi bundles.
+Aperte Step Editor is tightly integrated with Aperte Workflow runtime infrastructure. This requires a fully working and running Aperte Workflow installation to be accessible via HTTP to the step editor. Otherwise, the editor won't function. Although this may introduces certain restrictions, it allows the editor to browse all the widgets and automatic steps deployed as OSGi bundles.
 
 
 ## Supported diagram elements
@@ -18,6 +18,19 @@ Upon accessing the Aperte Step Editor on a human task a new popup window is open
 * Widget browser (right)
 
 [[/images/modeler/screenshots/modeler-aperte-editor-popup-user.png|alt=Aperte Step Editor for the human task element|frame|align=center]]
+
+### Attribute editor
+
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
+| Step Name | String | True | | Name of the step |
+| Commentary | String | False | | User commentary for the step |
+| Assignee | String | False | | Allows to edit task _assignee_ JPDL property |
+| Candidate groups | String | False | | Allows to edit task _candidate-group_ JPDL property |
+| Swimlane | String | False | | Allows to edit task _swimlane_ property |
+
+
+### Widget browser
 
 
 ## Automatic task
