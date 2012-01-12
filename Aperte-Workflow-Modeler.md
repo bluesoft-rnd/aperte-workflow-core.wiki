@@ -16,6 +16,7 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 
 ## Further lecture
 
+* [[Getting started the Aperte Workflow Modeler]]
 * [[Aperte Workflow Modeler Explorer window]]
 * [[Aperte Workflow Modeler Editor window]]
 * [[Aperte Workflow Modeler process diagram]]
