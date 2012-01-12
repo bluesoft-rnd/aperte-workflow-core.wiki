@@ -18,7 +18,7 @@ Upon accessing the Aperte Step Editor on a human task a new popup window is open
 * Widget browser (right)
 * Step structure (below)
 
-[[/images/modeler/screenshots/modeler-aperte-editor-popup-user.png|alt=Aperte Step Editor for the human task element|frame|align=center]]
+[[/images/modeler/screenshots/modeler-aperte-editor-popup-user.png|alt=Editor popup window for human task|frame|align=center]]
 
 
 ### Attribute editor
@@ -54,4 +54,4 @@ Aperte Step Editor can be invoked on Task with _Tasktype_ attribute set to _USER
 [[/images/modeler/screenshots/modeler-aperte-editor-automatic.png|alt=Accessing the Aperte Step Editor on the automatic task element|frame|align=center]]
 
 
-modeler-aperte-editor-automatic-step
+[[/images/modeler/screenshots/modeler-aperte-editor-popup-automatic.png|alt=Editor popup window for autmatic task|frame|align=center]]
