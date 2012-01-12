@@ -18,6 +18,8 @@ For the process diagram to become a full fledged process bundle a couple of conf
 
 # BPMN2.0/JPDL4 constructs
 
+Aperte Workflow Modeler currently provides only certain set of supported diagram symbols. We are working towards full BPMN2.0 compatibility in next releases. 
+
 * [[Start event]]
 * [[End event]]
 * [[Decision activity]]
