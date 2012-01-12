@@ -1,7 +1,7 @@
 The editor window provides the main modeling interface for the [[Aperte Workflow Modeler]].
 
 
-# Functionality overview
+# Core functionality overview
 
 The editor window is split into three main sections: the shape repository (left), the drawing canvas (center) and the attributes palette (right). All of those sections are shown below:
 [[/images/modeler/screenshots/modeler-editor-window.png|alt=The editor window|frame|align=center]]
@@ -15,7 +15,7 @@ Shape repository serves as primary way for adding new symbols to the diagram.
 
 
 ## Adding the elements from the shortcut menu
-Shortcut menu provides a different approach for working with the process diagram elements.
+Shortcut menu provides a slightly different approach for working with the process diagram elements.
 
 1. Select the element on the diagram. The shortcut menu becomes visible around the edge of the element. 
 2. Left click on the symbol representing desired new element. While keeping the mouse button pressed drag the new element to desired position.
@@ -31,15 +31,21 @@ Each of the elements provides additional configuration attributes that are not v
 [[/images/modeler/screenshots/modeler-task-main-attributes.png|alt=Task element attributes|frame|align=center]]
 
 
-## Working with Aperte Workflow Widget editor
+## Further lecture
+
+Aperte Workflow Modeler is based on Signavio Core Components library. Although the editor is intuitive, one may want to read more detailed instructions on how to work with its advanced functionalities. For this, please visit the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
 
 
-## Working with Aperte Workflow Queue editor
+
+# Aperte Workflow functionality overview
 
 
-## Working with Aperte Workflow Step editor
+## Aperte Editor
+The widget editor is available from the shortcut menu on the elements that support it. The editor is indicated by the Aperte Workflow circle logo.
 
 
-# Further lecture
 
-Aperte Workflow Modeler is based on Signavio Core Components library. Although the editor is intuitive, one may want to read more detailed instructions on how to work with it's advanced functionalities. For this, please visit the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
+## Queue Editor
+
+
+
