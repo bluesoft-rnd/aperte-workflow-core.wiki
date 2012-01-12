@@ -21,7 +21,7 @@ Upon accessing the editor opens new popup window split into two main components:
 
 ## Queue definitions 
 
-Queue definition component allows to add, edit and remove queues defined for the business process. 
+Queue definition component allows to add, edit and remove queues defined for the business process. Each queue can have multiple attributes. These attributes are then stored inside _Queue Configuration_ attribute in the root diagram element. 
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
@@ -31,7 +31,10 @@ Queue definition component allows to add, edit and remove queues defined for the
 
 ## Queue rights
 
-Queue rights component provides a way to edit the roles and their privileges inside one particular queue. This component is not going to be visible until one selects the queue definition in the _Queue definitions_ component. 
+Queue rights component provides a way to edit the roles and their privileges inside one particular queue. Each privilage definition can have multiple attributes. These attributes are then stored inside _Queue Configuration_ attribute in the root diagram element.
+
+
+This component is not going to be visible until one selects the queue definition in the _Queue definitions_ component. 
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
