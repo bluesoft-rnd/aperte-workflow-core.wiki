@@ -7,19 +7,23 @@ Aperte Step Editor is tightly integrated with Aperte Workflow runtime infrastruc
 
 ## Human task
 
-Aperte Step Editor can be invoked on any human task. That kind of task is distinguished by person silhouette in the top left corner and _Tasktype_ attribute set to _USER_.
+Aperte Step Editor can be invoked on any human task. That kind of task can recognized by person silhouette in the top left corner and _Tasktype_ attribute set to _USER_.
 
 [[/images/modeler/screenshots/modeler-aperte-editor-human.png|alt=Accessing the Aperte Step Editor on the human task element|frame|align=center]]
 
 
-Upon accessing the Aperte Step Editor on a human task a new popup window is opened. The window is split into two main parts:
+Upon accessing the Aperte Step Editor on a human task a new popup window is opened. The window is split into three main parts:
 
 * Attribute editor (left)
 * Widget browser (right)
+* Step structure (below)
 
 [[/images/modeler/screenshots/modeler-aperte-editor-popup-user.png|alt=Aperte Step Editor for the human task element|frame|align=center]]
 
+
 ### Attribute editor
+
+Attribute editor provides means to edit some step attributes that are not directly represented in the Aperte Workflow Modeler Editor window. 
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
@@ -28,9 +32,17 @@ Upon accessing the Aperte Step Editor on a human task a new popup window is open
 | Assignee | String | False | | Allows to set value for _assignee_ property of [JPDL task](http://docs.jboss.org/jbpm/v4/userguide/html_single/#task) |
 | Candidate groups | String | False | | Allows to set value for _candidate-group_ property of [JPDL task](http://docs.jboss.org/jbpm/v4/userguide/html_single/#task) |
 | Swimlane | String | False | | Allows to set value for _swimlane_ property of [JPDL task](http://docs.jboss.org/jbpm/v4/userguide/html_single/#task) |
+| Step structure | 
 
 
 ### Widget browser
+
+Widget browser allows to browse installed Aperte Workflow widgets. Those widgets are displayed in tree structure, grouped by the bundle package that provides them. Widgets can be dragged into Step structure view. 
+
+
+### Step structure
+
+
 
 
 ## Automatic task
