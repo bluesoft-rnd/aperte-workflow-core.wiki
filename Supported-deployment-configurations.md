@@ -14,7 +14,7 @@ Aperte Workflow is regularly tested against database engines listed below. Pleas
 | PostgreSQL 8 | OK | |
 | PostgreSQL 9 | OK | |
 | MySQL 5.1 | OK | |
-| Oracle 10g | OK | |
+| Oracle 10g | OK* | *due to a bug in jBPMv4 configuration, you have change type of column name\_ in table jbpm4\_lob to varchar2 |
 | Oracle 10g Express Edition | OK* | *due to a bug in jBPMv4 configuration, you have change type of column name\_ in table jbpm4\_lob to varchar2 |
 
 ## Servlet Containers/Application Servers
