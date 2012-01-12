@@ -42,13 +42,16 @@ Widget browser allows to browse installed Aperte Workflow widgets. Those widgets
 
 ### Step structure
 
-Step structure allows to visualize hierarchical widget structure inside the step.
+Step structure allows to visualize hierarchical widget structure inside the step. It also provides a simple interface for editing widget attributes. This is demonstrated below:
 
 [[/images/modeler/screenshots/modeler-aperte-editor-step-structure.png|alt=Step structure displaying the LiferayUserData wiget parameters|frame|align=center]]
 
 
-## Automatic task
+## Automatic step
 
 Aperte Step Editor can be invoked on Task with _Tasktype_ attribute set to _USER_.
 
 [[/images/modeler/screenshots/modeler-aperte-editor-automatic.png|alt=Accessing the Aperte Step Editor on the automatic task element|frame|align=center]]
+
+
+modeler-aperte-editor-automatic-step
