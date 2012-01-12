@@ -5,12 +5,34 @@ Aperte Queue Editor is tightly integrated with Aperte Workflow runtime infrastru
 
 # Accessing the Aperte Queue Editor
 
-Aperte Queue Editor can be accessed from the diagram top menu, by clicking the action button. This is shown below:
+Aperte Queue Editor can be accessed from the diagram top menu, by clicking it's action button. This is shown below:
 [[/images/modeler/queue-editor/editor-button.png|alt=Accessing the Aperte Queue Editor|frame|align=center]]
 
 Upon accessing the editor opens new popup window split into two main components:
 
-* Queues definitions (left)
-* Queue role browser (right)
+* Queue definitions (left)
+* Queue rights (right)
 
 [[/images/modeler/queue-editor/editor-popup.png|alt=Aperte Queue Editor popup window|frame|align=center]]
+
+
+## Queue definitions 
+
+Queue definition component allows to add, edit and remove queues defined for the business process. 
+
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
+| Name | String | True | | Name of the queue |
+| Description | String | True | | Description of the queue |
+
+
+## Queue rights
+
+Queue rights provides means to edit the roles and their privileges inside the queue. This component is not going to be visible before selecting the queue in the _Queue definitions_ component. 
+
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
+| Name | String | True | | Name of the queue |
+| Description | String | True | | Description of the queue |
+
+
