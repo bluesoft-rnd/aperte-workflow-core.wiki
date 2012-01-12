@@ -42,7 +42,9 @@ Widget browser allows to browse installed Aperte Workflow widgets. Those widgets
 
 ### Step structure
 
+Step structure allows to visualize hierarchical widget structure inside the step.
 
+[[/images/modeler/screenshots/modeler-aperte-editor-step-structure.png|alt=Step structure displaying the LiferayUserData wiget parameters|frame|align=center]]
 
 
 ## Automatic task
