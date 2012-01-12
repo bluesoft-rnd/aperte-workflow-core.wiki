@@ -16,7 +16,7 @@ Other possible headers include:
 </ul>
 
 
-As the example of [Mule Plugin](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/mule-esb-plugin) shows, it is also possible to support your own headers in your OSGi plugin.
+As the example of [[Mule ESB Plugin]] shows, it is also possible to support your own headers in your OSGi plugin.
 
 
 ## Process bundle resources
