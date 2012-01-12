@@ -1,4 +1,4 @@
-The editor window provides the main modeling interface for the [[Aperte Workflow Modeler]].
+The editor window provides the main modeling tool for the [[Aperte Workflow Modeler]].
 
 
 # Core functionality overview
