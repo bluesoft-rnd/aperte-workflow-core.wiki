@@ -22,6 +22,18 @@ The list below consists servlet containers/application servers that Aperte Workf
 | Tomcat 6 | OK |  |
 
 
+### Web browser
+
+Aperte Workflow Modeler is accessible from every web browser supported by Signavio Core Components library. 
+
+|**Web browser**|**Status**|**Notes**|
+|:--------------|:---------|:--------|
+| Firefox 3+ | OK | |
+| Chrome | OK | |
+| Opera 9+ | OK | |
+| any browser based on AppleWebKit | OK | |
+
+
 ## Known limitations
 
 Although modeler module size is relatively small, during build phase (Maven's compile goal) it will try to download additional resources from Aperte Workflow [github downloads repository](https://github.com/bluesoft-rnd/aperte-workflow-core/downloads). That's why one can't run the build in offline mode, at least not the first time before the resources are obtained and verified.
