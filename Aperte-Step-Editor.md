@@ -25,9 +25,9 @@ Upon accessing the Aperte Step Editor on a human task a new popup window is open
 |:-----------------|:-------|:-----------|:----------------|:--------------|
 | Step Name | String | True | | Name of the step |
 | Commentary | String | False | | User commentary for the step |
-| Assignee | String | False | | Allows to edit task _assignee_ JPDL property |
-| Candidate groups | String | False | | Allows to edit task _candidate-group_ JPDL property |
-| Swimlane | String | False | | Allows to edit task _swimlane_ property |
+| Assignee | String | False | | Allows to set value for _assignee_ property of [JPDL task](http://docs.jboss.org/jbpm/v4/userguide/html_single/#task) |
+| Candidate groups | String | False | | Allows to set value for _candidate-group_ property of [JPDL task](http://docs.jboss.org/jbpm/v4/userguide/html_single/#task) |
+| Swimlane | String | False | | Allows to set value for _swimlane_ property of [JPDL task](http://docs.jboss.org/jbpm/v4/userguide/html_single/#task) |
 
 
 ### Widget browser
