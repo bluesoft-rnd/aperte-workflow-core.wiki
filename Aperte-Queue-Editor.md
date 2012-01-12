@@ -31,7 +31,7 @@ Queue definition component allows to add, edit and remove queues defined for the
 
 ## Queue rights
 
-Queue rights provides means to edit the roles and their privileges inside the queue. This component is not going to be visible before selecting the queue in the _Queue definitions_ component. 
+Queue rights component provides a way to edit the roles and their privileges inside one particular queue. This component is not going to be visible until one selects the queue definition in the _Queue definitions_ component. 
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
