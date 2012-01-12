@@ -6,8 +6,8 @@ This article serves as basic overview for process diagram that can be constructe
 For the process diagram to become a full fledged process bundle a couple of configuration attributes must be supplied.
 
 
-|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|  
-|:-----------------|:-------|:-----------|:----------------|:--------------|
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:----------:|:----------------|:--------------|
 | Name | String | True | | Name of the business process as seen by workflow engine. |
 | Aperte process filename | String | True | | Name of the JAR used to deploy the process. |
 | Aperte process version number |  String | True | | Version of the JAR used to deploy the process. |
