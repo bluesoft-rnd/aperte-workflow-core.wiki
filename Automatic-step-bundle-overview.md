@@ -1,0 +1,1 @@
+Aperte Workflow provies a custom mechanism for integrating automatic steps into its architecture and business processes engine. 
