@@ -1,0 +1,27 @@
+This article presents the basic ways of building and installing Aperte Workflow Modeler.
+
+
+## Modeler downloads
+
+Modeler source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/modeler/). 
+
+
+## Modeler installation
+
+Unlike most of other Aperte Workflow components, that are OSGi enabled plugins, modeler is a standalone J2EE application. 
+
+
+## Supported configuration
+
+### Servlet Containers/Application Servers
+
+|**Container**|**Status**|**Notes**|
+|:------------|:---------|:--------|
+| Tomcat 6 | OK |  |
+
+
+## Known limitations
+
+Although modeler module size is relatively small, during build phase (Maven's compile goal) it will try to download additional resources from Aperte Workflow [github downloads repository](https://github.com/bluesoft-rnd/aperte-workflow-core/downloads). That's why one can't run the build in offline mode, at least not the first time before the resources are obtained and verified.
+
+The module is build with Maven. However, because it depends heavily on Signavio Core Components library which is distributed only with Ant build scripts, maven-antrun-plugin was used to provide needed integration. This introduces certain limitations and sometimes may lead to strange behaviour, that we are still working on.
