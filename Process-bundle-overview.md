@@ -9,25 +9,22 @@ ProcessTool-Process-Deployment: pl.net.bluesoft.rnd.pt.ext.liferayprocess
 ```
 
 Other possible headers include:
-<ul>
-<li>ProcessTool-Model-Enhancement - comma separated list of domain classes</li>
-<li>ProcessTool-Step-Enhancement - comma separated list of process step implementation classes</li>
-<li>ProcessTool-I18N-Property - contains the name of I18N property file used by this bundle</li>
-</ul>
 
+* ProcessTool-Model-Enhancement - comma separated list of domain classes
+* ProcessTool-I18N-Property - contains the name of I18N property file used by this bundle
 
 As the example of [[Mule ESB Plugin]] shows, it is also possible to support your own headers in your OSGi plugin.
 
 
 ## Process bundle resources
 Complete process definition (for jBPM4 Aperte Workflow package) consists of multiple files
-<ul>
-<li>processdefinition.jpdl.xml - formal definition in jPDL language, mandatory</li>
-<li>processtool-config.xml - mapping between jPDL steps and Aperte Workspace user interface configuration, mandatory</li>
-<li>queues-config.xml - definition of task queues/groups in the process, mandatory</li>
-<li>processdefinition.png - image showing process flow, optional</li>
-<li>processdefinition-logo.png - small process logo displayed inside Activities Portlet, optional</li>
-</ul>
+
+* processdefinition.jpdl.xml - formal definition in jPDL language, mandatory
+* processtool-config.xml - mapping between jPDL steps and Aperte Workspace user interface configuration, mandatory
+* queues-config.xml - definition of task queues/groups in the process, mandatory
+* processdefinition.png - image showing process flow, optional
+* processdefinition-logo.png - small process logo displayed inside Activities Portlet, optional
+
 
 ## Process bundle installation
 Copy the process bundle jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either _${aperte.workflow.home}/osgi-plugins_ or _${liferay.home}/osgi-plugins_.
