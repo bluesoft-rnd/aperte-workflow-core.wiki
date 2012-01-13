@@ -21,6 +21,7 @@ Shape repository serves as primary way for adding new symbols to the diagram.
 
 
 ## Adding the elements from the shortcut menu
+
 Shortcut menu provides a slightly different approach for working with the process diagram elements.
 
 1. Select the element on the diagram. The shortcut menu becomes visible around the edge of the element. 
@@ -29,22 +30,19 @@ Shortcut menu provides a slightly different approach for working with the proces
 
 
 ## Editing the element attributes
-Each of the elements provides additional configuration attributes that are not visible directly on the diagram. Some of those can influence the way element is displayed while other are important only for the process execution engine.  
+Each of the elements provides additional configuration attributes that are not visible directly on the diagram. Some of them can influence the way element is displayed, while other are important only to the process execution engine.  
 
 1. To access element attributes open the palette on the right side of the editor window.
 [[/images/modeler/screenshots/modeler-editor-opening-the-attributes.png|alt=Opening the attributes menu|frame|align=center]]
-2. Depending on the current element selection the content of the attribute palette may vary. If no element is selected then the palette will show attributes related to the whole process diagram. Below one can see how the palette looks for the task element:
+2. Depending on the current element selection the content of the attribute palette may vary. If no element is selected, then the palette will show attributes related to the whole process diagram. Below one can see how the palette looks for the task element:
 [[/images/modeler/screenshots/modeler-task-main-attributes.png|alt=Task element attributes|frame|align=center]]
 
 
 ## Further lecture
 
-Aperte Workflow Modeler is based on Signavio Core Components library. Although the editor is intuitive, one may want to read more detailed instructions on how to work with its advanced functionalities. For this, please visit the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
-
-
+Aperte Workflow Modeler is based on Signavio Core Components library. Although the editor is intuitive, you may want to read more detailed instructions on how to work with its advanced functionalities, which are available the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
 
 # Aperte Workflow functionality overview
-
 
 ## Aperte Step Editor
 Aperte Step Editor is available from the shortcut menu on the process diagram elements that support it. The editor is indicated by the Aperte Workflow circular logo, usually on the bottom of the element. 
