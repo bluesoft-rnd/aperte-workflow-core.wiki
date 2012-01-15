@@ -1,8 +1,8 @@
-This tutorial shows the basic way of creating fully functional Aperte Workflow development environment with Eclipse IDE. Most important steps were described and covered here. However, it's assumed that one already is familiar with the Eclipse IDE, because we do not provide screenshots for every operation.
+This tutorial shows the basic way of creating fully functional Aperte Workflow development environment with [Eclipse IDE](http://www.eclipse.org). Most important steps were described and covered here. However, it's assumed that one already is familiar with the Eclipse IDE, because we do not provide screenshots for every operation.
 
 
 ## Install Eclipse IDE
-1. Download [Eclipse IDE](http://www.eclipse.org). Although one can choose from many preconfigured bundles we suggest _Eclipse IDE for Java EE Developers_ because it comes with quite a lot of useful features already installed, some of which are essential during development in Aperte Workflow environment. 
+1. [Download Eclipse IDE](http://www.eclipse.org/downloads/). Although one can choose from many preconfigured bundles we suggest _Eclipse IDE for Java EE Developers_ because it comes with quite a lot of useful features already installed, some of which are essential during development in Aperte Workflow environment. 
 2. Unpack Eclipse (from now on we refer to this directory as _$ECLIPSE_HOME_)
 3. Make sure Eclipse is running using JDK. You can ensure this by adding _-vm_ option to _$ECLIPSE_HOME/eclipse.ini_ e.g.<br/>```-vm C:/Program Files (x86)/Java/jdk1.6.0_30/bin```
 
