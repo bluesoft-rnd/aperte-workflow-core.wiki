@@ -14,6 +14,7 @@ This tutorial was prepared and tested on:
 ## Install IntelliJ IDEA
 1. [Download IntelliJ IDEA Community Edition](http://www.jetbrains.com/idea/download/index.html)
 2. Install IDEA (from now on, we refer to this directory as _$IDEA_HOME_)
+3. Start IDEA by executing _$IDEA_HOME/bin/idea.sh_.
 
 
 ## Configure runtime environment with Liferay Portal
