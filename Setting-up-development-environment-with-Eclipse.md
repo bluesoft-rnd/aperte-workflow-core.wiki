@@ -1,4 +1,4 @@
-This tutorial shows the basic way of creating fully functional Aperte Workflow development environment with [Eclipse IDE](http://www.eclipse.org). Most important steps were described and covered here. However, it's assumed that one already is familiar with the Eclipse IDE, because we do not provide screenshots and explanations for every operation.
+This tutorial shows the basic way of creating fully functional Aperte Workflow development environment with [Eclipse IDE](http://www.eclipse.org). Most important steps were described and covered here. However, it's assumed that one already is familiar with this work environment, because we do not provide screenshots and explanations for every operation.
 
 
 ## Install Eclipse IDE
