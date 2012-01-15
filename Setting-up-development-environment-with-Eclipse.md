@@ -46,7 +46,7 @@ Aperte Workflow Core is hosted with Git and one may want to access it's reposito
 3. [[Update Vaadin|Updating Vaadin inside Liferay]] to the version used by Aperte Workflow.
 
 
-### Starting Liferay Portal from Eclipse IDE
+## Start Liferay Portal from Eclipse IDE
 1. Open _File > New > Other ..._
 2. Select _Server_. Press Next.
 3. Choose _Liferay, Inc > Liferay v6.0 CE Server (Tomcat 6)_. Press Next.
