@@ -50,4 +50,5 @@ This tutorial was prepared and tested on:
 
 * Eclipse 3.6 Helios
 * Apache Maven 3.0.3
-* Liferay 6.0.6 bundled with Tomcat 6.0.29.
+* Liferay 6.0.6 bundled with Tomcat 6.0.29
+* Windows 7 x86_64
