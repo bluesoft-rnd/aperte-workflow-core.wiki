@@ -47,6 +47,8 @@ Aperte Workflow Core is hosted with Git and one may want to access it's reposito
 
 
 ## Start Liferay Portal from Eclipse IDE
+Eclipse provides means to run and manage the J2EE application server directly from the IDE. This allows to integrate the runtime environment with configuration wizards, log console and some other handy tools. A more traditional approach, based on console scripts is described [[here|Setting up development environment with Intellij IDEA Community Edition]].   
+
 1. Open _File > New > Other ..._
 2. Select _Server_. Press Next.
 3. Choose _Liferay, Inc > Liferay v6.0 CE Server (Tomcat 6)_. Press Next.
