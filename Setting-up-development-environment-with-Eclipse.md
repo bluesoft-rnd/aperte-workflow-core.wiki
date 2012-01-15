@@ -1,9 +1,19 @@
 This tutorial shows the basic way of creating fully functional Aperte Workflow development environment with [Eclipse IDE](http://www.eclipse.org). Most important steps were described and covered here. However, it's assumed that one already is familiar with this work environment, because we do not provide screenshots and explanations for every operation.
 
 
+## Supported versions
+This tutorial was prepared and tested on:
+
+* Eclipse 3.6 Helios
+* Windows 7 x86_64
+* Oracle JDK 1.6u30 x86
+* Liferay 6.0.6 bundled with Tomcat 6.0.29
+* Apache Maven 3.0.3
+
+
 ## Install Eclipse IDE
 1. [Download Eclipse IDE](http://www.eclipse.org/downloads/). Although one can choose from many preconfigured bundles we suggest _Eclipse IDE for Java EE Developers_ because it comes with quite a lot of useful features already installed, some of which are essential during development in Aperte Workflow environment. 
-2. Unpack Eclipse (from now on we refer to this directory as _$ECLIPSE_HOME_)
+2. Install or unpack Eclipse (from now on, we refer to this directory as _$ECLIPSE_HOME_)
 3. Make sure Eclipse is running using JDK. You can ensure this by adding _-vm_ option to _$ECLIPSE_HOME/eclipse.ini_ e.g.<br/>```-vm C:/Program Files (x86)/Java/jdk1.6.0_30/bin```
 
 ## Install optional Eclipse Plugins 
@@ -45,10 +55,3 @@ Aperte Workflow Core is hosted with Git and one may want to access it's reposito
 6. The _Add or Remove resources_ functionality is optional as well. Aperte Workflow utilizes OSGi to ensure modularity and hot deployment of its components. Press Finish.  
 
 
-## Supported versions
-This tutorial was prepared and tested on:
-
-* Eclipse 3.6 Helios
-* Apache Maven 3.0.3
-* Liferay 6.0.6 bundled with Tomcat 6.0.29
-* Windows 7 x86_64
