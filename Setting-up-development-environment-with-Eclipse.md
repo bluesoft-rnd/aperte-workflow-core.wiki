@@ -56,4 +56,3 @@ Eclipse provides means to run and manage the J2EE application server directly fr
 5. The _Liferay Tomcat bundle zip file_ option may be left blank, it's important only for Liferay development and not utilized in Aperte Workflow development process. Press Next.
 6. The _Add or Remove resources_ functionality is optional as well. Aperte Workflow utilizes OSGi to ensure modularity and hot deployment of its components. Press Finish.  
 
-
