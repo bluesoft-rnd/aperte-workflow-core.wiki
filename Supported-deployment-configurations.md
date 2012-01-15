@@ -27,8 +27,9 @@ The list below consists servlet containers/application servers that Aperte Workf
 |:------------|:---------|:--------|
 | Tomcat 6 | OK | |
 | Jetty 6.1.24 | needs testing | |
-| JBoss AS 5.1 | needs testing | |
-| JBoss AS 6 | needs testing | |
+| JBoss AS 5.1 | OK | |
+| JBoss AS 6.0 | needs testing | |
+| JBoss AS 7.1 | needs testing | |
 | WebSphere Application Server 7 | OK* | *support for IBM WebSphere AS is not yet available in Open Source version |
 | Oracle WebLogic | needs testing | |
 | GlassFish | needs testing* | *it is well-known, that fate of GlassFish is at least uncertain |
