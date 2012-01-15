@@ -1,7 +1,7 @@
 This tutorial shows the basic way of creating fully functional Aperte Workflow development environment with [Eclipse IDE](http://www.eclipse.org). Most important steps were described and covered here. However, it's assumed that one already is familiar with this work environment, because we do not provide screenshots and explanations for every operation.
 
 
-## Supported versions
+## Software versions
 This tutorial was prepared and tested on:
 
 * Eclipse 3.6 Helios
