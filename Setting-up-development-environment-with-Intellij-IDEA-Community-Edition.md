@@ -30,7 +30,7 @@ Because IntelliJ IDEA Community Edition doesn't provide extended J2EE support (w
 ``` 
 #!/bin/bash
 
-JAVA_DEBUG_OPTS=-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005`
+JAVA_DEBUG_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005"
 
 export JAVA_OPTS="$JAVA_DEBUG_OPTS $JAVA_OPTS"
 echo "Using JAVA_OPTS:       $JAVA_OPTS"
