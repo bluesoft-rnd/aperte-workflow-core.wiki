@@ -14,6 +14,7 @@
 * [[I18n bundle overview]]
 * [[Automatic step bundle overview]]
 * [[Custom Aperte Workflow API bundle overview]]
+* [[JTA support in Aperte Workflow]]
 
 
 # Development
