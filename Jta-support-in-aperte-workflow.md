@@ -110,7 +110,6 @@ JBoss comes with default transaction manager, and therefore things should be muc
 and **remoting-jboss-beans.xml**:
 
 ```xml
-
 <?xml version="1.0" encoding="UTF-8"?>
 <deployment xmlns="urn:jboss:bean-deployer:2.0">
 
@@ -266,3 +265,4 @@ and **remoting-jboss-beans.xml**:
    </bean--> 
  
 </deployment>
+```
