@@ -3,6 +3,8 @@ Aperte Workflow at this moment supports Java Transaction API in following config
 * Apache Tomcat 6 with [http://docs.codehaus.org/display/BTM/Home](Bitronix TM)
 * [http://www.jboss.org](JBoss AS 5.1) with default Arjuna TM
 
+JTA feature has been tested with PostgreSQL database (9.1 but 8.4 should work too).
+
 The JTA environment is detected automagically by Aperte Workflow, it is also possible to configure JTA behaviour using system properties (-Dproperty.name=property.value args given on JVM startup):  
 
 * **org.aperteworkflow.nojta** - if **true**, do not try to autodetect JTA environment and go with per-thread managed connections (**current_session_context_class** -> **thread**) 
