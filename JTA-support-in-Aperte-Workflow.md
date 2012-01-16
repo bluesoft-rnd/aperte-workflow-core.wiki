@@ -10,7 +10,9 @@ The JTA environment is detected automagically by Aperte Workflow, it is also pos
 
  * `org.hibernate.transaction.BTMTransactionManagerLookup` - when class `bitronix.tm.BitronixTransactionManager` is in the classpath of Aperte Workflow
  * `org.hibernate.transaction.JBossTransactionManagerLookup` - when system property `jboss.home.dir` is not empty
-* **org.aperteworkflow.hibernate.transaction.factory_class**
+* **org.aperteworkflow.hibernate.transaction.factory_class** - maps to hibernate.transaction.factory_class, the default is `org.hibernate.transaction.JTATransactionFactory`
+
+When JTA is detected, Aperte Workflow will set up Hibernate with **current_session_context_class** set to _jta_. With JTA undetected/disabled, this setting is set to _thread_.
 
 # Tomcat configuration instructions
 
@@ -107,7 +109,7 @@ JBoss comes with default transaction manager, and therefore things should be muc
 </server>
 ```
 
-and **remoting-jboss-beans.xml**:
+and **deploy/remoting-jboss-beans.xml**:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
