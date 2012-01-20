@@ -10,6 +10,11 @@ This widget is part of [[Base Widgets plugin]].
 | localeKey | String | False | java.util.Locale | Name of the process instance attribute where obtained value object should be stored |
 
 
+## Permissions
+
+This widget does not support permissions.
+
+
 ## Examples
 
 This example demonstrates usage of LocaleCapture widget. Due to its role, this widget renders as an empty area and is not visible to the user.
