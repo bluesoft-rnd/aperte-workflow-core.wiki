@@ -17,7 +17,8 @@
 * [[JTA support in Aperte Workflow]]
 
 
-# Development <a id="development"/>
+# Development 
+<a id="development"/>
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
 * [[Aperte Workflow Modeler]]
