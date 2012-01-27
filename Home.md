@@ -16,7 +16,7 @@
 * [[Custom Aperte Workflow API bundle overview]]
 * [[JTA support in Aperte Workflow]]
 
-<span id="development"/>
+<span id="dev" name="dev"></span>
 # Development 
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
