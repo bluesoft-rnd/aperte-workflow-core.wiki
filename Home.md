@@ -16,9 +16,8 @@
 * [[Custom Aperte Workflow API bundle overview]]
 * [[JTA support in Aperte Workflow]]
 
-
-# Development 
 <a id="development"/>
+# Development 
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
 * [[Aperte Workflow Modeler]]
