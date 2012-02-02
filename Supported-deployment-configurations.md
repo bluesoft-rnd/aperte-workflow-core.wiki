@@ -4,6 +4,7 @@ Even if your favorite database engine or application server isn't listed below, 
 
 If you would like to see another technology supported by Aperte Workflow - [https://github.com/bluesoft-rnd/aperte-workflow-core/issues](let us know!).
 
+
 ## RDBMS
 
 Aperte Workflow is regularly tested against database engines listed below. Please take note, that there may be some 3rd party plugins that may require seperate tests (e.g. because of too long column names or use of restricted keywords in identifiers - for example on MySQL, column cannot be named key).
@@ -16,6 +17,7 @@ Aperte Workflow is regularly tested against database engines listed below. Pleas
 | MySQL 5.1 | OK | |
 | Oracle 10g | OK* | *due to a bug in jBPMv4 configuration, you have to change the type of column name\_ in table jbpm4\_lob to varchar2 |
 | Oracle 10g Express Edition | OK* | *due to a bug in jBPMv4 configuration, you have to change the type of column name\_ in table jbpm4\_lob to varchar2 |
+
 
 ## Servlet Containers/Application Servers
 
@@ -35,6 +37,7 @@ The list below consists servlet containers/application servers that Aperte Workf
 | Oracle WebLogic | needs testing | |
 | GlassFish | needs testing* | *it is well-known, that fate of GlassFish is at least uncertain |
 
+
 ## Portlet Containers
 
 Aperte Workflow is made to run on Liferay Portal (mostly due to Liferay's awesomeness). Liferay gives us a lot of out-of-the-box features and standards and let's users build their intranets around Aperte Workflow deployment.
@@ -45,6 +48,7 @@ Aperte Workflow is made to run on Liferay Portal (mostly due to Liferay's awesom
 | Liferay 6.1 CE | OK | tested on Tomcat version |
 | Liferay 6.0.12 EE | OK | tested on Tomcat version |
 | Liferay 6.1 EE | needs testing | waiting for the release of 6.1 EE|
+
 
 ## BPM engines
 
@@ -57,6 +61,7 @@ Aperte Workflow and Modeler have been designed to work with many diverse BPM eng
 | Activiti | todo | Is Activiti mature enough? Only BPM fox seems to support other RDBMS than Hypersonic |
 
 To use another BPM engine, it is enough to fullfill simple API - please see [https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/core/jbpm-context](jBPMv4 context) sample implementation. 
+
 
 ## Java Development Kits
 
