@@ -8,8 +8,8 @@ The list below consists servlet containers/application servers that Aperte Workf
 |**Container**|**Status**|**Notes**|
 |:------------|:---------|:--------|
 | Tomcat 6 | OK |  |
-| Tomcat 7 | needs tests, should work | | 
-| JBoss 5,6 | needs tests, should work | | 
+| Tomcat 7 | should work | needs tests | 
+| JBoss 5,6 | should work | needs tests | 
 
 
 ## Web browsers
