@@ -24,6 +24,10 @@
 * [[Creating simple process]]
 * [[Creating sample widgets]]
 
+# Management
+ * [[Aperte Workflow Plugin Manager]]
+ * [[Aperte Workflow Process Definition]]
+ * [[Aperte Workflow Process Instances]]
 
 # Plugins 
 * [[Base Widgets plugin]]
