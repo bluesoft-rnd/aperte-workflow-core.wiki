@@ -24,6 +24,8 @@
 * [[Creating simple process]]
 * [[Creating sample widgets]]
 
+# Management
+ * [[Administrative portlets]]
 
 # Plugins 
 * [[Base Widgets plugin]]
