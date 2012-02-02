@@ -36,6 +36,12 @@ Process queues tab allows to define queues used for process' task assignment and
 
 [[/images/modeler/process-editor/process-queues.png|alt=Subscription queue with all roles, except for Guest, allowed to browse it|frame|align=center]]
 
+
+## Process messages
+
+Process messages tab provides a simple properties editor that can be used to internationalize strings used by the process. Please remember that one should keep the [Java Properties](http://docs.oracle.com/javase/1.6/docs/api/java/util/Properties.html) format and rule. Although the properties are always encoded in US-ASCII the editor allows to enter UTF-8 characters, so feel free to use them.
+
+[[/images/modeler/process-editor/process-messages.png|alt=Procecss messages editor with UTF-8 characters|frame|align=center]] 
  
 
  
