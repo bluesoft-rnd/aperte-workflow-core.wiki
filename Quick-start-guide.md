@@ -1,35 +1,59 @@
-This article presents two basic ways of installing Aperte Workflow. 
+This article presents three basic ways of installing Aperte Workflow. 
+# Aperte Workflow bundle 
 
-# Download provided bundle 
+By downloading this bundle one will get preconfigured Liferay with Aperte Workflow (with sample plugins) and Aperte Modeler. No changes have been made to Liferay's data. That way it's very easy to setup new runtime environment, consisting of:
 
-By downloading this bundle one will get out-of-the-box functionality of Aperte Workflow. That way it's very easy to setup new runtime environment, consisting of:
+* Liferay 6.0.6
+* Tomcat 6
+* HSQL Database
+* Aperte Workflow (on top of jBPM4)
+* Aperte Workflow Modeler
+* Vaadin Control Panel
+
+Please note, that it is advised, to configure datasources and connection pool for Aperte Workflow and Liferay. Hypersonic DB is useful for demoing and development purposes only.
+
+### Step by step instructions
+
+1. Download latest bundle from [[http://sourceforge.net/projects/aperteworkflow/files/BETA2/]].
+2. Unpack to a new directory.
+3. Make sure nothing runs on local port 8080.
+4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
+5. Navigate to [[http://localhost:8080]].
+
+# DEMO bundle 
+
+By downloading this bundle one will get out-of-the-box functionality of Aperte Workflow with a sample process and preconfigured main page. That way it's very easy to setup new runtime environment, consisting of:
 
 * Liferay 6.0.6
 * Tomcat 6
 * HSQL Database
 * Aperte Workflow (on top of jBPM4) and a sample process developed with it
+* Aperte Workflow Modeler
+* Vaadin Control Panel
 
 ### Step by step instructions
 
-1. Download latest bundle from [[http://sourceforge.net/projects/aperteworkflow/]].
+1. Download latest demo bundle from [[http://sourceforge.net/projects/aperteworkflow/files/BETA2/]].
 2. Unpack to a new directory.
 3. Make sure nothing runs on local port 8080.
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
 5. Navigate to [[http://localhost:8080]].
 
 
-# Setup using other application server
 
-This approach assumes one have previously installed and configured Liferay Portal 6.0.X with portlet autodeploy functionality. Although the instruction provided below was prepared only for Apache Tomcat 6 chances are, that no additional steps will be required on Your application server of choice.
+
+# Standalone .war
+
+This approach assumes one has previously installed and configured Liferay Portal 6.0.X with portlet autodeploy functionality. Although the instruction provided below was prepared only for Apache Tomcat 6 chances are, that no additional steps will be required on Your application server of choice.
 
 ### Step by step instructions
 
-1. [[Update Vaadin version inside your Liferay | Updating Vaadin inside Liferay ]] installation.
-2. Create new directory osgi-plugins in _${liferay.home}_ directory.
-3. Make sure that there is a JDBC DataSource defined by the JNDI name _jdbc/aperte-workflow-ds_.
-4. Download the latest WAR archive from [[http://sourceforge.net/projects/aperteworkflow/]].
-5. Copy the WAR archive into _$LIFERAY_HOME/deploy_ directory. The portlet should be installed by Liferay shortly after this.
-6. Navigate to Liferay page inside browser.
-7. From the top bar select _Add > More_. Now You should see new Aperte Workflow group with four portlets, as in the picture below [[/images/liferay/aperte-workflow-portlets-adding.png]]
-8. Drag or add the _Aperte Workflow Activities portlet_ to the page.
-9. You can put any additional Aperte Workflow plugins (widgets, mule plugin, process definitions) into _osgi-plugins_ directory - they should be detected and deployed automatically.
+1. [[Update Vaadin version inside your Liferay | Updating Vaadin inside Liferay ]] installation. You can install Vaadin Control Panel portlet to do that.
+2. Make sure that there is a JDBC DataSource defined by the JNDI name _jdbc/aperte-workflow-ds_. Aperte Workflow can detect lack of correct DataSource and will fall back to HSQLDB configuration. But such approach is useful for development and demoing purposes only.
+3. Download the latest jbpm-gui-0.1.war archive from [[http://sourceforge.net/projects/aperteworkflow/files/BETA2/]].
+4. Copy the WAR archive into _$LIFERAY_HOME/deploy_ directory. The portlet should be installed by Liferay shortly after this.
+5. Navigate to Liferay page inside browser.
+6. From the top bar select _Add > More_. Now You should see new Aperte Workflow group with four portlets, as on the picture below [[/images/liferay/aperte-workflow-portlets-adding.png]]
+7. Drag or add the _Aperte Workflow Activities portlet_ to the page.
+8. You can put any additional Aperte Workflow plugins (widgets, mule plugin, process definitions) into _osgi-plugins_ directory - they should be detected and deployed automatically. Or you can use administrative portlets from Liferay Control Panel to manage plugins, process definitions and process instances.
+9. To install Aperte Modeler, follow these [[instructions | Getting started with the Aperte Workflow Modeler]].
