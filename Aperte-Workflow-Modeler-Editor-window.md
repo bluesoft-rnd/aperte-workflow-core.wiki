@@ -1,7 +1,7 @@
 The editor window provides the main modeling tool for the [[Aperte Workflow Modeler]].
 
 
-# Core functionality overview
+## Core functionality overview
 
 The editor window is split into three main functional areas: 
 
@@ -13,14 +13,14 @@ All of those areas are visible below:
 [[/images/modeler/screenshots/modeler-editor-window.png|alt=The editor window|frame|align=center]]
 
 
-## Adding elements from the shape repository
+### Adding elements from the shape repository
 Shape repository serves as primary way for adding new symbols to the diagram.
 
 1. Left click on the particular element in the shape repository. While keeping the mouse button pressed drag the new element to desired position.
 [[/images/modeler/screenshots/modeler-editor-adding-from-shape-repository.png|alt=Dragging the element from the shape repository|frame|align=center]]
 
 
-## Adding the elements from the shortcut menu
+### Adding the elements from the shortcut menu
 
 Shortcut menu provides a slightly different approach for working with the process diagram elements.
 
@@ -29,7 +29,7 @@ Shortcut menu provides a slightly different approach for working with the proces
 [[/images/modeler/screenshots/modeler-editor-adding-from-shortcut-menu.png|alt=Dragging the element from the shorcut menu|frame|align=center]]
 
 
-## Editing the element attributes
+### Editing the element attributes
 Each of the elements provides additional configuration attributes that are not visible directly on the diagram. Some of them can influence the way element is displayed, while other are important only to the process execution engine.  
 
 1. To access element attributes open the palette on the right side of the editor window.
@@ -38,20 +38,21 @@ Each of the elements provides additional configuration attributes that are not v
 [[/images/modeler/screenshots/modeler-task-main-attributes.png|alt=Task element attributes|frame|align=center]]
 
 
-## Further lecture
+### Further lecture
 
 Aperte Workflow Modeler is based on Signavio Core Components library. Although the editor is intuitive, you may want to read more detailed instructions on how to work with its advanced functionalities, which are available the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
 
-# Aperte Workflow functionality overview
 
-## Aperte Step Editor
+## Aperte Workflow functionality overview
+
+### Aperte Step Editor
 Aperte Step Editor is available from the shortcut menu on the process diagram elements that support it. The editor is indicated by the Aperte Workflow circular logo, usually on the bottom of the element. 
 
 For more information visit the [[main article|Aperte Step Editor]].
 
-## Aperte Queue Editor
-Aperte Queue Editor is accessible from the diagram top bar menu. 
+### Aperte Process Editor
+Aperte Process Editor is accessible from the diagram top bar menu. 
 
-For more information visit the [[main artice|Aperte Queue Editor]].
+For more information visit the [[main artice|Aperte Process Editor]].
 
 
