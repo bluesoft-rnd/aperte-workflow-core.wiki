@@ -21,6 +21,7 @@ This approach assumes one have previously installed and configured Aperte Workfl
     - Make sure that ```host``` parameter value is equivalent to your server address. Provided default may not be valid in your environment.
     - If you want to use existing model repository insert its path into the ```fileSystemRootDirectory``` parameter value. 
     - Make sure that ```fileSystemRootDirectory``` parameter value points to a valid file system directory. If this parameter is left __empty__, the path is going to be resolved as: _${aperte.workflow.home}/modeler-repo_,  _${liferay.home}/modeler-repo_ or just _./modeler-repo_.
-    - Make sure that ```jbpmGuiUrl``` parameter value points to the context root of the Aperte Workflow [JBPM GUI](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/core/jbpm-gui) and the application is accessible. 
-4. Navigate to Aperte Workflow Modeler page inside browser.
-5. When asked to authenticate, log in using your credentials in the Liferay Portal on which Aperte Workflow runtime was installed.
+    - Make sure that ```jbpmGuiUrl``` parameter value points to the context root of the Aperte Workflow runtime [JBPM GUI web application](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/core/jbpm-gui).
+4. Make sure that Aperte Workflow runtime is running and is accessible. 
+5. Navigate to Aperte Workflow Modeler page inside browser.
+6. When asked to authenticate, log in using your credentials in the Liferay Portal on which Aperte Workflow runtime was installed.
