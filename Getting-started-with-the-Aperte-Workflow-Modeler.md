@@ -3,7 +3,7 @@ This article presents the basic ways of building and installing Aperte Workflow 
 
 ## Modeler downloads
 
-Modeler source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/modeler/). 
+Modeler source code can be obtained from its Aperte Workflow [bluesoft-rnd/signavio-core-mirror github repository](https://github.com/bluesoft-rnd/signavio-core-mirror/). 
 
 
 ## Modeler installation
@@ -35,10 +35,3 @@ Aperte Workflow Modeler is accessible from every web browser supported by Signav
 | Chrome 12+ | OK | |
 | Opera 9+ | OK | |
 | any browser based on AppleWebKit | OK | |
-
-
-## Known limitations
-
-Although modeler module size is relatively small, during build phase (Maven's compile goal) it will try to download additional resources from Aperte Workflow [github downloads repository](https://github.com/bluesoft-rnd/aperte-workflow-core/downloads). That's why one can't run the build in offline mode, at least not for the first time before the resources are obtained and verified.
-
-The module is build with Maven. However, because it depends heavily on Signavio Core Components library which is distributed only with Ant build scripts, maven-antrun-plugin was used to provide needed integration. This introduces certain limitations and sometimes may lead to strange behaviour, that we are still working on.
