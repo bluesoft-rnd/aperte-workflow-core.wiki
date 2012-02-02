@@ -1,0 +1,24 @@
+Aperte Workflow Modeler utilizes acknowledged open source technologies and doesn't require full JavaEE stack functionality. That combination greatly increases portability. Therefore even if your application server of choice is not listed here, chances are it still may support the Aperte Workflow Modeler. 
+
+
+## Servlet Containers/Application Servers
+
+The list below consists servlet containers/application servers that Aperte Workflow Modeler is regularly tested against.
+
+|**Container**|**Status**|**Notes**|
+|:------------|:---------|:--------|
+| Tomcat 6 | OK |  |
+| Tomcat 7 | needs tests, should work | | 
+| JBoss 5,6 | needs tests, should work | | 
+
+
+## Web browsers
+
+Aperte Workflow Modeler is accessible from every web browser supported by Signavio Core Components library. 
+
+|**Web browser**|**Status**|**Notes**|
+|:--------------|:---------|:--------|
+| Firefox 3+ | OK | |
+| Chrome 12+ | OK | |
+| Opera 9+ | OK | |
+| any browser based on AppleWebKit | OK | |
