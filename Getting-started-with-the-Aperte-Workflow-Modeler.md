@@ -1,37 +1,26 @@
-This article presents the basic ways of building and installing Aperte Workflow Modeler.
+This article presents two basic ways of installing Aperte Workflow Modeler.
 
 
-## Modeler downloads
+# Download runtime bundle 
 
-Modeler source code can be obtained from its Aperte Workflow [bluesoft-rnd/signavio-core-mirror github repository](https://github.com/bluesoft-rnd/signavio-core-mirror/). 
-
-
-## Modeler installation
-
-Unlike most of other Aperte Workflow components, that are OSGi enabled bundles, modeler is a standalone Java web application distributed as a separate .WAR archive. Please refer to Your application server of choice instruction on how to deploy the WAR archive.
-
-Modeler can be installed and run inside servlet container other than one used to run Aperte Workflow.
-
-## Supported configurations
-
-### Servlet Containers/Application Servers
-
-The list below consists servlet containers/application servers that Aperte Workflow Modeler is regularly tested against.
-
-|**Container**|**Status**|**Notes**|
-|:------------|:---------|:--------|
-| Tomcat 6 | OK |  |
-| Tomcat 7 | needs tests, should work | | 
-| JBoss 5,6 | needs tests, should work | | 
+Aperte Workflow Modeler is bundled with other Aperte Workflow products inside the runtime bundle archive.
+Please refer to main [[quick start guide]] on how to obtain and install this runtime bundle.
 
 
-### Web browsers
+# Setup using own application server
 
-Aperte Workflow Modeler is accessible from every web browser supported by Signavio Core Components library. 
+This approach assumes one have previously installed and configured Aperte Workflow runtime environment on Liferay Portal. The instruction provided below was prepared for Apache Tomcat 6 application server, with  both Aperte Workflow runtime and Aperte Workflow Modeler web application. Chances are, that no additional steps will be required on your application server of choice.
 
-|**Web browser**|**Status**|**Notes**|
-|:--------------|:---------|:--------|
-| Firefox 3+ | OK | |
-| Chrome 12+ | OK | |
-| Opera 9+ | OK | |
-| any browser based on AppleWebKit | OK | |
+
+### Step by step instruction
+
+1. Download the latest Aperte Workflow Modeler WAR archive from http://sourceforge.net/projects/aperteworkflow/.
+2. Deploy the WAR archive by copying it into _$CATALINA_HOME/webapps_.
+3. Make sure the WAR archive was unpacked and deployed.
+3. Edit the configuration in ```WEB-INF/classes/configuration.properties``` to reflect your environment. It may be required to restart the application after your changes are saved. 
+    - Make sure that ```host``` parameter value is equivalent to your server address. Provided default may not be valid in your environment.
+    - If you want to use existing model repository insert its path into the ```fileSystemRootDirectory``` parameter value. 
+    - Make sure that ```fileSystemRootDirectory``` parameter value points to a valid file system directory. If this parameter is left __empty__, the path is going to be resolved as: _${aperte.workflow.home}/modeler-repo_,  _${liferay.home}/modeler-repo_ or just _./modeler-repo_.
+    - Make sure that ```jbpmGuiUrl``` parameter value points to the context root of the Aperte Workflow [JBPM GUI](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/core/jbpm-gui) and the application is accessible. 
+4. Navigate to Aperte Workflow Modeler page inside browser.
+5. When asked to authenticate, log in using your credentials in the Liferay Portal on which Aperte Workflow runtime was installed.
