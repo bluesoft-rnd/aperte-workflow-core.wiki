@@ -32,7 +32,7 @@ Process permissions tab allows to define the permissions for the process definit
 
 ## Process queues
 
-Process queues tab allows to define queues used for process' task assignment and segregation. For each queue a separate horizontal component is displayed, consisting of queue name, editable description and editable list of roles associated with the queue. Furthermore, for every particular role one can decided if is allowed or disallowed inside the queue, the _browsing allowed_ option.
+Process queues tab allows to define queues used for process' task assignment and segregation. For each queue a separate horizontal component is displayed, consisting of queue name, editable description and editable list of roles associated with the queue. Furthermore, for every added role one can decided if its allowed or disallowed inside the queue, with the _browsing allowed_ option.
 
 [[/images/modeler/process-editor/process-queues.png|alt=Subscription queue with all roles, except for Guest, allowed to browse it|frame|align=center]]
 
