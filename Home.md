@@ -1,5 +1,6 @@
 [[/images/logo.png]]
 
+[[BETA2 Release notes]]
 
 # Installation 
 * [[Quick start guide]]
