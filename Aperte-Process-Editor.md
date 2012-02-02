@@ -28,7 +28,7 @@ Process permissions tab allows to define the permissions associated with the pro
 
 [[/images/modeler/process-editor/process-permissions.png|alt=Selecting role from predefined set|frame|align=center]]
 
-[[/images/modeler/process-editor/process-permissions-custom-role.png|alt=Defining custom role|frame|align=center]]
+[[/images/modeler/process-editor/process-permissions-custom-role.png|alt=Defining custom role, press Enter to accept|frame|align=center]]
 
  
 
