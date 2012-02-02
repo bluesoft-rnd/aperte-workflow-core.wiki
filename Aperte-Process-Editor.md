@@ -21,7 +21,7 @@ Upon accessing the editor opens new popup window split into four tabs:
 [[/images/modeler/process-editor/editor-popup.png|alt=Aperte Process Editor tabs|frame|align=center]]
 
 
-### Process permissions
+## Process permissions
 
 Process permissions tab allows to define the permissions associated with the process definition. Each permission name is represented as separate horizontal component, consisting of it's name, description and list of allowed roles. Although a set of roles loaded from Liferay Portal installation is always present, one can define own roles by typing custom text. Furthermore this text can contain regexp expressions in standard Java syntax.  
 
