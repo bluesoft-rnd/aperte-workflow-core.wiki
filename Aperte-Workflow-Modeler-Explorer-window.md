@@ -1,10 +1,10 @@
-The explorer window is the default window one is seeing after logging in. It provides the user with means to manage and organize process diagrams stored on the servers. For modeling process diagrams, [[editor window|Aperte Workflow Modeler Editor window]] is used. 
+The explorer window is the default window user is seeing after being authenticated. It provides the means to manage and organize process diagrams stored on the servers. For modeling process diagrams, [[editor window|Aperte Workflow Modeler Editor window]] is used. 
 
 
 # Using the workspace
 
-1. All process diagrams created by Aperte Workflow Modeler are stored on the central server inside the Workspace
-2. The workspace can consist of multiple folders, grouping together separate process diagrams.
+1. All process diagrams created by Aperte Workflow Modeler are stored on the central server inside the workspace directory
+2. The workspace can consist of multiple folders, grouping together process diagrams.
 3. The workspace can be navigated using the folder tree on the left, as shown below:
 [[/images/modeler/screenshots/modeler-explorer-window.png|alt=Browsing the workspace|frame|align=center]]
 4. Currently no drag and drop functionality is supported inside the explorer. All file and folder operations are performed using the _Edit_ menu, after selecting the desired element, as shown below:
