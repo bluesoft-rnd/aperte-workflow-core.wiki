@@ -1,7 +1,9 @@
-This article presents three basic ways of installing Aperte Workflow. 
-# Aperte Workflow bundle 
+This article presents three basic ways of installing Aperte Workflow.
+ 
 
-By downloading this bundle one will get preconfigured Liferay with Aperte Workflow (with sample plugins) and Aperte Modeler. No changes have been made to Liferay's data. That way it's very easy to setup new runtime environment, consisting of:
+# Aperte Workflow runtime bundle 
+
+By downloading this bundle one will get preconfigured Liferay with Aperte Workflow (with sample plugins) and Aperte Workflow Modeler. No changes have been made to Liferay's data. That way it's very easy to setup new runtime environment, consisting of:
 
 * Liferay 6.0.6
 * Tomcat 6
@@ -20,14 +22,16 @@ Please note, that it is advised, to configure datasources and connection pool fo
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
 5. Navigate to [[http://localhost:8080]].
 
-# DEMO bundle 
 
-By downloading this bundle one will get out-of-the-box functionality of Aperte Workflow with a sample process and preconfigured main page. That way it's very easy to setup new runtime environment, consisting of:
+# Aperte Workflow DEMO bundle  
+
+This bundle provides all the functionality included in _Aperte Workflow bundle_ while also providing a sample process and preconfigured Liferay main page. If you plan to demonstrate Aperte Workflow to others you probably want to download this bundle, consisting of:
 
 * Liferay 6.0.6
 * Tomcat 6
 * HSQL Database
-* Aperte Workflow (on top of jBPM4) and a sample process developed with it
+* Aperte Workflow (on top of jBPM4)
+* Sample process developed with Aperte Workflow
 * Aperte Workflow Modeler
 * Vaadin Control Panel
 
@@ -40,9 +44,7 @@ By downloading this bundle one will get out-of-the-box functionality of Aperte W
 5. Navigate to [[http://localhost:8080]].
 
 
-
-
-# Standalone .war
+# Standalone WAR archive
 
 This approach assumes one has previously installed and configured Liferay Portal 6.0.X with portlet autodeploy functionality. Although the instruction provided below was prepared only for Apache Tomcat 6 chances are, that no additional steps will be required on Your application server of choice.
 
