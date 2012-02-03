@@ -9,17 +9,17 @@ Please note that documents are stored in ${rootFolderPath}/${newFolderPrefix}${P
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
-| repositoryAtomUrl | String | True | | CMIS repository Atom URL. |
-| repositoryUser | String | True | | CMIS repository user. |
-| repositoryPassword | String | True | | CMIS repository password. |
-| repositoryId | String | True | | CMIS repository id. |
+| repositoryAtomUrl | String | True |- | CMIS repository Atom URL. |
+| repositoryUser | String | True |- | CMIS repository user. |
+| repositoryPassword | String | True |- | CMIS repository password. |
+| repositoryId | String | True |- | CMIS repository id. |
 | rootFolderPath | String | False | / | CMIS repository root folder path. This path should already exist inside CMIS repository. |
-| subFolder | String | False | | CMIS subfolder name. If no value is given then no subfolder is going to be created and documents will be stored directly into process instance directory. |
-| newFolderPrefix | String | False | | Prefix used when creating a folder dedicated to a process instance on CMIS. |
-| mode | String | True | | Operation mode, possible values are _simple_ and _normal_. Simple mode allows only one document for every process instance, while normal mode does not enforce such a restriction. |
-| hideMatching | String | False | | Regular expression (java syntax) used for excluding document from the document list. If document name matches the expression, it won't be shown. |
+| subFolder | String | False |- | CMIS subfolder name. If no value is given then no subfolder is going to be created and documents will be stored directly into process instance directory. |
+| newFolderPrefix | String | False |- | Prefix used when creating a folder dedicated to a process instance on CMIS. |
+| mode | String | True |- | Operation mode, possible values are _simple_ and _normal_. Simple mode allows only one document for every process instance, while normal mode does not enforce such a restriction. |
+| hideMatching | String | False |- | Regular expression (java syntax) used for excluding document from the document list. If document name matches the expression, it won't be shown. |
 | required | Boolean | False | False | If set to true, at least one document must be uploaded into process instance directory. The widget doesn't distinguish in which step the document was uploaded, it just have to exist during validation. |
-| comment | String | False | | Comment text that will be displayed as widget caption. |
+| comment | String | False |- | Comment text that will be displayed as widget caption. |
 
 
 ## Permissions

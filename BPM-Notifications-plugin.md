@@ -32,26 +32,26 @@ Plugin runtime configuration is based on following database tables. Because the 
 
 |**Column name**|**Type**|**Required**|**Default value**|**Description**|
 |:--------------|:-------|:-----------|:----------------|:--------------|
-| id | Long | True | | Primary key |
+| id | Long | True |- | Primary key |
 | active | Boolean | False | False | Should this configuration be evaluated by plugin |
-| notifyEmailAddresses | String | False | | Comma separated list of e-mail addresses to notify |
-| notifyTaskAssignee | Boolean | True |  | Should the task owner be notified |
-| processTypeRegex | String | False | | Regular expression (java syntax) that must be matched by process definition name for the configuration to be effective. |
-| sendHtml | Boolean | True | | Should the e-mail content be send as HTML | 
-| skipNotification | Boolean | True | | Should the notification for task owner be skipped when the state change was triggered by the task owner |
-| stateRegex | String | False | | Regular expression (java syntax) that must be matched by process state name for the configuration to be effective |
-| templateName | String | True | | The name of the BPM Notification e-mail template to be used |
+| notifyEmailAddresses | String | False |- | Comma separated list of e-mail addresses to notify |
+| notifyTaskAssignee | Boolean | True |-  | Should the task owner be notified |
+| processTypeRegex | String | False |- | Regular expression (java syntax) that must be matched by process definition name for the configuration to be effective. |
+| sendHtml | Boolean | True |- | Should the e-mail content be send as HTML | 
+| skipNotification | Boolean | True |- | Should the notification for task owner be skipped when the state change was triggered by the task owner |
+| stateRegex | String | False |- | Regular expression (java syntax) that must be matched by process state name for the configuration to be effective |
+| templateName | String | True |- | The name of the BPM Notification e-mail template to be used |
 
 
 #### pt_ext_bpm_notify_template
 
 |**Column name**|**Type**|**Required**|**Default value**|**Description**|
 |:--------------|:-------|:-----------|:----------------|:--------------|
-| id | Long | True | | Primary key |
-| sender | String | True | | Sender address, as expected by Java Mail [InternetAddress](http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29) |
-| subjectTemplate | String | True | | Content of the template that will be rendered as message subject, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29) |
-| templateBody | String | True | | Content of the template, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29) |
-| templateName | String | True | |  Name of the template |
+| id | Long | True |- | Primary key |
+| sender | String | True |- | Sender address, as expected by Java Mail [InternetAddress](http://javamail.kenai.com/nonav/javadocs/javax/mail/internet/InternetAddress.html#InternetAddress%28java.lang.String%29) |
+| subjectTemplate | String | True |- | Content of the template that will be rendered as message subject, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29) |
+| templateBody | String | True |- | Content of the template, as expected by Freemarker [TemplateLoader](http://freemarker.sourceforge.net/docs/api/freemarker/cache/TemplateLoader.html#findTemplateSource%28java.lang.String%29) |
+| templateName | String | True |- |  Name of the template |
 
 ### Properties configuration 
 
@@ -68,9 +68,5 @@ VALUES (9999971, TRUE, 'someone1@aperteworkflow.org,someone2@aperteworkflow.org'
 
 INSERT INTO PT_EXT_BPM_NOTIFY_TEMPLATE(ID, SENDER, SUBJECTTEMPLATE, TEMPLATENAME, TEMPLATEBODY)
 VALUES (9999972, 'test@aperteworkflow.org', 'New state of ${process.internalId} - ${process.state}', 'state-bpm-notification', 'Process <b>${process.internalId}</b> experienced a state change to <b>${process.state}</b>, triggered by user <b>${user.login}</b>.<br/><br/>This is also a valid Freemarker template, one can use most of the language features.<br/><br/><#assign x=3><#list 1..x as i>${i}</#list>');
-
-
-
 ```
-
 
