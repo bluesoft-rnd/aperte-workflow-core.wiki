@@ -15,7 +15,7 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 * Central storage for all artifacts created during modeling.
 
 
-## Working with Aperte Workflow Modeler
+## Tutorial
 
 To get familiar with some concepts and the application itself we provide a set of wiki articles. If one has no previous experience with Aperte Workflow Modeler it's recommended to follow the order proposed below, because this ensures rather smooth transition from easier to more advanced topics.  
 
