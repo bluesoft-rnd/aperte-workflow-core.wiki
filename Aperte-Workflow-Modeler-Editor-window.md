@@ -45,7 +45,10 @@ Each of the elements provides additional configuration attributes that are not v
 Aperte Workflow Modeler is based on Signavio Core Components library. Although the editor is intuitive, you may want to read more detailed instructions on how to work with its advanced functionalities, which are available the official [Signavio Process Editor User Guide](https://editor.signavio.com/help/en/adding_modeling_elements.htm).
 
 
-## Aperte Workflow Runtime editors 
+## Aperte Workflow runtime editors 
+
+In the modeler editor window one can access additional, smaller editors, provided by the Aperte Workflow runtime.
+
 
 #### Aperte Action Editor
 
