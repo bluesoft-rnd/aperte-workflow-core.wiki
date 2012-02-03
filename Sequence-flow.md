@@ -6,6 +6,17 @@ Sequence flow is an element on the process diagram, used to connect two other el
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
 | Name | String | True |- | The name of this element. |
-| Button type | Enum | False |- | The type of the button associated with this transition. The button is going to be rendered in the USER step from which this transition is starting. |
+| Button type | Enum | False |- | The type of the button associated with this transition. The button is going to be rendered in the gui related to the step from which this transition is starting. The list of possible choices here is __generated from the plugin metadata__ in Aperte Workflow runtime. |
 | Condition expression | String | False |- | If the transition is starting in the [[Decision activity]], this attribute serves as logical value to be evaluated. |
 | Description | String | False |- | The additional description for this element. |
+
+
+## Aperte Modeler examples
+
+### Working with button types
+
+1. Select the desired sequence flow by left clicking it.
+2. Open the _Attributes_ palette on the right side of editor.
+3. Click the value of the _Button type_ attribute, and choose the value from the list.
+
+[[/images/modeler/constructs/sequence-flow-button-type.png|frame|align=center|alt=Selecting the button type on transition]]
