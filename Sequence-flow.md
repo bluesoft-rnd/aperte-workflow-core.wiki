@@ -1,4 +1,4 @@
-Sequence flow is an element on the process diagram, used to connect two separate elements to provide a transition between them. It is represented by a full line with an arrow at one end to indicate its direction.
+Sequence flow is an element on the process diagram, used to connect two other elements to provide a transition between them. It is represented by a full line with an arrow at one end to indicate its direction.
 
 
 ## Attributes
