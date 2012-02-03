@@ -13,7 +13,7 @@ Decision activity is a visual, diamond shaped, symbol used in process flow diagr
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
 | Name | String | True | | The name of this element. |
-| Description | String | True | | Additional text description for this element. |
+| Description | String | False | | The additional description for this element. |
 
 
 ## Aperte Modeler examples
