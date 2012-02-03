@@ -15,8 +15,8 @@ Decision activity is a visual, diamond shaped, symbol used in process flow diagr
 1. Select the desired sequence flow coming out of the decision activity by left clicking it.
 2. Open the _Attributes_ palette on the right side of editor.
 3. Under the _More attributes_ section, click the value of the _Condition expression_ attribute.
-4. Enter the condition to be evaluated. Example is shown below:
+4. Enter the condition to be evaluated.
 
-[[/images/modeler/constructs/decision-condition.png]]
+[[/images/modeler/constructs/decision-condition.png|frame|align=center|alt=Entering transition condition]]
 
 
