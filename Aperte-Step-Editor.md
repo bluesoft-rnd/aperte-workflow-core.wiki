@@ -2,9 +2,7 @@ Aperte Step Editor is part of the [[Aperte Workflow Modeler Editor window]], foc
 
 Aperte Step Editor is tightly integrated with Aperte Workflow runtime infrastructure. It requires a fully working and running Aperte Workflow installation to be accessible via HTTP to the step editor. Otherwise, the editor won't function. Although this may introduce certain restrictions, it allows the editor to browse all the widgets and automated steps deployed as OSGi bundles.
 
-# Accessing Aperte Step Editor
-
-Because the editor has to be applied to existing process step, it's only available from the element shortcut menu. The editor presence is indicated by the Aperte Workflow logo, usually on the bottom of the element.
+Because the editor needs to be applied to existing process step, it's only available from the element shortcut menu. The editor presence is indicated by the Aperte Workflow logo, usually on the bottom of the element.
 
 # Human task
 
