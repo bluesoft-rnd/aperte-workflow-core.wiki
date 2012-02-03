@@ -1,7 +1,7 @@
 This article serves as basic overview for process diagram that can be constructed with Aperte Workflow Modeler. All currently available BPMN2.0/JPDL4 constructs are described here. For Aperte Workflow specific constructs one may want to read separate articles on [[Aperte Activities Editor]], [[Aperte Step Editor]] and [[Aperte Process Editor]].
 
 
-# Diagram attributes
+## Attributes
 
 For the process diagram to become a full fledged process definition in Aperte Workflow environment, a couple of configuration attributes must be supplied.
 
@@ -15,7 +15,7 @@ For the process diagram to become a full fledged process definition in Aperte Wo
 | Manifest: ProcessTool-Process-Deployment | String | True | | Valid name of the java package that is going to be linked with process resources. It must be unique for every bundle deployed inside the Aperte Workflow OSGi infrastructure. |
 
 
-# BPMN2.0/JPDL4 constructs
+## BPMN2.0/JPDL4 constructs
 
 Aperte Workflow Modeler currently provides only certain set of supported diagram symbols. We are working towards full BPMN2.0 compatibility in next releases. 
 
