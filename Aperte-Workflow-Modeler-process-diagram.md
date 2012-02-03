@@ -8,8 +8,9 @@ Aperte Workflow Modeler currently provides only certain set of supported diagram
 * [[Start event]]
 * [[End event]]
 * [[Decision activity]]
+* [[Sequence flow]]
 * [[Task activity]]
-* [[Transition]]
+
 
 
 ## Attributes
