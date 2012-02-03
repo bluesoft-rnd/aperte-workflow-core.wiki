@@ -14,8 +14,15 @@ Task activity is a visual symbol used in process flow diagram to represent atomi
 
 ### Working with task attributes
 
+1. Select the desired task by left clicking it.
+2. Open the _Attributes_ palette on the right side of editor.
+3. Select the attribute you want to edit by left clicking it. This is demonstrated below.
+
 [[/images/modeler/constructs/task-attributes.png|alt=Supplying the task attributes|frame|align=center|]]
 
 [[/images/modeler/constructs/task-type.png|alt=Switching between the task types|frame|align=center]]
+
+
+### Working with Aperte Step Editor
 
 [[/images/modeler/step-editor/editor-human.png|alt=Accessing Aperte Step Editor on the task|frame|align=center]]
