@@ -45,7 +45,7 @@ The role list behavior is similar to process permissions tab, however here every
 
 The process messages tab provides a simple properties editor that can be used to internationalize strings used by the process. Please remember that when providing input one should obey the [Java Properties](http://docs.oracle.com/javase/1.6/docs/api/java/util/Properties.html) format and rules. Although the properties are always encoded in US-ASCII the editor allows to enter UTF-8 characters, taking care of proper escaping and conversion to \uXXX syntax.
 
-[[/images/modeler/process-editor/process-messages.png|alt=Procecss messages editor with UTF-8 characters|frame|align=center]] 
+[[/images/modeler/process-editor/process-messages.png|alt=Process messages editor with UTF-8 characters|frame|align=center]] 
 
 
 ## Other
@@ -54,7 +54,7 @@ This tab contains all the little things that were to small to give them their ow
 
 * Process logo icon 
  
-
+[[/images/modeler/process-editor/other.png|alt=Custom process logo icon|frame|align=center]] 
 
  
 
