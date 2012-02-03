@@ -12,7 +12,6 @@ Aperte Workflow Modeler currently provides only certain set of supported diagram
 * [[Task activity]]
 
 
-
 ## Attributes
 
 For the process diagram to become a full fledged process definition in Aperte Workflow environment, a couple of configuration attributes must be supplied.
