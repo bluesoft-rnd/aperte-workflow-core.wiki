@@ -1,4 +1,4 @@
-This article presents two basic ways of installing Aperte Workflow Modeler.
+This article presents two basic ways of installing and starting Aperte Workflow Modeler.
 
 
 # Download runtime bundle 
