@@ -8,7 +8,7 @@ In order to open editor's window, select an arrow representing the action and cl
 
 # Action Editor window overview
 
-Figure below presents sample Action Editor appearance:
+Figure below presents editor's window:
 
 [[/images/modeler/action-editor/action editor.png|frame|align=center|alt=Aperte Action Editor]] 
 
