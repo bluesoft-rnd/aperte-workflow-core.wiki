@@ -5,6 +5,7 @@ End event is a visual symbol used on the process flow diagram to mark the exit p
 
 No outgoing sequence flow is allowed from that type of event.
 
+
 ## Types of end events
 
 ### None (Untyped)
@@ -14,3 +15,11 @@ Currently Aperte Workflow Modeler supports only _none_ process end event. _None_
 <center>
 [[/images/modeler/constructs/end.png]]
 </center>
+
+
+## Attributes
+
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
+| Name | String | True | | The name of this element. |
+| Description | String | False | | The additional description for this element. |
