@@ -1,4 +1,4 @@
-Aperte Action Editor is part of the Aperte Workflow Modeler Editor window, designed to configure action's parameters.
+Aperte Action Editor is a part of the Aperte Workflow Modeler Editor window, designed to configure action parameters.
 
 # Accesing Action Editor
 
@@ -24,3 +24,5 @@ In both modes, the action has a few attributes:
 | Priority | Button's display priority. Compared to other possible actions priorities decides on action button's position |
 | Auto hide | Boolean - if true, automatically hides step window if the action was already performed |
 | Skip saving | Boolean - if true, step form's data won't be saved before performing the action |
+
+Only *Priority* attribute is required.
