@@ -10,13 +10,7 @@ Configuration specific to this widget has been divided into three tabs:
 
 This tab allows to create desired form layout tree by dragging and dropping components from the available list:
 
- * Positioning elements:
-  * Align element
-  * Form Layout
-  * Grid Layout
-  * Horizontal Layout
-  * Vertical Layout
- * Main elements
+ * **Main elements** - bound to process instance attributes and are rendered as html controls. 
   * Check box
   * Date
   * Text Input
@@ -24,30 +18,43 @@ This tab allows to create desired form layout tree by dragging and dropping comp
   * Link
   * Text Area
   * Upload
- * Special
-  * Select
-  * Item     
-
-Positioning elements aren't directly displayed, but determine position of other, nested elements. Main elements are bound to process instance attributes and are rendered as html controls. Select element can contain a set of item elements.
+  * Select - can also contain Item elements.
+  * Item - can be used only nested in Select element
+ * **Positioning elements** - aren't directly displayed, but determine position of other, nested elements.
+  * Align element - allows to specify alignment of contained elements 
+  * Form Layout - organizes contained elements in a Form Layout 
+  * Grid Layout - organizes contained elements in a Grid Layout 
+  * Horizontal Layout - organizes contained elements in a Horizontal Layout 
+  * Vertical Layout - organizes contained elements in a Vertical Layout
 
 [[/images/modeler/widgets/process data widget hierarchy.png|alt=Advanced data block - Hierarchy editor|frame|align=center]]
 
 Each component has its own configuration, displayed next to widget's hierarchy tree. Properties common for most of the components are:
 
  * Binding properties
-  * Bind to process attribute path 
-  * Class of process attribute
- * Display properties
-  * Caption
-  * Width
-  * Height
-  * Style name
-  * Full size
-  * Undefined size
-  * Style name 
- * Dictionary properties (only Select element)
-  * Dictionary name
-  * Element provider
+
+| **Property** | **Description**|
+|:-------------|---------------:|
+| Bind to process attribute path | path to the attribute in dot notation (i.e. user.enabled) | 
+| Class of process attribute | if attribute is nested in another property, class of that property should be provided (i.e com.mycompany.User) |
+
+* Display properties
+
+| **Property** | **Description**|
+|:-------------|---------------:|
+| Caption | text describing an element |
+| Width | CSS width attribute |
+| Height | CSS height attribute |
+| Style name | CSS style name |
+| Full size | boolean - if true, sets Width and Height to 100%|
+| Undefined size | boolean - if true, unsets Width and Height|
+
+* Dictionary properties (only Select element)
+
+| **Property** | **Description**|
+|:-------------|---------------:|
+| Dictionary name | name of the dictionary |
+| Element provider | name of provider fetching dictionary |
 
 Below element's configuration there is *Commit* button, saving it to xml.
 
