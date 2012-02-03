@@ -4,7 +4,7 @@ In order to open editor's window, select an arrow representing the action and cl
 
 [[/images/modeler/action-editor/editor-button.png|frame|align=center|alt=Accessing the Aperte Action Editor]]
 
-After click, editor window will appear:
+After click, editor window will open as a popup:
 
 [[/images/modeler/action-editor/action editor.png|frame|align=center|alt=Aperte Action Editor]] 
 
