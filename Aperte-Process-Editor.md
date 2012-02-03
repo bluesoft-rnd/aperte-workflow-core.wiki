@@ -23,7 +23,9 @@ Upon accessing the editor opens new popup window split into four tabs:
 
 ## Process permissions
 
-Process permissions tab allows to define the permissions for the process definition. For each possible permission a separate horizontal component is displayed, consisting of permission name, description and editable list of roles associated with this permission. Although a default set of roles loaded from Liferay Portal installation is always present, one can define own roles by typing custom text. Furthermore this text can contain regexp expressions in standard Java syntax.  
+The process permissions tab allows to define and edit permissions for the process definition. For each possible permission a separate horizontal component is displayed, consisting of: its name, description and editable list of roles. 
+
+Although a default set of roles loaded from Liferay Portal installation is always present, one can also define own roles. Furthermore every role can contain regexp expressions in standard Java syntax, that is going to be evaluated at runtime.  
 
 [[/images/modeler/process-editor/process-permissions.png|alt=Selecting role from predefined set|frame|align=center]]
 
@@ -32,17 +34,27 @@ Process permissions tab allows to define the permissions for the process definit
 
 ## Process queues
 
-Process queues tab allows to define queues used for process' task assignment and segregation. For each queue a separate horizontal component is displayed, consisting of queue name, editable description and editable list of roles associated with the queue. Furthermore, for every added role one can decided if its allowed or disallowed inside the queue, with the _browsing allowed_ option.
+The process queues tab allows to define queues used for process' task assignment and segregation. For each queue a separate horizontal component is displayed, consisting of queue name, editable description and editable list of roles. 
+
+The role list behavior is similar to process permissions tab, however here every added role must decided if its allowed or disallowed inside the queue. This is achieved with with the _browsing allowed_ checkbox.
 
 [[/images/modeler/process-editor/process-queues.png|alt=Subscription queue with all roles, except for Guest, allowed to browse it|frame|align=center]]
 
 
 ## Process messages
 
-Process messages tab provides a simple properties editor that can be used to internationalize strings used by the process. Please remember that one should keep the [Java Properties](http://docs.oracle.com/javase/1.6/docs/api/java/util/Properties.html) format and rule. Although the properties are always encoded in US-ASCII the editor allows to enter UTF-8 characters, so feel free to use them.
+The process messages tab provides a simple properties editor that can be used to internationalize strings used by the process. Please remember that when providing input one should obey the [Java Properties](http://docs.oracle.com/javase/1.6/docs/api/java/util/Properties.html) format and rules. Although the properties are always encoded in US-ASCII the editor allows to enter UTF-8 characters, taking care of proper escaping and conversion to \uXXX syntax.
 
 [[/images/modeler/process-editor/process-messages.png|alt=Procecss messages editor with UTF-8 characters|frame|align=center]] 
+
+
+## Other
+
+This tab contains all the little things that were to small to give them their own window. Currently one can edit here:
+
+* Process logo icon 
  
+
 
  
 
