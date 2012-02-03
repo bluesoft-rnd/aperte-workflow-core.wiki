@@ -53,7 +53,7 @@ Below element's configuration there is *Commit* button, saving it to xml.
 
 ##Source
 
-This tab contains editable xml corresponding to layout hierarchy and allows to create hierarchy also in that way. 
+This tab contains xml corresponding to layout hierarchy and allows to create or edit hierarchy also in that way. 
 
 [[/images/modeler/widgets/process data widget source.png|alt=Advanced data block - Source|frame|align=center]]
 
