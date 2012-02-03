@@ -21,4 +21,4 @@ To visualize those plugin metadata a set of custom editor windows is available, 
 
 ## Security  overview
 
-To secure the communication with the runtime environment Aperte Workflow Modeler uses token exchange mechanism. This allows to authenticate the user inside the runtime environment with his Liferay Portal credentials and return the security information back to modeler. Thanks to it additional tools like Central Authentication Service or Tomcat Valves.
+To secure the communication with the runtime environment, Aperte Workflow Modeler uses token exchange mechanism. This allows to authenticate the user inside the runtime environment with his or her Liferay Portal credentials and return the security information back to the modeler. This approach greatly increases portability and doesn't require additional tools like Central Authentication Service or Tomcat Valves.
