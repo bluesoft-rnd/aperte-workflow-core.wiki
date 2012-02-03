@@ -25,3 +25,5 @@ This approach assumes one have previously installed and configured Aperte Workfl
 4. Make sure that Aperte Workflow runtime is running and is accessible. 
 5. Navigate to Aperte Workflow Modeler page inside browser.
 6. When asked to authenticate, log in using your credentials in the Liferay Portal on which Aperte Workflow runtime was installed.
+
+[[/images/modeler/architecture/authentication.png|frame|align=center|alt=Authenticatin to the Aperte Workflow Modeler]]
