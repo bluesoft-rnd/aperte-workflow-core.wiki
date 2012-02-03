@@ -14,8 +14,11 @@ This portlet can be used to manage plugins installed as OSGi bundles.
 
 Process Definitions portlet allows administrator to enable or disable deployed process definitions and view their version history. 
 
-[[/images/management/process definition.png|alt=Aperte Workflow Plugin Manager|frame|align=center]]
+[[/images/management/process definition.png|alt=Aperte Workflow Process Definitions|frame|align=center]]
 
 ## Aperte Workflow Process Instances
 
-Process Instancess portlet provides search for process instances. 
+This portlet provides allows to display process instances with their parameters: current status, owner, etc.
+Administrator is also allowed to change instance's assignee or continue its flow.   
+
+[[/images/management/process instances.png|alt=Aperte Workflow Process Instances|frame|align=center]]
