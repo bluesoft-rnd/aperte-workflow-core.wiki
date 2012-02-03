@@ -16,7 +16,7 @@ Task activity is a visual symbol used in process flow diagram to represent atomi
 
 [[/images/modeler/constructs/task-attributes.png|frame|align=center|alt=Supplying the task attributes]]
 
-[[/images/modeler/constructs/task-types.png|frame|align=center|alt=Switching between the task types]]
+[[/images/modeler/constructs/task-type.png|frame|align=center|alt=Switching between the task types]]
 
 
 ### Working with task widget editor
