@@ -1,9 +1,9 @@
-This article serves as basic overview for process diagram that can be constructed with Aperte Workflow Modeler. All currently available BPMN2.0/JPDL4 constructs are described here. For Aperte Workflow specific constructs one may want to read separate articles on [[Aperte Step Editor]] and [[Aperte Queue Editor]].
+This article serves as basic overview for process diagram that can be constructed with Aperte Workflow Modeler. All currently available BPMN2.0/JPDL4 constructs are described here. For Aperte Workflow specific constructs one may want to read separate articles on [[Aperte Activities Editor]], [[Aperte Step Editor]] and [[Aperte Process Editor]].
 
 
 # Diagram attributes
 
-For the process diagram to become a full fledged process bundle a couple of configuration attributes must be supplied.
+For the process diagram to become a full fledged process definition in Aperte Workflow environment, a couple of configuration attributes must be supplied.
 
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
