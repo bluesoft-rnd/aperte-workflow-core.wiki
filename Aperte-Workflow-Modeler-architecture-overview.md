@@ -16,7 +16,7 @@ Most of the process modeling takes place on the client side, inside the web brow
 
 To leverage pluggable software model provided by the Aperte Workflow runtime environment, modeler actively communicates with it via HTTP protocol. Although not ideal, that kind of interaction allows to provide the user with all the plugin metadata, currently available in the environment. This greatly simplifies the most consuming parts of process development in Aperte Workflow, like creation of GUI in user tasks or automatic step configuration.
 
-To visualize plugin metadata a set of custom editor windows is available, mainly [[Aperte Activity Editor]], [[Aperte Process Editor]] and [[Aperte Step Editor]]. Please do note, that those editors are deployed as part of runtime environment and only accessed by the modeler.
+To visualize plugin metadata a set of custom editor windows is available, mainly [[Aperte Action Editor]], [[Aperte Process Editor]] and [[Aperte Step Editor]]. Please do note, that those editors are deployed as part of runtime environment and only accessed by the modeler.
 
 
 ## Security  overview
