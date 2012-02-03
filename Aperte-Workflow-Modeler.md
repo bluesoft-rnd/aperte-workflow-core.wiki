@@ -15,13 +15,15 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 * Central storage for all artifacts created during modeling.
 
 
-## Further lecture
+## Working with Aperte Workflow Modeler
 
-* [[Getting started with the Aperte Workflow Modeler]]
-* [[Aperte Workflow Modeler supported deployment configurations]]
-* [[Aperte Workflow Modeler architecture overview]]
-* [[Aperte Workflow Modeler Explorer window]]
-* [[Aperte Workflow Modeler Editor window]]
-* [[Aperte Workflow Modeler process diagram]]
-* [[Aperte Workflow runtime editors]]
-* [[Sample process with Aperte Workflow Modeler]]
+To get familiar with some concepts and the application itself we provide a set of wiki articles. If one has no previous experience with Aperte Workflow Modeler it's recommended to follow the order proposed below, because this ensures rather smooth transition from easier to more advanced topics.  
+
+1. [[Getting started with the Aperte Workflow Modeler]]
+2. [[Aperte Workflow Modeler supported deployment configurations]]
+3. [[Aperte Workflow Modeler architecture overview]]
+4. [[Aperte Workflow Modeler explorer window]]
+5. [[Aperte Workflow Modeler editor window]]
+6. [[Aperte Workflow Modeler process diagram]]
+7. [[Aperte Workflow runtime editors]]
+8. [[Sample process with Aperte Workflow Modeler]]
