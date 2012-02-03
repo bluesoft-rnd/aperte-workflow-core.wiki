@@ -20,3 +20,7 @@ Sequence flow is an element on the process diagram, used to connect two other el
 3. Click the value of the _Button type_ attribute, and choose the value from the list.
 
 [[/images/modeler/constructs/sequence-flow-button-type.png|frame|align=center|alt=Selecting the button type on transition]]
+
+### Working with Aperte Action Editor
+
+[[/images/modeler/action-editor/editor-button.png|frame|align=center|alt=Accessing the Aperte Action Editor]]
