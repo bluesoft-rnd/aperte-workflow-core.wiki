@@ -1,4 +1,4 @@
-This widget allows to create form for user input in human steps. Each field of this form is bound to a new or existing attribute of process instance. This widget is part of [[Base Widgets plugin]].
+Advanced Data Block widget allows to create form for user input in human steps. Each field of this form is bound to a new or existing attribute of process instance. This widget is part of [[Base Widgets plugin]].
 
 Configuration specific to this widget has been divided into three tabs:
  
