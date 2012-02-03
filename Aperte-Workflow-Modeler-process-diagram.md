@@ -19,8 +19,8 @@ For the process diagram to become a full fledged process definition in Aperte Wo
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
-| Name | String | True | | Name of the business process as seen by workflow engine. |
-| Aperte process filename | String | True | | Name of the JAR used to deploy the process. |
-| Manifest: Bundle-Name | String | True | | Name of the bundle used to deploy the process. | 
-| Mainfest: Bundle-Description | String | True | | Description of the bundle used to deploy the process. |
-| Manifest: ProcessTool-Process-Deployment | String | True | | Valid name of the java package that is going to be linked with process resources. It must be unique for every bundle deployed inside the Aperte Workflow OSGi infrastructure. |
+| Name | String | True |- | Name of the business process as seen by workflow engine. |
+| Aperte process filename | String | True |- | Name of the JAR used to deploy the process. |
+| Manifest: Bundle-Name | String | True |- | Name of the bundle used to deploy the process. | 
+| Mainfest: Bundle-Description | String | True |- | Description of the bundle used to deploy the process. |
+| Manifest: ProcessTool-Process-Deployment | String | True |- | Valid name of the java package that is going to be linked with process resources. It must be unique for every bundle deployed inside the Aperte Workflow OSGi infrastructure. |
