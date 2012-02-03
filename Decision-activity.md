@@ -8,6 +8,14 @@ Decision activity is a visual, diamond shaped, symbol used in process flow diagr
 * If no transition condition evaluates to _true_, then first transition with no defined condition will be selected.
 
 
+## Attributes
+
+|**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
+|:-----------------|:-------|:-----------|:----------------|:--------------|
+| Name | String | True | | The name of this element. |
+| Description | String | True | | Additional text description for this element. |
+
+
 ## Aperte Modeler examples
 
 ### Working with transition conditions
@@ -18,5 +26,3 @@ Decision activity is a visual, diamond shaped, symbol used in process flow diagr
 4. Enter the condition to be evaluated.
 
 [[/images/modeler/constructs/decision-condition.png|frame|align=center|alt=Entering transition condition]]
-
-
