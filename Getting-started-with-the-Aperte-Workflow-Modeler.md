@@ -14,7 +14,7 @@ This approach assumes one have previously installed and configured Aperte Workfl
 
 ### Step by step instruction
 
-1. Download the latest Aperte Workflow Modeler WAR archive from http://sourceforge.net/projects/aperteworkflow/.
+1. Download the latest Aperte Workflow Modeler WAR archive (modeler-0.1.war) from [[http://sourceforge.net/projects/aperteworkflow/files/BETA2/]].
 2. Deploy the WAR archive by copying it into _$CATALINA_HOME/webapps_.
 3. Make sure the WAR archive was unpacked and deployed.
 3. Edit the configuration in ```WEB-INF/classes/configuration.properties``` to reflect your environment. It may be required to restart the application after your changes are saved. 
