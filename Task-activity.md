@@ -1,4 +1,4 @@
-Task activity is a visual symbol used in process flow diagram to represent atomic unit of work. Upon executing task can be performed automatically by system or be delegated to human resource. In Aperte Workflow process diagram both of this functionalities are enhanced by [[automatic process step editor|Aperte Step Editor]].
+Task activity is a visual symbol used in process flow diagram to represent atomic unit of work. Upon executing task can be performed automatically by system or be delegated to human resource. In Aperte Workflow process diagram both of this functionalities are enhanced by [[Aperte Step Editor]].
 
 
 ## Attributes
@@ -14,10 +14,12 @@ Task activity is a visual symbol used in process flow diagram to represent atomi
 
 ### Working with task attributes
 
-[[/images/modeler/constructs/task-attributes.png|frame|align=center|alt=Supplying the task attributes]]
+[[/images/modeler/constructs/task-attributes.png|alt=Supplying the task attributes|frame|align=center|]]
 
-[[/images/modeler/constructs/task-type.png|frame|align=center|alt=Switching between the task types]]
+[[/images/modeler/constructs/task-type.png|alt=Switching between the task types|frame|align=center]]
 
+[[/images/modeler/step-editor/editor-human.png|alt=Accessing task Aperte Step Editor|frame|align=center]]
 
-### Working with task widget editor
+ 
+
 
