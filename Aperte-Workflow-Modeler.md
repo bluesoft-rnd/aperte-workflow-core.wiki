@@ -17,7 +17,7 @@ Aperte Workflow Modeler provides fully functional development environment, desig
 
 ## Tutorial
 
-To get familiar with some concepts and the application itself we provide a set of wiki articles. If one has no previous experience with Aperte Workflow Modeler it's recommended to follow the order proposed below, because this ensures rather smooth transition from easier to more advanced topics.  
+To get familiar with some concepts and the application itself we provide a set of wiki articles. If one has no previous experience with Aperte Workflow Modeler it's recommended to stick to reading order proposed below. This should ensure a rather smooth transition from easier to more advanced topics.  
 
 1. [[Getting started with the Aperte Workflow Modeler]]
 2. [[Aperte Workflow Modeler supported deployment configurations]]
