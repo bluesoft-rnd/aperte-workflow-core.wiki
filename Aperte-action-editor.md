@@ -6,9 +6,9 @@ In order to open editor's window, select an arrow representing the action and cl
 
 [[/images/modeler/action-editor/editor-button.png|frame|align=center|alt=Accessing the Aperte Action Editor]]
 
-# Action Editor window overwiew
+# Action Editor window overview
 
-When invoked, Action Editor window appears:
+Figure below presents sample Action Editor appearance:
 
 [[/images/modeler/action-editor/action editor.png|frame|align=center|alt=Aperte Action Editor]] 
 
