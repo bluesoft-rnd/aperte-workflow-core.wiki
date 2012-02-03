@@ -1,4 +1,4 @@
-Aperte Workflow provides three administrative portlets, available in Liferay's Control Panel:
+Aperte Workflow provides three administrative portlets, available in Liferay's Control Panel, in *Portal* section:
 
  * Aperte Workflow Plugin Manager
  * Aperte Workflow Process Definitions
