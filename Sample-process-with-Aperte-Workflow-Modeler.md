@@ -12,8 +12,10 @@
 
 ## Adding automatic steps
 
-## Setting process attributes
+## Setting permissions attributes
+
+## Internationalization
 
 ## Deploying the process
 
-## Testing
+## Testing the results
