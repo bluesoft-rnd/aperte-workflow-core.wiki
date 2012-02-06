@@ -28,7 +28,7 @@ To log in use default Liferay Portal credentials.
 
 |**User name**|**User email**|**Password**|**Role**|
 |:------------|:-------------|:-----------|:-------|
-| test | test@liferay.com | test | Administrator |
+| joebloggs | test@liferay.com | test | Administrator |
 
 
 # Aperte Workflow DEMO bundle  
