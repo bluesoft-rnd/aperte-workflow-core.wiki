@@ -6,6 +6,7 @@
 * [[Quick start guide]]
 * [[Supported deployment configurations]]
 * [[Demonstration environment]]
+* [[External documentation]]
 
 
 # Overview
@@ -17,7 +18,6 @@
 * [[Custom Aperte Workflow API bundle overview]]
 * [[JTA support in Aperte Workflow]]
 
-<a name="development"></a>
 # Development 
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
