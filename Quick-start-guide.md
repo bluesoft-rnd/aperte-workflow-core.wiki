@@ -1,4 +1,4 @@
-This article presents three basic ways of installing and starting Aperte Workflow.
+This article presents three basic ways of installing and starting Aperte Workflow. When facing problems with installation, please take a look at [list of external documentation resources](External Documentation).
  
 
 # Aperte Workflow runtime bundle 
