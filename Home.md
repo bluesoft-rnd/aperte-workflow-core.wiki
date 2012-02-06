@@ -21,6 +21,7 @@
 # Development 
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
+* [[Aperte Workflow source code repositories]]
 * [[Aperte Workflow Modeler]]
 * [[Creating simple process]]
 * [[Creating sample widgets]]
