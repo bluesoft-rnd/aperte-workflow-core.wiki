@@ -1,4 +1,4 @@
-This wiki is designed to provide information about Aperte Workflow itself. Although we describe a number of common scenarios here, it might be good to spend some time and read documentation of all the products we have integrated together. 
+This wiki is designed to provide information about Aperte Workflow itself. Although we describe a number of common scenarios here, it might be good to spend some time and take a quick look on documentation of all the products we have integrated together. 
 
 
 ## Liferay
