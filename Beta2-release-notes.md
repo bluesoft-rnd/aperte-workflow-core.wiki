@@ -1,6 +1,6 @@
 2012-02-02: Aperte Workflow & Modeler BETA2
 
-BETA2 is a significant milestone for Aperte Workflow and consists of all of the features required for version 1.0. Version 1.0 will be released after a short stabilization period.
+BETA2 is a significant milestone for Aperte Workflow and consists of all of the features required for version 1.0. Version 1.0 will be released after a short stabilization period. Go to [[Quick start guide]] for more information about installation and deployment.
 
 Most important highlights and improvements are:
 
