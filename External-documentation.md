@@ -3,7 +3,7 @@ This wiki is designed to provide information about Aperte Workflow itself. Altho
 
 ## Liferay
 
-* [Liferay 6 Documentation](http://www.liferay.com/documentation/liferay-portal/6.1/user-guide)
+* [Liferay 6 Documentation](http://www.liferay.com/documentation/liferay-portal/)
 
 
 ## jBPM
