@@ -22,6 +22,14 @@ Please note, that it is advised, to configure datasources and connection pool fo
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
 5. Navigate to [[http://localhost:8080]].
 
+### Credentials
+
+To log in use default Liferay Portal credentials.
+
+|**User name**|**User email**|**Password**|**Role**|
+|:------------|:-------------|:-----------|:-------|
+| test | test@liferay.com | test | Administrator |
+
 
 # Aperte Workflow DEMO bundle  
 
@@ -43,6 +51,14 @@ This bundle provides all the functionality included in _Aperte Workflow bundle_ 
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
 5. Navigate to [[http://localhost:8080]].
 
+### Credentials
+
+To log in use default Liferay Portal credentials.
+
+|**User name**|**User email**|**Password**|**Role**|
+|:------------|:-------------|:-----------|:-------|
+| test | test@liferay.com | test | Administrator |
+
 
 # Standalone WAR archive
 
@@ -60,3 +76,6 @@ This approach assumes one has previously installed and configured Liferay Portal
 8. You can put any additional Aperte Workflow plugins (widgets, mule plugin, process definitions) into _osgi-plugins_ directory - they should be detected and deployed automatically. Or you can use administrative portlets from Liferay Control Panel to manage plugins, process definitions and process instances.
 9. To install Aperte Modeler, follow these [[instructions | Getting started with the Aperte Workflow Modeler]].
 10. Please note, that in this configuration, no plugins have been installed. You can download ready-to-use plugins from [[https://sourceforge.net/projects/aperteworkflow/files/BETA2/plugins/]] and deploy them using Aperte Workflow Plugin Manager portlet available in Liferay Control Panel or by putting them inside of _$LIFERAY_HOME/osgi-plugins_ directory.
+
+
+
