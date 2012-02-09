@@ -18,12 +18,12 @@
 * [[Custom Aperte Workflow API bundle overview]]
 * [[JTA support in Aperte Workflow]]
 
-# Development 
+# Development
+* [[Aperte Workflow Modeler]]
+* [[Aperte Workflow source code repositories]] 
 * [[Setting up development environment with Apache Maven]]
 * [[Setting up development environment with Eclipse]]
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
-* [[Aperte Workflow source code repositories]]
-* [[Aperte Workflow Modeler]]
 * [[Creating simple process]]
 * [[Creating sample widgets]]
 
