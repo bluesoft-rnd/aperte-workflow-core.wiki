@@ -1,2 +1,1 @@
-Aperte Workflow
-[[http://www.aperteworkflow.org]]
+Aperte Workflow | [[http://www.aperteworkflow.org]]
