@@ -25,7 +25,7 @@ Just follow instructions from [http://docs.codehaus.org/display/BTM/Tomcat2x](ht
 In _conf/context.xml_, you should add XA datasource (above `<WatchedResource>` tag), and Transaction factory, below the `<WatchedResource>` tag. So the result would look like this:
 
 ```xml
-<Resource name="jdbc/aperte-workflow-dsB" 
+<Resource name="jdbc/aperte-workflow-ds" 
           auth="Container" 
           type="javax.sql.DataSource"
           factory="bitronix.tm.resource.ResourceObjectFactory" 
