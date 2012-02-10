@@ -26,7 +26,7 @@ This widget provides user list from Liferay database by using the [UserService](
         <config.ProcessStateWidgetPermission priviledgeName="EDIT" roleName=".*"/>
     </permissions>
     <attributes>
-        <config.ProcessStateWidgetAttribute name="role-name" value="analyst"/>
+        <config.ProcessStateWidgetAttribute name="roleName" value="analyst"/>
         <config.ProcessStateWidgetAttribute name="caption" value="Analyst"/>
         <config.ProcessStateWidgetAttribute name="required" value="false"/>
         <config.ProcessStateWidgetAttribute name="comment" value="This widget does nothing, except showing 
