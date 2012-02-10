@@ -25,9 +25,10 @@ Please note that documents are stored in ${rootFolderPath}/${newFolderPrefix}${P
 ## Permissions
 
 |**Permission name**|**Description**|
-|:------------------|:--------------|
-| EDIT | Allows to submit new files. If one does not have VIEW permission this permission will also grant the ability to view the document list. |
-| VIEW | This permission is required to view the document list. |
+|:-----------------:|--------------:|
+| EDIT | Allows to submit new files. If one does not have _VIEW_ permission, this permission will also grant the ability to view the document list. |
+| VIEW |This permission is required to view the document list. | 
+
 
  
 ## Examples
