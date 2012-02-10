@@ -5,14 +5,16 @@ This widget provides user list from LDAP V3 directory service. This implementati
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
+| bpmVariableName | String | True | | The name of the variabe that should be used to bind the result. |
 | descriptionAttr | String | False | cn | LDAP entry attribute used to obtain user description. If no attribute is given or the attribute does not exist, _loginAttr_ will be used as description. |
-| ip | String | True | | LDAP server ip. |
+| ip | String | True |- | LDAP server ip. |
 | loginAttr | String | False | uid | LDAP entry attribute used to obtain user login. |
-| loginDN | String | True | | LDAP server user login. |
-| password | String | True | | LDAP server user password. |
-| port | Integer | True | | LDAP server port. |
+| loginDN | String | True |- | LDAP server user login. |
+| password | String | True |- | LDAP server user password. |
+| port | Integer | True |- | LDAP server port. |
 | required | Boolean | False | False | If set to true, one will be required to select user from the list. |
-| searchBase | String | False | | The base distinguished name to search from. |
+| roleInProcess | String | True |- | Role in process to which the selected user should be assigned. |
+| searchBase | String | False |- | The base distinguished name to search from. |
 | searchFilter | String | False | (objectClass=inetOrgPerson) | The search filter specifying the search criteria. |
 
 
