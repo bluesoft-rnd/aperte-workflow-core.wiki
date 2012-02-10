@@ -1,1 +1,1 @@
-<sub>Aperte Workflow 2012 | [[http://www.aperteworkflow.org]]</sub>
+<sub>Aperte Workflow<br/>[[http://www.aperteworkflow.org]]</sub>
