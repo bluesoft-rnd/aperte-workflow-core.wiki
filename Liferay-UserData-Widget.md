@@ -26,9 +26,10 @@ This widget provides user list from Liferay database by using the [UserService](
         <config.ProcessStateWidgetPermission priviledgeName="EDIT" roleName=".*"/>
     </permissions>
     <attributes>
+        <config.ProcessStateWidgetAttribute name="bpmVariableName" value="myVar"/>
+        <config.ProcessStateWidgetAttribute name="roleInProcess" value="owner"/>
         <config.ProcessStateWidgetAttribute name="roleName" value="analyst"/>
         <config.ProcessStateWidgetAttribute name="caption" value="Analyst"/>
-        <config.ProcessStateWidgetAttribute name="required" value="false"/>
         <config.ProcessStateWidgetAttribute name="comment" value="This widget does nothing, except showing 
                 us integration with Liferay - fetching users list. The select user's login will be available 
                 to the BPM engine."/>
