@@ -5,7 +5,9 @@ This widget provides user list from Liferay database by using the [UserService](
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
+| bpmVariableName | String | True | | The name of the variabe that should be used to bind the result. |
 | roleName | String | True | User | The name of the user role. |
+| roleInProcess | String | True | | Role in process to which the selected user should be assigned. |
 | required | Boolean | False | False | If set to true, one will be required to select user from the list.
 
 
