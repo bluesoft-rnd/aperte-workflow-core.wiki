@@ -16,16 +16,20 @@ To keep the modeler workspace organized one should use folders. This article ass
 3. Navigate to the folder by either using the tree on the left or double clicking its icon.
 
 ## Creating new BPMN process diagram
-
-1.  Make sure you are inside the directory created in previous step or otherwise your diagram is not going to be saved there. 
-2. From the explorer menu select ```New > Business Process Diagram (BPMN 2.0) for Aperte Workflow```.
-3. Now new tab or window with process [Editor](Aperte-Workflow-Modeler-Editor-window) is going to be opened. This may vary depending on your web browser type and settings. If it didn't happen, please make sure that your web browser is not blocking popup windows.
+Here you are going to create the process diagram and preserve it under the workspace. Actual BPMN modeling is going to happen in next section. __Make sure__ that in Explorer you are inside the directory created in the previous step or otherwise your diagram is not going to be saved there.
+ 
+1. From the Explorer menu select ```New > Business Process Diagram (BPMN 2.0) for Aperte Workflow```.
+2. Now new tab or window with process [Editor](Aperte-Workflow-Modeler-Editor-window) is going to be opened. This may vary depending on your web browser type and settings. If it didn't happen, please make sure that your web browser is not blocking popup windows.
 3. Although the diagram is still fresh and empty save it by clicking the save icon from the Editor top menu. 
 [[/images/modeler/step-by-step/save-process-diagram-button.png|frame]]
 4. Provide the process diagram name ```my-process-diagram``` and suitable description
 [[/images/modeler/step-by-step/save-process-diagram-popup.png|frame]]
 5. Go back to Explorer window and navigate to ```my-modeler-sample``` folder. You should see a new file entitled  ```my-process-diagram```. If during that you are asked by a popup to refresh the view, confirm. Otherwise manual refresh may be required to see your changes.
 [[/images/modeler/step-by-step/save-process-diagram-explorer.png|frame]]
+
+
+## Creating basic process structure
+
 
 
 ## Adding user steps
