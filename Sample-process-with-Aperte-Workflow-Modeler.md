@@ -9,9 +9,7 @@ This tutorial assumes that one have already installed and configured Aperte Work
 
 ## Setting up workspace
 1. From the Explorer menu select ```New > Folder```. 
-
 [[/images/modeler/step-by-step/new-workspace-folder.png]]
-  
 2. When asked about the directory name, type in ```my-modeler-sample```. 
 
 
