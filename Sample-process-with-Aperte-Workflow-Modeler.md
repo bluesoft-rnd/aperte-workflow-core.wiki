@@ -1,18 +1,20 @@
-The goal of this article is to sum up all required steps for creating and deploy Aperte Workflow process with [[Aperte Workflow Modeler]].
+The goal of this article is to sum up all required steps for creating and deploy Aperte Workflow process with [[Aperte Workflow Modeler]]. When writing it down we tried to split everything into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
 
 
 ## Prerequisites
-This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with Aperte Workflow Modeler. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]], and in fact this article was prepared by using that kind of bundle. 
+This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
 
 
 ## Authenticating 
 1. Navigate to the Aperte Workflow Modeler webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
-2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. User Name: joebloggs, Password: test.
+2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. 
+    * User Name: joebloggs 
+    * Password: test
 [[/images/modeler/step-by-step/authentication.png|frame]]  
 
 
 ## Setting up workspace
-To keep the modeler workspace organized one should use folders. This article assumes that a separate folder is going to be created to store entire work.
+To keep the modeler workspace organized one should use folders. This article assumes that a separate folder is going to be created to store entire work performed later.
 
 1. From the [Explorer](Aperte-Workflow-Modeler-Explorer-window) menu select ```New > Folder```. 
 [[/images/modeler/step-by-step/new-workspace-folder.png|frame]]
@@ -21,7 +23,7 @@ To keep the modeler workspace organized one should use folders. This article ass
 
 
 ## Creating new BPMN 2.0 process diagram
-Here you are going to create the process diagram and preserve it under the workspace. Actual BPMN modeling is going to happen in next section. __Make sure__ that in Explorer you are inside the directory created in the previous step or otherwise your diagram is not going to be saved there.
+This section addresses creating the process diagram and preserving it under the workspace. Actual development is going to happen later. Before you begin, __make sure__ that in Explorer you are inside the directory created in the previous step or otherwise your diagram is not going to be saved there.
  
 1. From the Explorer menu select ```New > Business Process Diagram (BPMN 2.0) for Aperte Workflow```.
 2. Now new tab or window with process [Editor](Aperte-Workflow-Modeler-Editor-window) is going to be opened. This may vary depending on your web browser type and settings. If it didn't happen, please make sure that your web browser is not blocking popup windows.
@@ -34,7 +36,7 @@ Here you are going to create the process diagram and preserve it under the works
 
 
 ## Creating basic process structure
-Here we are going to create basic process model using the BPMN 2.0 notation. Aperte Workflow specific settings are going to be addressed later.
+This part shows how to set up simple process model using the BPMN 2.0 notation. The example is pretty easy and consist only of few basic elements and does not introduce any Aperte Workflow specific settings, which are going to be addressed later.
 
 1. From the Editor Shape Repository palette [drag and drop](Aperte-Workflow-Modeler-Editor-window#wiki-adding-elements-from-the-shape-repository) ```Start Event``` element.
 2. Name it ```start```. This can be done either by double-clicking the element or by [editing element attributes](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes).
@@ -46,20 +48,32 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
     * ```Task``` with name ```review-data```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
-6. Although this model is not exactly valid BPMN 2.0 definition, because there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism, jBPM v4 in fact allows that kind of construct. We brake the BPMN 2.0 rules here a little, so you can see how custom action buttons can be used inside the GUI definition.
+6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules here, so you can see how custom action buttons can be used inside the user task GUI definition.
+7. Make sure to save the process diagram.
 
 
-## Defining the task assignment
-First we need to define proper assignment for the tasks. The ```input-data``` task, as first step in the process, is something naturally assigned to its creator. For the ```review-data``` task however, we are going to use a task queue.
+## Defining task assignment
+The ```input-data``` task, as starting point in the process, is something naturally assigned to its creator. For the ```review-data``` task however, we are going to use a task queue which allows users in particular role to claim and solve tasks.
 
 1. Open the [[Aperte Process Editor]] from the top menu by clicking its icon.
-2. Navigate to the ```Process Queues``` tab.
+2. Switch to the ```Process Queues``` tab.
 [[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]]
-3. Create new queue with name ```review_data_queue```.
+3. Create new queue with name ```review-data-queue```.
 4. Provide meaningful description for the queue, e.g. _Data to review_.
-5. Assign the _Administrator_ role with _browsing allowed_ option _selected_. 
+5. Assign only the _Administrator_ role with _browsing allowed_ option _selected_. 
 6. The queue definition should now look like that that.
-[[/images/modeler/step-by-step/apterte-process-editor-review-queue.png|frame]]
+[[/images/modeler/step-by-step/aperte-process-editor-review-queue.png|frame]]
+7. Save your work by pressing the ```Save``` button. That also closes the Aperte Process Editor.
+8. Open the [[Aperte Step Editor]] on the ```input-data``` task. 
+9. Switch to ```Assignment``` tab.
+10. In the ```Assignee``` parameter type the value ```#{initiator}```. This will assign the task to its creator. 
+11. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
+12. Open the [[Aperte Step Editor]] on the ```review-data``` task.
+13. Switch to ```Assignment``` tab.
+14. In the ```Candidate-group``` parameter type the value ```review-data-queue```. That is the name of the queue that was created in step 3.
+15. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
+16. Make sure to save the process diagram.
+
 
 
 ## Defining the user GUI
