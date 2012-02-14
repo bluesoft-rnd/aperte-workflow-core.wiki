@@ -24,7 +24,7 @@ To keep the modeler workspace organized one should use folders. This article ass
 [[/images/modeler/step-by-step/save-process-diagram-button.png|frame]]
 4. Provide the process diagram name ```my-process-diagram``` and suitable description
 [[/images/modeler/step-by-step/save-process-diagram-popup.png|frame]]
-5. Go back to Explorer window. You should see the new diagram icon as show below. If you are asked to refresh the view, confirm. Otherwise manual refresh may be required.
+5. Go back to Explorer window and navigate to ```my-modeler-sample```. You should see a new file entitled ```my-process-diagram```. If you are asked by a popup to refresh the view, confirm. Otherwise manual refresh may be required.
 [[/images/modeler/step-by-step/save-process-diagram-explorer.png|frame]]
 
 
