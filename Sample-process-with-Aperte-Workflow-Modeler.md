@@ -66,16 +66,16 @@ should now look like that:
 4. For the ```Definition of the widget``` attribute navigate to Hierarchy Editor tab. The goal would be to create a simple form when user can insert his first and last name. To achieve this insert ```FormWidgetElement``` and two ```InputWidgetElement``` to create following structure:
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
 
-5. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit`` when done.
+5. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Spacing: selected
 
-6. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit`` when done.
+6. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: firstName
     * Caption: First Name
     * Max Length: 40
     * Width: 100%
 
-7. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit`` when done.
+7. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: lastName
     * Caption: Last Name
     * Max Length: 80
