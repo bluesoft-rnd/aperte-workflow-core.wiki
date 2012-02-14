@@ -105,6 +105,8 @@ should now look like that:
 14. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
     * Asignee: #{initiator}
 
+15. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task definition. 
+[[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
 
 ## Defining automatic steps attributes
 So far the process contained only human tasks. This is rarely the case in real world as most of the work is automated.
