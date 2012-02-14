@@ -108,6 +108,14 @@ should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
 
 
+## Defining to review sequence flow
+Because this sequence flow starts in user task with custom GUI definition it's important to define some additional parameters with [[Aperte Action Editior]].
+
+1. Open the Aperte Action Editor on the ```to review``` sequence flow.
+[[/images/modeler/step-by-step/aperte-action-editor-input-save.png|frame]]
+2. 
+
+
 ## Defining review-data user task
 
 
