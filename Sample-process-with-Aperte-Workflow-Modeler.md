@@ -44,12 +44,11 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
 5. Add additional elements and connect them together to create the following model. Make sure that every used ```Sequence Flow``` is named. If you need to change its shape use [dockers](Sequence-flow#wiki-working-with-dockers).
 [[/images/modeler/step-by-step/process-definition-empty-bpm.png|frame]]
     * ```Task``` with name ```review-data```
-    * ```Data-based exclusive (XOR) gateway``` with name ```review-decide```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
 
 
-## Defining user tasks attributes
+## Defining input-data user task
 User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
 
 1. Open the Aperte Step Editor on the ```input-data``` task.
@@ -108,7 +107,11 @@ should now look like that:
 15. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task definition. 
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
 
-## Defining automatic steps attributes
+
+## Defining review-data user task
+
+
+## Defining echo-data automatic task
 So far the process contained only human tasks. This is rarely the case in real world as most of the work is automated.
 
 
