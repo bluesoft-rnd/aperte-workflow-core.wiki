@@ -57,9 +57,9 @@ First we need to define proper assignment for the tasks. The ```input-data``` ta
 [[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]]
 3. Create new queue with name ```review_data_queue```.
 4. Provide meaningful description for the queue, e.g. _Data to review_.
-5. Assign the _Administrator_ role with _browsing allowed_ option _selected_. Now the queue should look like
-that.
-[[/images/modeler/step-by-step/apterte-process-editor-review-queue.png|frame]
+5. Assign the _Administrator_ role with _browsing allowed_ option _selected_. 
+6. The queue definition should now look like that that.
+[[/images/modeler/step-by-step/apterte-process-editor-review-queue.png|frame]]
 
 
 ## Defining the user GUI
