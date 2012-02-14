@@ -42,6 +42,7 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
     * ```Data-based exclusive (XOR) gateway``` with name ```review-decide```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
+
 Make sure that every used ```Sequence Flow``` is named. If you need to change its shape use [dockers](Sequence-flow#wiki-working-with-dockers).
 
 
