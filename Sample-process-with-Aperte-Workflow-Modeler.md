@@ -59,11 +59,15 @@ User tasks require GUI to be rendered to the user. We are going to provide the G
 should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-step-structure.png|frame]]
 
-3. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. Provide the following attributes:
+3. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
     * Caption: User Data
     * Comment: Please provide your user data. They are going to be reviewed later.
 
-4. 
+4. For the ```Definition of the widget``` attribute navigate to Hierarchy Editor tab. Insert ```FormWidgetElement``` and two ```InputWidgetElements``` to create following structure
+[[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
+
+
+ 
 
 
 
