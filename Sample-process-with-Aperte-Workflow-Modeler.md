@@ -1,10 +1,15 @@
+The goal of this article is to sum up all required steps for creating and deploy Aperte Workflow process with [[Aperte Workflow Modeler]].
+
+
 ## Prerequisites
 This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with Aperte Workflow Modeler. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]], and in fact this article was prepared by using that kind of bundle. 
+
 
 ## Authenticating 
 1. Navigate to the Aperte Workflow Modeler webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
 2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. User Name: joebloggs, Password: test.
 [[/images/modeler/step-by-step/authentication.png|frame]]  
+
 
 ## Setting up workspace
 To keep the modeler workspace organized one should use folders. This article assumes that a separate folder is going to be created to store entire work.
@@ -44,14 +49,18 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
     * ```End Event``` with name ```end```
 
 
+## Defining user tasks attributes
+User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
+
+1. Open the Aperte Step Editor on the ```input-data``` task.
 
 
+## Defining automatic steps attributes
+So far the process contained only human tasks. This is rarely the case in real world.
 
-## Adding user steps
 
-## Adding automatic steps
+## Defining process attributes
 
-## Setting permissions attributes
 
 ## Internationalization
 
