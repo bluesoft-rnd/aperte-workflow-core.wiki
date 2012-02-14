@@ -24,12 +24,12 @@ Sequence flow is an element on the process diagram, used to connect two other el
 <a name="working-with-dockers"></a>
 ### Working with dockers
 
-1. Click _Add a docker to an edge_ from top menu.
+1. Click _Add a Docker to an edge_ button from top menu.
 [[/images/modeler/constructs/sequence-flow-add-docker.png|frame|align=center|alt=Selecting add docker option]]
 2. Click on desired sequence flow. Do notice that now a new, red dot appears in the place that was clicked.
 [[/images/modeler/constructs/sequence-flow-red-docker.png|frame|align=center|alt=Red docker symbol on existing sequence flow]]
 3. Click on the red dot and drag it somewhere. That way you can influence the sequence flow shape.
-
+4. If you want to remove the docker use the _Delete a Docker_ button from the top menu.
 
 ### Working with Aperte Action Editor
 
