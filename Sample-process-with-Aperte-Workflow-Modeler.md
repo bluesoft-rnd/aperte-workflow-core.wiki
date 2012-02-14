@@ -46,10 +46,23 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
     * ```Task``` with name ```review-data```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
-6. Although this model is not exactly valid BPMN 2.0 defnition (because there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision), jBPM v4 allows that kind of construct. We brake the BPMN 2.0 rules here a little, so you can see how custom action buttons can be used inside the GUI definition.
+6. Although this model is not exactly valid BPMN 2.0 definition, because there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism, jBPM v4 in fact allows that kind of construct. We brake the BPMN 2.0 rules here a little, so you can see how custom action buttons can be used inside the GUI definition.
 
-<a name="defining-input-data-user-task"></a>
-## Defining input-data user task
+
+## Defining the task assignment
+First we need to define proper assignment for the tasks. The ```input-data``` task, as first step in the process, is something naturally assigned to its creator. For the ```review-data``` task however, we are going to use a task queue.
+
+1. Open the [[Aperte Process Editor]] from the top menu by clicking its icon.
+2. Navigate to the ```Process Queues``` tab.
+[[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]
+3. Create new queue with name ```review_data_queue```.
+4. Provide meaningful description for the queue, e.g. _Data to review_.
+5. Assign the _Administrator_ role with _browsing allowed_ option _selected_. Now the queue should look like
+that.
+[[/images/modeler/step-by-step/apterte-process-editor-review-queue.png|frame]
+
+
+## Defining the user GUI
 User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
 
 1. Open the Aperte Step Editor on the ```input-data``` task.
