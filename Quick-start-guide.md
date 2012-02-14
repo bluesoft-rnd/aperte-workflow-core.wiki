@@ -21,10 +21,13 @@ Please note, that it is advised, to configure datasources and connection pool fo
 3. Make sure nothing runs on local port 8080.
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
 5. Navigate to [[http://localhost:8080]].
+6. Log in to Liferay Portal. The default username is: **test@liferay.com** and password is: **test**.
+7. You can create pages using menu on top of the portal site or add Aperte Workflow portlets.
+8. To access Aperte Workflow Modeler - please navigate to [[http://localhost:8080/modeler-0.1]]. Modeler uses Liferay API to authenticate users by screen name, so the default username for modeler is **joebloggs** and password is **test**.
 
 ### Credentials
 
-To log in use default Liferay Portal credentials.
+To log in use default Liferay Portal credentials. Please use **test@liferay.com**/**test** to log in to Liferay Portal and **joebloggs**/**test** to access the Modeler.
 
 |**User name**|**User email**|**Password**|**Role**|
 |:------------|:-------------|:-----------|:-------|
