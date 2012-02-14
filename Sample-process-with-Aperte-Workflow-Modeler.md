@@ -59,28 +59,39 @@ User tasks require GUI to be rendered to the user. We are going to provide the G
 should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-step-structure.png|frame]]
 
-3. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
+3. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
+[[/images/modeler/step-by-step/advanced-data-block-attributes.png|frame]]
+
+4. Provide value for the following attributes:
     * Caption: User Data
     * Comment: Please provide your user data. They are going to be reviewed later.
 
-4. For the ```Definition of the widget``` attribute navigate to Hierarchy Editor tab. The goal would be to create a simple form when user can insert his first and last name. To achieve this insert ```FormWidgetElement``` and two ```InputWidgetElement``` to create following structure:
+5. For the ```Definition of the widget``` attribute navigate to Hierarchy Editor tab. The goal is to create a simple input form when user can type in his first and last name. To achieve this insert ```FormWidgetElement``` and two ```InputWidgetElement``` as show below.
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
 
-5. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
-    * Spacing: selected
+6. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+    * Spacing: _selected_
 
-6. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+7. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: firstName
     * Caption: First Name
     * Max Length: 40
+    * Required: _selected_
     * Width: 100%
 
-7. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+8. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: lastName
     * Caption: Last Name
     * Max Length: 80
+    * Required: _selected_
     * Width: 100%
 
+9. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
+[[/images/modeler/step-by-step/advanced-data-block-permissions.png|frame]]
+
+10. Now when done with ```Advanced Data Block``` widget click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
+    * Caption: User Data
+    * Comment: Please provide your user data. They are going to be reviewed later.
  
 
 
