@@ -22,8 +22,10 @@ To keep the modeler workspace organized one should use folders. This article ass
 3. Now new tab or window with process [Editor](Aperte-Workflow-Modeler-Editor-window) is going to be opened. This may vary depending on your web browser type and settings. If it didn't happen, please make sure that your web browser is not blocking popup windows.
 3. Although the diagram is still fresh and empty save it by clicking the save icon from the Editor top menu. 
 [[/images/modeler/step-by-step/save-process-diagram-button.png|frame]]
-4. Provide the process diagram name and short description
+4. Provide the process diagram name ```my-process-diagram``` and suitable description
 [[/images/modeler/step-by-step/save-process-diagram-popup.png|frame]]
+5. Go back to Explorer window. You should see the new diagram icon as show below. If you are asked to refresh the view, confirm. Otherwise manual refresh may be required.
+[[/images/modeler/step-by-step/save-process-diagram-explorer.png|frame]]
 
 
 ## Adding user steps
