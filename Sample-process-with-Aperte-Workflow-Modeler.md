@@ -1,6 +1,6 @@
 The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Workflow Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
 
-To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case scenario and requirements, which should not be in scope of this article.
+To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case and its requirements, which should not be in scope of this article.
 
 ===================================
 == Insert process here when done ==
@@ -141,7 +141,7 @@ User tasks require GUI to allow necessary human interaction. This section explai
 25. Make sure to save the process diagram.
 
 ===================================
-===================================
+=== Up to here done ===
 ===================================
 
 ## Define the sequence flows
