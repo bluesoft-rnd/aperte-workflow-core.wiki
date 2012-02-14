@@ -23,8 +23,8 @@ Shape repository serves as primary way for adding new symbols to the diagram.
 [[/images/modeler/screenshots/modeler-editor-adding-from-shape-repository.png|alt=Dragging the element from the shape repository|frame|align=center]]
 
 
-<a name="adding-the-elements-from-the-shortcut-menu"></a>
-## Adding the elements from the shortcut menu
+<a name="adding-elements-from-the-shortcut-menu"></a>
+## Adding elements from the shortcut menu
 
 Shortcut menu provides a slightly different approach for working with the process diagram elements.
 
