@@ -70,6 +70,7 @@ should now look like that:
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
 
 6. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+    * Is full size: _selected_
     * Spacing: _selected_
 
 7. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
@@ -97,13 +98,12 @@ should now look like that:
 
 12. Again switch to ```Permissions``` tab, now for ```Process Comments``` widget. Again select the ```.*``` role for both the permissions.
 
-13. Now you are done with defining the GUI for the ```input-data``` step. Switch to ```State definition``` tab and provide following value
+13. Now you are done with defining the GUI for the ```input-data``` step. Switch to ```State definition``` tab and provide following values
 [[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
     * Description: Input Data Step
 
- 
-
-
+14. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
+    * Asignee: #{initiator}
 
 
 ## Defining automatic steps attributes
