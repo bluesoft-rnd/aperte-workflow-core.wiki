@@ -36,14 +36,14 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
 3. Using newly created start event element [shortcut menu](Aperte-Workflow-Modeler-Editor-window#wiki-adding-elements-from-the-shortcut-menu) create new ```Task```. Name it ```input-data```.
 4. Name the ```Sequence Flow``` between those two elements ```to input```. Your process diagram should look like that now:
 [[/images/modeler/step-by-step/process-definition-first-elements.png|frame]]
-5. Create additional elements and connect them together to create the following model
+5. Add additional elements and connect them together to create the following model. Make sure that every used ```Sequence Flow``` is named. If you need to change its shape use [dockers](Sequence-flow#wiki-working-with-dockers).
 [[/images/modeler/step-by-step/process-definition-empty-bpm.png|frame]]
     * ```Task``` with name ```review-data```
     * ```Data-based exclusive (XOR) gateway``` with name ```review-decide```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
 
-Make sure that every used ```Sequence Flow``` is named. If you need to change its shape use [dockers](Sequence-flow#wiki-working-with-dockers).
+
 
 
 
