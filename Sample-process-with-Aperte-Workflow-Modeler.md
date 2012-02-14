@@ -112,9 +112,13 @@ should now look like that:
 Because this sequence flow starts in user task with custom GUI definition it's important to define some additional parameters with [[Aperte Action Editior]].
 
 1. Open the Aperte Action Editor on the ```to review``` sequence flow.
-[[/images/modeler/step-by-step/aperte-action-editor-input-save.png|frame]]
-2. 
-
+[[/images/modeler/step-by-step/aperte-action-editor-open.png|frame]]
+2. Select the ```Default``` button type
+3. For the selected button type provide the following attributes:
+    * Description: Process to review
+    * Label: Submit
+    * Priority: 10
+4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
 
 ## Defining review-data user task
 
