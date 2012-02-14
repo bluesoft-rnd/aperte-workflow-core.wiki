@@ -96,7 +96,7 @@ should now look like that:
     * Caption: Process Comments
     * Comment: This is a place when one can insert own comments.
 
-12. Again switch to ```Permissions``` tab, now for ```Process Comments``` widget. Again select the ```.*``` role for both the permissions.
+12. Again switch to ```Permissions``` tab, now for ```Process Comments``` widget. Again select the ```.*``` role for all the permissions.
 
 13. Now you are done with defining the GUI for the ```input-data``` step. Switch to ```State definition``` tab and provide following values
 [[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
