@@ -4,19 +4,27 @@ This tutorial assumes that one have already installed and configured Aperte Work
 ## Authenticating 
 1. Navigate to the Aperte Workflow Modeler webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
 2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. User Name: joebloggs, Password: test.
-
-[[/images/modeler/step-by-step/authentication.png]]  
+[[/images/modeler/step-by-step/authentication.png|frame]]  
 
 ## Setting up workspace
-1. From the Explorer menu select ```New > Folder```. 
-[[/images/modeler/step-by-step/new-workspace-folder.png]]
-2. When asked about the directory name, type in ```my-modeler-sample```. 
+To keep the modeler workspace organized one should use folders. This article assumes that a separate folder is going to be created to store entire work.
 
+1. From the [Explorer](Aperte-Workflow-Modeler-Explorer-window) menu select ```New > Folder```. 
+[[/images/modeler/step-by-step/new-workspace-folder.png|frame]]
 
+2. When asked about the directory name, type in ```my-modeler-sample``` and press ```OK```. 
+3. Navigate to the folder by either using the tree on the left or double clicking its icon.
 
-## Creating new process diagram
+## Creating new BPMN process diagram
 
-## Saving process diagram
+1.  Make sure you are inside the directory created in previous step or otherwise your diagram is not going to be saved there. 
+2. From the explorer menu select ```New > Business Process Diagram (BPMN 2.0) for Aperte Workflow```.
+3. Now new tab or window with process [Editor](Aperte-Workflow-Modeler-Editor-window) is going to be opened. This may vary depending on your web browser type and settings. If it didn't happen, please make sure that your web browser is not blocking popup windows.
+3. Although the diagram is still fresh and empty save it by clicking the save icon from the Editor top menu. 
+[[/images/modeler/step-by-step/save-process-diagram-button.png|frame]]
+4. Provide the process diagram name and short description
+[[/images/modeler/step-by-step/save-process-diagram-popup.png|frame]]
+
 
 ## Adding user steps
 
