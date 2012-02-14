@@ -13,7 +13,7 @@ The editor window is split into four main functional areas:
 All of those areas are visible below:
 [[/images/modeler/screenshots/modeler-editor-window.png|alt=The editor window|frame|align=center]]
 
-
+<a name="adding-elements-from-the-shape-repository"></a>
 ## Adding elements from the shape repository
 
 Shape repository serves as primary way for adding new symbols to the diagram.
@@ -21,7 +21,7 @@ Shape repository serves as primary way for adding new symbols to the diagram.
 1. Left click on the particular element in the shape repository. While keeping the mouse button pressed drag the new element to desired position.
 [[/images/modeler/screenshots/modeler-editor-adding-from-shape-repository.png|alt=Dragging the element from the shape repository|frame|align=center]]
 
-
+<a name="adding-the-elements-from-the-shortcut-menu"></a>
 ## Adding the elements from the shortcut menu
 
 Shortcut menu provides a slightly different approach for working with the process diagram elements.
