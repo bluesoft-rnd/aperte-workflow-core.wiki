@@ -120,7 +120,33 @@ Because this sequence flow starts in user task with custom GUI definition it's i
     * Priority: 10
 4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
 
+
 ## Defining review-data user task
+
+
+
+## Defining to echo sequence flow
+This sequence flow is almost exactly the same as ```to review```.
+
+1. Open the Aperte Action Editor on the ```to echo``` sequence flow.
+2. Select the ```Default``` button type
+3. For the selected button type provide the following attributes:
+    * Description: Accept and process to echo
+    * Label: Accept
+    * Priority: 10
+4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
+
+
+## Defining back to input sequence flow
+Unlike other flow this one uses different button type.
+
+1. Open the Aperte Action Editor on the ```to echo``` sequence flow.
+2. Select the ```CommentButton``` button type
+3. For the selected button type provide the following attributes:
+    * Description: Reject and process to input
+    * Label: Reject
+    * Priority: 20
+4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
 
 
 ## Defining echo-data automatic task
