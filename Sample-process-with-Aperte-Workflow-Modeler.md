@@ -1,7 +1,10 @@
 The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Workflow Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
 
-To keep the tutorial clear we decided on using a very, very simple and short business process definition. This, on one hand is enough to bring up and explain essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case.
+To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case scenario and requirements, which should not be in scope of this article.
 
+===================================
+== Insert process here when done ==
+===================================
 
 ## Prerequisites
 This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
@@ -137,7 +140,9 @@ User tasks require GUI to allow necessary human interaction. This section explai
 24. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
 25. Make sure to save the process diagram.
 
-============================================================
+===================================
+===================================
+===================================
 
 ## Define the sequence flows
 Because some sequence flows start in user tasks one needs to additional parameters with [[Aperte Action Editor]] which are going to influence the GUI.
