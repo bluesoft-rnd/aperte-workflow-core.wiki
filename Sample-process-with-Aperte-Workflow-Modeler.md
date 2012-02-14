@@ -11,11 +11,11 @@ To keep the modeler workspace organized one should use folders. This article ass
 
 1. From the [Explorer](Aperte-Workflow-Modeler-Explorer-window) menu select ```New > Folder```. 
 [[/images/modeler/step-by-step/new-workspace-folder.png|frame]]
-
 2. When asked about the directory name, type in ```my-modeler-sample``` and press ```OK```. 
 3. Navigate to the folder by either using the tree on the left or double clicking its icon.
 
-## Creating new BPMN process diagram
+
+## Creating new BPMN 2.0 process diagram
 Here you are going to create the process diagram and preserve it under the workspace. Actual BPMN modeling is going to happen in next section. __Make sure__ that in Explorer you are inside the directory created in the previous step or otherwise your diagram is not going to be saved there.
  
 1. From the Explorer menu select ```New > Business Process Diagram (BPMN 2.0) for Aperte Workflow```.
@@ -29,7 +29,10 @@ Here you are going to create the process diagram and preserve it under the works
 
 
 ## Creating basic process structure
+Here we are going to create basic process model using the BPMN 2.0 notation. Aperte Workflow specific settings are going to be addressed later.
 
+1. From the Editor Shape Repository palette [drag and drop](Aperte-Workflow-Modeler-Editor-window#wiki-adding-elements-from-the-shape-repository) ```Start Event``` element.
+2. Name it ```start```. This can be done either by double-clicking the element or by [editing element attributes](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes).
 
 
 ## Adding user steps
