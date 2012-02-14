@@ -1,4 +1,6 @@
-The goal of this article is to sum up all required steps for creating and deploy Aperte Workflow process with [[Aperte Workflow Modeler]]. When writing it down we tried to split everything into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
+The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Workflow Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
+
+To keep the tutorial clear we decided on using a very, very simple and short business process definition. This, on one hand is enough to bring up and explain essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case.
 
 
 ## Prerequisites
