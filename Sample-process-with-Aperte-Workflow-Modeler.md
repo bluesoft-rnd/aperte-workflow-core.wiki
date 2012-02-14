@@ -122,6 +122,8 @@ Because this sequence flow starts in user task with custom GUI definition it's i
 
 
 ## Defining review-data user task
+1. Open the Aperte Step Editor on the ```review-data``` task.
+2. Start by defining excatly 
 
 
 
