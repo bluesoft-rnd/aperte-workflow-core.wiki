@@ -69,66 +69,56 @@ The ```input-data``` task, as starting point in the process, is something natura
 10. In the ```Assignee``` parameter type the value ```#{initiator}```. This will assign the task to its creator. 
 11. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
 12. Open the [[Aperte Step Editor]] on the ```review-data``` task.
+[[/images/modeler/step-by-step/aperte-step-editor-input-open.png|frame]]
 13. Switch to ```Assignment``` tab.
 14. In the ```Candidate-group``` parameter type the value ```review-data-queue```. That is the name of the queue that was created in step 3.
 15. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
 16. Make sure to save the process diagram.
 
 
-
-## Defining the user GUI
-User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
+## Defining the user interface for the human tasks
+User tasks require GUI to be rendered to the human resources. This section explains how to construct the GUI with the [[Aperte Step Editor]] and how to customize actions inside the GUI with the [[Aperte Action Editor]]. 
 
 1. Open the Aperte Step Editor on the ```input-data``` task.
-[[/images/modeler/step-by-step/aperte-step-editor-input-open.png|frame]]
-
-2. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. Then drag new ```Advanced Data Block``` and ```Process Comments``` widget to the ```Vertical Layout```. The step hierarchy for widgets
-should now look like that:
+2. Switch to ```User Interface Definition``` tab.
+3. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. Then drag new ```Advanced Data Block``` and ```Process Comments``` widgets to the ```Vertical Layout```, creating tree structure. The widget hierarchy in the step should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-step-structure.png|frame]]
-
-3. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
+4. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
 [[/images/modeler/step-by-step/advanced-data-block-attributes.png|frame]]
-
-4. Provide value for the following attributes:
+5. Provide value for the following attributes:
     * Caption: User Data
     * Comment: Please provide your user data. They are going to be reviewed later.
-
-5. For the ```Definition of the widget``` attribute navigate to Hierarchy Editor tab. The goal is to create a simple input form when user can type in his first and last name. To achieve this insert ```FormWidgetElement``` and two ```InputWidgetElement``` as show below.
+6. For the ```Definition of the widget``` attribute navigate to ```Hierarchy Editor``` tab. The goal is to create a simple input form when user can type in his first and last name. To achieve this insert ```FormWidgetElement``` and two ```InputWidgetElement``` inside it. The result is show below:
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
-
-6. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+7. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Is full size: _selected_
     * Spacing: _selected_
-
-7. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+8. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: firstName
     * Caption: First Name
     * Max Length: 40
     * Required: _selected_
     * Width: 100%
-
-8. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+9. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: lastName
     * Caption: Last Name
     * Max Length: 80
     * Required: _selected_
     * Width: 100%
-
-9. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
+10. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
 [[/images/modeler/step-by-step/advanced-data-block-permissions.png|frame]]
-
-10. For both ```VIEW``` and ```EDIT``` permissions select the ```.*``` role, granting all the users necessary permissions to interact with the widget.
-
-11. Now when done with ```Advanced Data Block``` widget, click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
+11. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the widget.
+11. Now when done with ```Advanced Data Block``` widget, click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. 
+12. Provide value for the following attributes:
     * Caption: Process Comments
     * Comment: This is a place when one can insert own comments.
-
-12. Again switch to ```Permissions``` tab, now for ```Process Comments``` widget. Again select the ```.*``` role for all the permissions.
-
-13. Now you are done with defining the GUI for the ```input-data``` step. Switch to ```State definition``` tab and provide following values
+13. Switch to ```Permissions``` tab for ```Process Comments``` widget. 
+14. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the widget.
+15. You are done with the widgets now, however there is still one more thing to do.
+16. Switch to ```State definition``` tab and provide following values
 [[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
     * Description: Input Data Step
-
+    * Commentary: Please enter your user data.
 14. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
     * Asignee: #{initiator}
 
@@ -136,8 +126,8 @@ should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
 
 
-## Defining to review sequence flow
-Because this sequence flow starts in user task with custom GUI definition it's important to define some additional parameters with [[Aperte Action Editor]].
+## Define the sequence flows
+Because some sequence flows start in user tasks one needs to additional parameters with [[Aperte Action Editor]] which are going to influence the GUI.
 
 1. Open the Aperte Action Editor on the ```to review``` sequence flow.
 [[/images/modeler/step-by-step/aperte-action-editor-open.png|frame]]
