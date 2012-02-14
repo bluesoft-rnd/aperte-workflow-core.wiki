@@ -119,11 +119,19 @@ User tasks require GUI to be rendered to the human resources. This section expla
 [[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
     * Description: Input Data Step
     * Commentary: Please enter your user data.
-14. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
+17. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
     * Asignee: #{initiator}
-
-15. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task definition. 
+18. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task GUI definition. 
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
+19. Open the Aperte Step Editor on the ```review-data``` task.
+20. Defining exactly the same GUI as earlier in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
+    * In both the ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
+    * For every used widget on the ```Permission``` tab select only the ```Administrator``` role. 
+21. Switch to ```State definition``` tab and provide following values
+    * Description: Review Data Step
+    * Commentary: Provide the review for the submitted data
+22. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
+23. Make sure to save the process diagram.
 
 
 ## Define the sequence flows
@@ -140,17 +148,6 @@ Because some sequence flows start in user tasks one needs to additional paramete
 
 
 ## Defining review-data user task
-1. Open the Aperte Step Editor on the ```review-data``` task.
-2. Defining exactly the same GUI as [earlier](#wiki-defining-input-data-user-task) in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
-    * In both the ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
-    * For every used widget on the ```Permission``` tab select only the ```Administrator``` role. 
-3. Switch to ```State definition``` tab and provide following values
-[[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
-    * Description: Review Data Step
-
-4. Switch to ```Assignment``` tab and type ```data_to_review``` into the candidate group field. This name is going to be used to define the process task queue later.
-
-5. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task definition. 
 
 
 
