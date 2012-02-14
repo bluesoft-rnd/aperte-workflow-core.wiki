@@ -109,7 +109,7 @@ should now look like that:
 
 
 ## Defining to review sequence flow
-Because this sequence flow starts in user task with custom GUI definition it's important to define some additional parameters with [[Aperte Action Editior]].
+Because this sequence flow starts in user task with custom GUI definition it's important to define some additional parameters with [[Aperte Action Editor]].
 
 1. Open the Aperte Action Editor on the ```to review``` sequence flow.
 [[/images/modeler/step-by-step/aperte-action-editor-open.png|frame]]
