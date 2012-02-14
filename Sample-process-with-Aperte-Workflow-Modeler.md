@@ -48,6 +48,7 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
     * ```End Event``` with name ```end```
 6. Although this model is not exactly valid BPMN 2.0 defnition (because there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision), jBPM v4 allows that kind of construct. We brake the BPMN 2.0 rules here a little, so you can see how custom action buttons can be used inside the GUI definition.
 
+<a name="defining-input-data-user-task"></a>
 ## Defining input-data user task
 User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
 
@@ -91,7 +92,7 @@ should now look like that:
 
 10. For both ```VIEW``` and ```EDIT``` permissions select the ```.*``` role, granting all the users necessary permissions to interact with the widget.
 
-11. Now when done with ```Advanced Data Block``` widget click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
+11. Now when done with ```Advanced Data Block``` widget, click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
     * Caption: Process Comments
     * Comment: This is a place when one can insert own comments.
 
@@ -123,7 +124,17 @@ Because this sequence flow starts in user task with custom GUI definition it's i
 
 ## Defining review-data user task
 1. Open the Aperte Step Editor on the ```review-data``` task.
-2. Start by defining excatly 
+2. Defining exactly the same GUI as [earlier](#wiki-defining-input-data-user-task) in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
+    * In both the ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
+    * For every used widget on the ```Permission``` tab select only the ```Administrator``` role. 
+3. Switch to ```State definition``` tab and provide following values
+[[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
+    * Description: Review Data Step
+
+4. Switch to ```Assignment``` tab and type ```data_to_review``` into the candidate group field. This name is going to be used to define the process task queue later.
+
+5. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task definition. 
+
 
 
 
