@@ -53,6 +53,11 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
 User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
 
 1. Open the Aperte Step Editor on the ```input-data``` task.
+[[/images/modeler/step-by-step/aperte-step-editor-input-open.png|frame]]
+
+2. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. Then drag new ```Advanced Data Block``` and ```Process Comments``` widget to the ```Vertical Layout```. The step hierachy for widgets
+should look like that:
+[[/images/modeler/step-by-step/aperte-step-editor-input-step-structure.png|frame]]
 
 
 ## Defining automatic steps attributes
