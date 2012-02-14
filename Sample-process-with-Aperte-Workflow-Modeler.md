@@ -89,9 +89,18 @@ should now look like that:
 9. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
 [[/images/modeler/step-by-step/advanced-data-block-permissions.png|frame]]
 
-10. Now when done with ```Advanced Data Block``` widget click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
-    * Caption: User Data
-    * Comment: Please provide your user data. They are going to be reviewed later.
+10. For both ```VIEW``` and ```EDIT``` permissions select the ```.*``` role, granting all the users necessary permissions to interact with the widget.
+
+11. Now when done with ```Advanced Data Block``` widget click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
+    * Caption: Process Comments
+    * Comment: This is a place when one can insert own comments.
+
+12. Again switch to ```Permissions``` tab, now for ```Process Comments``` widget. Again select the ```.*``` role for both the permissions.
+
+13. Now you are done with defining the GUI for the ```input-data``` step. Switch to ```State definition``` tab and provide following value
+[[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
+    * Description: Input Data Step
+
  
 
 
