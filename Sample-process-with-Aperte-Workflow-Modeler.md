@@ -46,7 +46,7 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
     * ```Task``` with name ```review-data```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
-6. Although this model is not exactly valid BPMN 2.0 defnition (because there should be not more then one outgoing transition from each task and XOR gateway should be used to provide the decision), jBPM v4 allows that kind of construct. We brake the BPMN 2.0 rules here a little, so you can see how custom action buttons can be used inside the GUI definition.
+6. Although this model is not exactly valid BPMN 2.0 defnition (because there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision), jBPM v4 allows that kind of construct. We brake the BPMN 2.0 rules here a little, so you can see how custom action buttons can be used inside the GUI definition.
 
 ## Defining input-data user task
 User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
