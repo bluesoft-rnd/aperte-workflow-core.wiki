@@ -54,7 +54,7 @@ First we need to define proper assignment for the tasks. The ```input-data``` ta
 
 1. Open the [[Aperte Process Editor]] from the top menu by clicking its icon.
 2. Navigate to the ```Process Queues``` tab.
-[[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]
+[[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]]
 3. Create new queue with name ```review_data_queue```.
 4. Provide meaningful description for the queue, e.g. _Data to review_.
 5. Assign the _Administrator_ role with _browsing allowed_ option _selected_. Now the queue should look like
