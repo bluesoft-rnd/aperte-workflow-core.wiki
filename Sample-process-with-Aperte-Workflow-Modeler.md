@@ -55,13 +55,21 @@ User tasks require GUI to be rendered to the user. We are going to provide the G
 1. Open the Aperte Step Editor on the ```input-data``` task.
 [[/images/modeler/step-by-step/aperte-step-editor-input-open.png|frame]]
 
-2. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. Then drag new ```Advanced Data Block``` and ```Process Comments``` widget to the ```Vertical Layout```. The step hierachy for widgets
-should look like that:
+2. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. Then drag new ```Advanced Data Block``` and ```Process Comments``` widget to the ```Vertical Layout```. The step hierarchy for widgets
+should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-step-structure.png|frame]]
+
+3. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. Provide the following attributes:
+    * Caption: User Data
+    * Comment: Please provide your user data. They are going to be reviewed later.
+
+4. 
+
+
 
 
 ## Defining automatic steps attributes
-So far the process contained only human tasks. This is rarely the case in real world.
+So far the process contained only human tasks. This is rarely the case in real world as most of the work is automated.
 
 
 ## Defining process attributes
