@@ -33,7 +33,7 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
 
 1. From the Editor Shape Repository palette [drag and drop](Aperte-Workflow-Modeler-Editor-window#wiki-adding-elements-from-the-shape-repository) ```Start Event``` element.
 2. Name it ```start```. This can be done either by double-clicking the element or by [editing element attributes](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes).
-
+3. Using newly created start event element [shortcut menu](adding-elements-from-the-shortcut-men) created new ```Task```. Name it ```enter-user-data```. 
 
 ## Adding user steps
 
