@@ -14,6 +14,7 @@ All of those areas are visible below:
 [[/images/modeler/screenshots/modeler-editor-window.png|alt=The editor window|frame|align=center]]
 
 
+<a name="adding-elements-from-the-shape-repository"></a>
 ## Adding elements from the shape repository
 
 Shape repository serves as primary way for adding new symbols to the diagram.
@@ -22,7 +23,8 @@ Shape repository serves as primary way for adding new symbols to the diagram.
 [[/images/modeler/screenshots/modeler-editor-adding-from-shape-repository.png|alt=Dragging the element from the shape repository|frame|align=center]]
 
 
-## Adding the elements from the shortcut menu
+<a name="adding-elements-from-the-shortcut-menu"></a>
+## Adding elements from the shortcut menu
 
 Shortcut menu provides a slightly different approach for working with the process diagram elements.
 
@@ -31,7 +33,8 @@ Shortcut menu provides a slightly different approach for working with the proces
 [[/images/modeler/screenshots/modeler-editor-adding-from-shortcut-menu.png|alt=Dragging the element from the shorcut menu|frame|align=center]]
 
 
-## Editing the element attributes
+<a name="editing-element-attributes"></a>
+## Editing element attributes
 Each of the elements provides additional configuration attributes that are not visible directly on the diagram. Some of them can influence the way element is displayed, while other are important only to the process execution engine.  
 
 1. To access element attributes open the palette on the right side of the editor window.
