@@ -38,11 +38,11 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
 [[/images/modeler/step-by-step/process-definition-first-elements.png|frame]]
 5. Create additional elements and connect them together to create the following model
 [[/images/modeler/step-by-step/process-definition-empty-bpm.png|frame]]
-Remember that every used ```Sequence Flow``` must be named and its shape can be influenced with [dockers](Sequence-flow#wiki-working-with-dockers).
     * ```Task``` with name ```review-data```
     * ```Data-based exclusive (XOR) gateway``` with name ```review-decide```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
+Make sure that every used ```Sequence Flow``` is named. If you need to change its shape use [dockers](Sequence-flow#wiki-working-with-dockers).
 
 
 
