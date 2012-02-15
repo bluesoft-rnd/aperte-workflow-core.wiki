@@ -107,7 +107,7 @@ User tasks require GUI to allow necessary human interaction. This section explai
     * Max Length: 400
     * Required: _selected_
     * Rich: _selected_     
-    * Visible lines: 10
+    * Visible lines: 4
     * Width: 100%
 10. For the ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: author
