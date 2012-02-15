@@ -4,11 +4,11 @@ To keep the tutorial clear we decided on using a very, very simple and short bus
 
 
 ## Scenario
-We want to provide the Users ability to submit their favorite quote, along with its author, and allow Administrators to review those submissions before allowing further processing. If the quote is accepted is going to be displayed in the process log. If it's rejected the User is going to have to provide necessary changes and submit it again. 
+We want to provide Liferay Users ability to submit their favorite quote, along with its author, and allow Liferay Administrators to review those submissions before allowing further processing. If the quote is accepted is going to be displayed in the process log. If it's rejected the creator is going to have to provide necessary changes and submit it again. 
 
 
 ## Prerequisites
-This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
+This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. At least two different users account are going to be necessary. One should be a simple User and second one should have Administrator credentials. All this can be easily achieved by downloading preconfigured DEMO bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
 
 
 ## Authenticating 
@@ -103,7 +103,7 @@ User tasks require GUI to allow necessary human interaction. This section explai
     * Spacing: _selected_
 9. For the ```TextAreaWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: quote
-    * Caption: Quote text
+    * Caption: Quote
     * Max Length: 400
     * Required: _selected_
     * Rich: _selected_     
@@ -197,7 +197,12 @@ The modeling work is actually done at that point. What's left are some finishing
 9. Make sure to save the process diagram.
 
 ## Deploying the process
-All the
+By this point the process should be fully created and ready to deploy. 
+
+1. Press the ```Deploy``` button in Editor top menu.
+[[/images/modeler/step-by-step/deploy-button.png|frame]
+2. Wait for the confirmation to appear.
+[[/images/modeler/step-by-step/deploy-success.png
 
 
 ## Testing the results
