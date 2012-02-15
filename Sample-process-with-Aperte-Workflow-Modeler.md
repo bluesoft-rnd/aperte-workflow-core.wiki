@@ -140,24 +140,35 @@ User tasks require GUI to allow necessary human interaction. This section explai
 24. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
 25. Make sure to save the process diagram.
 
-===================================
-=== Up to here done ===
-===================================
 
-## Define the sequence flows
-Because some sequence flows start in user tasks one needs to additional parameters with [[Aperte Action Editor]] which are going to influence the GUI.
+## Finishing the GUI with the process actions
+As you may noticed some sequence flows start in user tasks. One needs to provide additional parameters with [[Aperte Action Editor]] to finish the GUI definition.
 
-1. Open the Aperte Action Editor on the ```to review``` sequence flow.
+1. Open [[Aperte Action Editor]] on the ```to review``` sequence flow.
 [[/images/modeler/step-by-step/aperte-action-editor-open.png|frame]]
-2. Select the ```Default``` button type
-3. For the selected button type provide the following attributes:
-    * Description: Process to review
+2. If not selected by default, switch to the ```Default``` button type.
+[[/images/modeler/step-by-step/aperte-action-editor-default-button.png|frame]]
+3. For the selected button type provide following attributes:
+    * Description: Move to review
     * Label: Submit
     * Priority: 10
-4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
-
-
-## Defining review-data user task
+4. You work is done for the ```to review``` sequence flow. Save it by pressing the editor ```Save``` button.
+5. Open [[Aperte Action Editor]] on the ```to echo``` sequence flow. 
+6. If not selected by default, switch to the ```Default``` button type.
+7. For the selected button type provide following attributes:
+    * Description: Move to echo
+    * Label: Accept data
+    * Priority: 10
+8. You work is done for the ```to echo``` sequence flow. Save it by pressing the editor ```Save``` button.
+9. Open [[Aperte Action Editor]] on the ```back to input``` sequence flow.
+10. Switch button type to ```CommentButton``` 
+[[/images/modeler/step-by-step/aperte-action-editor-comment-button.png|frame]]
+11. For the selected button type provide following attributes:
+    * Description: Move back to data input
+    * Label: Reject data
+    * Priority: 20
+12. You work is done for the ```back to input``` sequence flow. Save it by pressing the editor ```Save``` button. 
+13. Make sure to save the process diagram.
 
 
 
