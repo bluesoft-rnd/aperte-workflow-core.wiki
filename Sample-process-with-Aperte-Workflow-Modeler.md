@@ -1,18 +1,25 @@
-The goal of this article is to sum up all required steps for creating and deploy Aperte Workflow process with [[Aperte Workflow Modeler]].
+The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Workflow Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
 
+To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case and its requirements, which should not be in scope of this article.
+
+===================================
+== Insert process here when done ==
+===================================
 
 ## Prerequisites
-This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with Aperte Workflow Modeler. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]], and in fact this article was prepared by using that kind of bundle. 
+This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
 
 
 ## Authenticating 
 1. Navigate to the Aperte Workflow Modeler webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
-2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. User Name: joebloggs, Password: test.
+2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. 
+    * User Name: joebloggs 
+    * Password: test
 [[/images/modeler/step-by-step/authentication.png|frame]]  
 
 
 ## Setting up workspace
-To keep the modeler workspace organized one should use folders. This article assumes that a separate folder is going to be created to store entire work.
+To keep the modeler workspace organized one should use folders. This article assumes that a separate folder is going to be created to store entire work performed later.
 
 1. From the [Explorer](Aperte-Workflow-Modeler-Explorer-window) menu select ```New > Folder```. 
 [[/images/modeler/step-by-step/new-workspace-folder.png|frame]]
@@ -21,7 +28,7 @@ To keep the modeler workspace organized one should use folders. This article ass
 
 
 ## Creating new BPMN 2.0 process diagram
-Here you are going to create the process diagram and preserve it under the workspace. Actual BPMN modeling is going to happen in next section. __Make sure__ that in Explorer you are inside the directory created in the previous step or otherwise your diagram is not going to be saved there.
+This section addresses creating the process diagram and preserving it under the workspace. Actual development is going to happen later. Before you begin, __make sure__ that in Explorer you are inside the directory created in the previous step or otherwise your diagram is not going to be saved there.
  
 1. From the Explorer menu select ```New > Business Process Diagram (BPMN 2.0) for Aperte Workflow```.
 2. Now new tab or window with process [Editor](Aperte-Workflow-Modeler-Editor-window) is going to be opened. This may vary depending on your web browser type and settings. If it didn't happen, please make sure that your web browser is not blocking popup windows.
@@ -34,7 +41,7 @@ Here you are going to create the process diagram and preserve it under the works
 
 
 ## Creating basic process structure
-Here we are going to create basic process model using the BPMN 2.0 notation. Aperte Workflow specific settings are going to be addressed later.
+This part shows how to set up simple process model using the BPMN 2.0 notation. The example is pretty easy and consist only of few basic elements and does not introduce any Aperte Workflow specific settings, which are going to be addressed later.
 
 1. From the Editor Shape Repository palette [drag and drop](Aperte-Workflow-Modeler-Editor-window#wiki-adding-elements-from-the-shape-repository) ```Start Event``` element.
 2. Name it ```start```. This can be done either by double-clicking the element or by [editing element attributes](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes).
@@ -46,77 +53,148 @@ Here we are going to create basic process model using the BPMN 2.0 notation. Ape
     * ```Task``` with name ```review-data```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
+6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules here, so you can see how custom action buttons can be used inside the user task GUI definition.
+7. Make sure to save the process diagram.
 
 
-## Defining input-data user task
-User tasks require GUI to be rendered to the user. We are going to provide the GUI definition by using [[Aperte Step Editor]]. 
+## Defining task assignment
+The ```input-data``` task, as starting point in the process, is something naturally assigned to its creator. For the ```review-data``` task however, we are going to use a task queue which allows users in particular role to claim and solve tasks.
 
-1. Open the Aperte Step Editor on the ```input-data``` task.
+1. Open the [[Aperte Process Editor]] from the top menu by clicking its icon.
+2. Switch to the ```Process Queues``` tab.
+[[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]]
+3. Create new queue with name ```review-data-queue```.
+4. Provide meaningful description for the queue, e.g. _Data to review_.
+5. Assign only the _Administrator_ role with _browsing allowed_ option _selected_. 
+6. The queue definition should now look like that that.
+[[/images/modeler/step-by-step/aperte-process-editor-review-queue.png|frame]]
+7. Save your work by pressing the ```Save``` button. That also closes the Aperte Process Editor.
+8. Open the [[Aperte Step Editor]] on the ```input-data``` task. 
+9. Switch to ```Assignment``` tab.
+10. In the ```Assignee``` parameter type the value ```#{initiator}```. This will assign the task to its creator. 
+11. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
+12. Open the [[Aperte Step Editor]] on the ```review-data``` task.
 [[/images/modeler/step-by-step/aperte-step-editor-input-open.png|frame]]
+13. Switch to ```Assignment``` tab.
+14. In the ```Candidate-group``` parameter type the value ```review-data-queue```. That is the name of the queue that was created in step 3.
+15. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
+16. Make sure to save the process diagram.
 
-2. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. Then drag new ```Advanced Data Block``` and ```Process Comments``` widget to the ```Vertical Layout```. The step hierarchy for widgets
-should now look like that:
+
+## Defining the user interface for the human tasks
+User tasks require GUI to allow necessary human interaction. This section explains how to construct the GUI with the [[Aperte Step Editor]]. Customizing actions with the [[Aperte Action Editor]] is going to be explained in next section. 
+
+1. Open the [[Aperte Step Editor]] on the ```input-data``` task.
+2. If not selected by default, switch to ```User Interface Definition``` tab.
+3. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. 
+4. Drag new ```Advanced Data Block``` and ```Process Comments``` widgets to the ```Vertical Layout``` added before to create tree structure. The widget hierarchy in the step should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-step-structure.png|frame]]
-
-3. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
+4. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
 [[/images/modeler/step-by-step/advanced-data-block-attributes.png|frame]]
-
-4. Provide value for the following attributes:
+5. Provide value for the following attributes:
     * Caption: User Data
     * Comment: Please provide your user data. They are going to be reviewed later.
-
-5. For the ```Definition of the widget``` attribute navigate to Hierarchy Editor tab. The goal is to create a simple input form when user can type in his first and last name. To achieve this insert ```FormWidgetElement``` and two ```InputWidgetElement``` as show below.
+6. ```Definition of the widget``` attribute is created with the ```Hierarchy Editor``` tab. The process requires a simple input form when user can type both his first and last name. 
+7. Drag ```FormWidgetElement``` and place two ```InputWidgetElement``` inside it. The result is show below:
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
-
-6. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+8. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Is full size: _selected_
     * Spacing: _selected_
-
-7. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+9. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: firstName
     * Caption: First Name
     * Max Length: 40
     * Required: _selected_
     * Width: 100%
-
-8. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+10. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: lastName
     * Caption: Last Name
     * Max Length: 80
     * Required: _selected_
     * Width: 100%
-
-9. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
+11. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
 [[/images/modeler/step-by-step/advanced-data-block-permissions.png|frame]]
-
-10. For both ```VIEW``` and ```EDIT``` permissions select the ```.*``` role, granting all the users necessary permissions to interact with the widget.
-
-11. Now when done with ```Advanced Data Block``` widget click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. Provide value for the following attributes:
+12. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the widget.
+13. Now when done with ```Advanced Data Block``` widget, click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. 
+14. Provide value for the following attributes:
     * Caption: Process Comments
     * Comment: This is a place when one can insert own comments.
-
-12. Again switch to ```Permissions``` tab, now for ```Process Comments``` widget. Again select the ```.*``` role for all the permissions.
-
-13. Now you are done with defining the GUI for the ```input-data``` step. Switch to ```State definition``` tab and provide following values
+15. Switch to ```Permissions``` tab for ```Process Comments``` widget. 
+16. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the widget.
+17. You are done with the widgets now, however there is still one more thing to do.
+18. Switch to ```State definition``` tab and provide following values
 [[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
     * Description: Input Data Step
-
-14. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
+    * Commentary: Please enter your user data.
+19. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
     * Asignee: #{initiator}
-
-15. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task definition. 
+20. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task GUI definition. 
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
+21. Open the Aperte Step Editor on the ```review-data``` task.
+22. Defining exactly the same GUI as earlier in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
+    * In both the ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
+    * For every used widget on the ```Permission``` tab select only the ```Administrator``` role. 
+23. Switch to ```State definition``` tab and provide following values
+    * Description: Review Data Step
+    * Commentary: Provide the review for the submitted data
+24. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
+25. Make sure to save the process diagram.
 
 
-## Defining to review sequence flow
-Because this sequence flow starts in user task with custom GUI definition it's important to define some additional parameters with [[Aperte Action Editior]].
+## Finishing the GUI with the process actions
+As you may noticed some sequence flows start in user tasks. One needs to provide additional parameters with [[Aperte Action Editor]] to finish the GUI definition.
 
-1. Open the Aperte Action Editor on the ```to review``` sequence flow.
-[[/images/modeler/step-by-step/aperte-action-editor-input-save.png|frame]]
-2. 
+1. Open [[Aperte Action Editor]] on the ```to review``` sequence flow.
+[[/images/modeler/step-by-step/aperte-action-editor-open.png|frame]]
+2. If not selected by default, switch to the ```Default``` button type.
+[[/images/modeler/step-by-step/aperte-action-editor-default-button.png|frame]]
+3. For the selected button type provide following attributes:
+    * Description: Move to review
+    * Label: Submit
+    * Priority: 10
+4. You work is done for the ```to review``` sequence flow. Save it by pressing the editor ```Save``` button.
+5. Open [[Aperte Action Editor]] on the ```to echo``` sequence flow. 
+6. If not selected by default, switch to the ```Default``` button type.
+7. For the selected button type provide following attributes:
+    * Description: Move to echo
+    * Label: Accept data
+    * Priority: 10
+8. You work is done for the ```to echo``` sequence flow. Save it by pressing the editor ```Save``` button.
+9. Open [[Aperte Action Editor]] on the ```back to input``` sequence flow.
+10. Switch button type to ```CommentButton``` 
+[[/images/modeler/step-by-step/aperte-action-editor-comment-button.png|frame]]
+11. For the selected button type provide following attributes:
+    * Description: Move back to data input
+    * Label: Reject data
+    * Priority: 20
+12. You work is done for the ```back to input``` sequence flow. Save it by pressing the editor ```Save``` button. 
+13. Make sure to save the process diagram.
 
 
-## Defining review-data user task
+
+
+## Defining to echo sequence flow
+This sequence flow is almost exactly the same as ```to review```.
+
+1. Open the Aperte Action Editor on the ```to echo``` sequence flow.
+2. Select the ```Default``` button type
+3. For the selected button type provide the following attributes:
+    * Description: Accept and process to echo
+    * Label: Accept
+    * Priority: 10
+4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
+
+
+## Defining back to input sequence flow
+Unlike other flow this one uses different button type.
+
+1. Open the Aperte Action Editor on the ```to echo``` sequence flow.
+2. Select the ```CommentButton``` button type
+3. For the selected button type provide the following attributes:
+    * Description: Reject and process to input
+    * Label: Reject
+    * Priority: 20
+4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
 
 
 ## Defining echo-data automatic task
