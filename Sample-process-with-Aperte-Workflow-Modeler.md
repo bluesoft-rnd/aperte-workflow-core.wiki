@@ -1,17 +1,18 @@
 The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Workflow Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
 
-To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case and its requirements, which should not be in scope of this article.
+To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself. Diving deep into business case and its requirements is not in scope of this article.
 
-===================================
-== Insert process here when done ==
-===================================
+
+## Scenario
+We want to provide Liferay Users ability to submit their favorite quote, along with its author, and allow Liferay Administrators to review those submissions before allowing further processing. If the quote is accepted is going to be displayed in the process log. If it's rejected the creator is going to have to provide necessary changes and submit it again. 
+
 
 ## Prerequisites
-This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
+This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. At least two different users account are going to be necessary. One should be a simple User and second one should have Administrator credentials. All this can be easily achieved by downloading preconfigured DEMO bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
 
 
 ## Authenticating 
-1. Navigate to the Aperte Workflow Modeler webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
+1. Navigate to the [[Aperte Workflow Modeler]] webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
 2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. 
     * User Name: joebloggs 
     * Password: test
@@ -53,7 +54,7 @@ This part shows how to set up simple process model using the BPMN 2.0 notation. 
     * ```Task``` with name ```review-data```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
-6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules here, so you can see how custom action buttons can be used inside the user task GUI definition.
+6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules a little, so you can see how custom action buttons can be used for the user tasks.
 7. Make sure to save the process diagram.
 
 
@@ -63,8 +64,8 @@ The ```input-data``` task, as starting point in the process, is something natura
 1. Open the [[Aperte Process Editor]] from the top menu by clicking its icon.
 2. Switch to the ```Process Queues``` tab.
 [[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]]
-3. Create new queue with name ```review-data-queue```.
-4. Provide meaningful description for the queue, e.g. _Data to review_.
+3. Create new queue with name ```quote-review-queue```.
+4. Provide meaningful description for the queue, e.g. _Submitted Quotes_.
 5. Assign only the _Administrator_ role with _browsing allowed_ option _selected_. 
 6. The queue definition should now look like that that.
 [[/images/modeler/step-by-step/aperte-process-editor-review-queue.png|frame]]
@@ -76,7 +77,7 @@ The ```input-data``` task, as starting point in the process, is something natura
 12. Open the [[Aperte Step Editor]] on the ```review-data``` task.
 [[/images/modeler/step-by-step/aperte-step-editor-input-open.png|frame]]
 13. Switch to ```Assignment``` tab.
-14. In the ```Candidate-group``` parameter type the value ```review-data-queue```. That is the name of the queue that was created in step 3.
+14. In the ```Candidate-group``` parameter type the value ```quote-review-queue```. That is the name of the queue that was created in step 3.
 15. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
 16. Make sure to save the process diagram.
 
@@ -92,24 +93,26 @@ User tasks require GUI to allow necessary human interaction. This section explai
 4. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
 [[/images/modeler/step-by-step/advanced-data-block-attributes.png|frame]]
 5. Provide value for the following attributes:
-    * Caption: User Data
-    * Comment: Please provide your user data. They are going to be reviewed later.
+    * Caption: Provide Quote
+    * Comment: Please provide your favourite quote and its author.
 6. ```Definition of the widget``` attribute is created with the ```Hierarchy Editor``` tab. The process requires a simple input form when user can type both his first and last name. 
-7. Drag ```FormWidgetElement``` and place two ```InputWidgetElement``` inside it. The result is show below:
+7. Drag ```FormWidgetElement``` to the hierarchy tree. Then drag ```TextAreaWidgetElemen``` and ```InputWidgetElement``` inside it. The result is shown below:
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
 8. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Is full size: _selected_
     * Spacing: _selected_
-9. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
-    * Bind: firstName
-    * Caption: First Name
-    * Max Length: 40
+9. For the ```TextAreaWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+    * Bind: quote
+    * Caption: Quote
+    * Max Length: 400
     * Required: _selected_
+    * Rich: _selected_     
+    * Visible lines: 4
     * Width: 100%
-10. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
-    * Bind: lastName
-    * Caption: Last Name
-    * Max Length: 80
+10. For the ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+    * Bind: author
+    * Caption: Author
+    * Max Length: 120
     * Required: _selected_
     * Width: 100%
 11. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
@@ -124,21 +127,19 @@ User tasks require GUI to allow necessary human interaction. This section explai
 17. You are done with the widgets now, however there is still one more thing to do.
 18. Switch to ```State definition``` tab and provide following values
 [[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
-    * Description: Input Data Step
-    * Commentary: Please enter your user data.
-19. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
-    * Asignee: #{initiator}
-20. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task GUI definition. 
+    * Description: Submit Quote
+    * Commentary: Provide your personal favorite quote.
+19. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task GUI definition. 
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
-21. Open the Aperte Step Editor on the ```review-data``` task.
-22. Defining exactly the same GUI as earlier in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
-    * In both the ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
+20. Open the Aperte Step Editor on the ```review-data``` task.
+21. Defining exactly the same GUI as earlier in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
+    * In both ```TextAreaWidgetElement``` nad ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
     * For every used widget on the ```Permission``` tab select only the ```Administrator``` role. 
-23. Switch to ```State definition``` tab and provide following values
-    * Description: Review Data Step
-    * Commentary: Provide the review for the submitted data
-24. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
-25. Make sure to save the process diagram.
+22. Switch to ```State definition``` tab and provide following values
+    * Description: Review submitted quotes
+    * Commentary: Provide the review for the user submitted quotes
+23. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
+24. Make sure to save the process diagram.
 
 
 ## Finishing the user interface with actions
@@ -172,11 +173,36 @@ As you may noticed some sequence flows start in user tasks. One needs to provide
 
 
 ## Defining automatic task
-So far the process contained only human tasks. This is rarely the case in real world as great amount of work is handled by automated systems.
+So far the process contained only human tasks. This is rarely the case in real world as great amount of work is handled by automated systems. 
+
+=== TODO ===
 
 
 ## Defining process attributes
+The modeling work is actually done at that point. What's left are some finishing touches, needed to make the process distinguishable in Aperte Workflow environment.
+
+1. If any element is currently selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
+2. Open the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) and provide following attributes:
+   * Name: quoteprocess
+   * Aperte process filename: quoteprocess
+   * Manifest: Bundle-Name: quoteprocess
+   * Manifest: Bundle-Description: This is a sample quote submission process developed with Aperte Workflow Modeler 
+   * Manifest: ProcessTool-Process-Deployment: com.example.quote.process
+3. Open the [[Aperte Process Editor]].
+4. Switch to ```Process Permissions``` tab.
+5. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the process.
+6. Switch to ```Process Definition``` tab.
+7. Provide short ```Commentary``` for the process, e.g. _Favorite quote submission process_.
+8. Save your work by pressing the ```Save``` button. Your work with Aperte Process Editor is done.
+9. Make sure to save the process diagram.
 
 ## Deploying the process
+By this point the process should be fully created and ready to deploy. 
+
+1. Press the ```Deploy``` button in Editor top menu.
+[[/images/modeler/step-by-step/deploy-button.png|frame]]
+2. Wait for the confirmation to appear.
+[[/images/modeler/step-by-step/deploy-success.png]]
+
 
 ## Testing the results
