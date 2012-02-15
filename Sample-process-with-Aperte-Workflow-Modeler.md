@@ -183,7 +183,7 @@ The modeling work is actually done at that point. What's left are some finishing
 
 1. If any element is currently selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
 2. Open the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) and provide following attributes:
-   * Name: quoteprocess
+   * Name: QuoteProcess
    * Aperte process filename: quoteprocess
    * Manifest: Bundle-Name: quoteprocess
    * Manifest: Bundle-Description: This is a sample quote submission process developed with Aperte Workflow Modeler 
