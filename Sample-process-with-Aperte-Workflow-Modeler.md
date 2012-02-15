@@ -187,7 +187,7 @@ The modeling work is actually done at that point. What's left are some finishing
    * Aperte process filename: quoteprocess
    * Manifest: Bundle-Name: quoteprocess
    * Manifest: Bundle-Description: This is a sample quote submission process developed with Aperte Workflow Modeler 
-   * Manifest: ProcessTool-Process-Deployment: com.example.my.process
+   * Manifest: ProcessTool-Process-Deployment: com.example.quote.process
 3. Open the [[Aperte Process Editor]].
 4. Switch to ```Process Permissions``` tab.
 5. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the process.
