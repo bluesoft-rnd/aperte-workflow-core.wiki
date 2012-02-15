@@ -127,21 +127,19 @@ User tasks require GUI to allow necessary human interaction. This section explai
 17. You are done with the widgets now, however there is still one more thing to do.
 18. Switch to ```State definition``` tab and provide following values
 [[/images/modeler/step-by-step/aperte-step-editor-input-state-definition.png|frame]]
-    * Description: Input Data Step
-    * Commentary: Please enter your user data.
-19. Switch to ```Assignment``` tab and provide following values. This will make the task to be automatically assigned to the user who has created it.
-    * Asignee: #{initiator}
-20. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task GUI definition. 
+    * Description: Submit Quote
+    * Commentary: Provide your personal favorite quote.
+19. Save your work by pressing the editor ```Save``` button. You work is done for the ```input-data``` task GUI definition. 
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
-21. Open the Aperte Step Editor on the ```review-data``` task.
-22. Defining exactly the same GUI as earlier in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
+20. Open the Aperte Step Editor on the ```review-data``` task.
+21. Defining exactly the same GUI as earlier in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
     * In both ```TextAreaWidgetElement``` nad ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
     * For every used widget on the ```Permission``` tab select only the ```Administrator``` role. 
-23. Switch to ```State definition``` tab and provide following values
-    * Description: Review Data Step
-    * Commentary: Provide the review for the submitted data
-24. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
-25. Make sure to save the process diagram.
+22. Switch to ```State definition``` tab and provide following values
+    * Description: Review submitted quotes
+    * Commentary: Provide the review for the user submitted quotes
+23. Save your work by pressing the editor ```Save``` button. You work is done for the ```review-data``` task GUI definition.
+24. Make sure to save the process diagram.
 
 
 ## Finishing the user interface with actions
@@ -179,21 +177,22 @@ So far the process contained only human tasks. This is rarely the case in real w
 
 === TODO ===
 
+
 ## Defining process attributes
 The modeling work is actually done at that point. What's left are some finishing touches, needed to make the process distinguishable in Aperte Workflow environment.
 
 1. If any element is currently selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
 2. Open the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) and provide following attributes:
-   * Name: myprocess
-   * Aperte process filename: myprocess
-   * Manifest: Bundle-Name: myprocess
-   * Manifest: Bundle-Description: This is a sample process from Aperte Workflow Modeler 
+   * Name: quoteprocess
+   * Aperte process filename: quoteprocess
+   * Manifest: Bundle-Name: quoteprocess
+   * Manifest: Bundle-Description: This is a sample quote submission process developed with Aperte Workflow Modeler 
    * Manifest: ProcessTool-Process-Deployment: com.example.my.process
 3. Open the [[Aperte Process Editor]].
 4. Switch to ```Process Permissions``` tab.
 5. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the process.
 6. Switch to ```Process Definition``` tab.
-7. Provide short ```Commentary``` for the process, e.g. _Aperte Workflow Modeler sample process_.
+7. Provide short ```Commentary``` for the process, e.g. _Favorite quote submission process_.
 8. Save your work by pressing the ```Save``` button. Your work with Aperte Process Editor is done.
 9. Make sure to save the process diagram.
 
