@@ -179,8 +179,8 @@ So far the process contained only human tasks. This is rarely the case in real w
 ## Defining process attributes
 The modeling work is actually done at that point. What's left are some finishing touches, needed to make the process distinguishable in Aperte Workflow environment.
 
-1. If any element is selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
-2. Open the attribute palette and provide following attributes:
+1. If any element is selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
+2. Open the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) and provide following attributes:
    * Name: myprocess
    * Aperte process filename: myprocess
    * Manifest: Bundle-Name: myprocess
