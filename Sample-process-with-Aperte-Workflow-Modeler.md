@@ -53,7 +53,7 @@ This part shows how to set up simple process model using the BPMN 2.0 notation. 
     * ```Task``` with name ```review-data```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
-6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules here, so you can see how custom action buttons can be used inside the user task GUI definition.
+6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules a little, so you can see how custom action buttons can be used for the user tasks.
 7. Make sure to save the process diagram.
 
 
@@ -172,10 +172,21 @@ As you may noticed some sequence flows start in user tasks. One needs to provide
 
 
 ## Defining automatic task
-So far the process contained only human tasks. This is rarely the case in real world as great amount of work is handled by automated systems.
+So far the process contained only human tasks. This is rarely the case in real world as great amount of work is handled by automated systems. 
 
+=== TODO ===
 
 ## Defining process attributes
+The modeling work is actually done at that point. What's left are some finishing touches, needed to make the process distinguishable in Aperte Workflow environment.
+
+1. If any element is selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
+2. Open the attribute palette and provide following attributes:
+   * Name: myprocess
+   * Aperte process filename: myprocess
+   * Manifest: Bundle-Name: myprocess
+   * Manifest: Bundle-Description: This is a sample process from Aperte Workflow Modeler 
+   * Manifest: ProcessTool-Process-Deployment: com.example.my.process
+
 
 ## Deploying the process
 
