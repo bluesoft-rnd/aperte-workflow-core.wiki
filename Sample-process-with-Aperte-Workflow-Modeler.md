@@ -4,7 +4,7 @@ To keep the tutorial clear we decided on using a very, very simple and short bus
 
 
 ## Scenario
-We want to provide the Users ability to enter their favorite quote, along with its author, and allow Administrators to review those submissions before processing them. 
+We want to provide the Users ability to submit their favorite quote, along with its author, and allow Administrators to review those submissions before allowing further processing. If the quote is accepted is going to be displayed in the process log. If it's rejected the User is going to have to provide necessary changes and submit it again. 
 
 
 ## Prerequisites
@@ -64,8 +64,8 @@ The ```input-data``` task, as starting point in the process, is something natura
 1. Open the [[Aperte Process Editor]] from the top menu by clicking its icon.
 2. Switch to the ```Process Queues``` tab.
 [[/images/modeler/step-by-step/aperte-process-editor-process-queues-tab.png|frame]]
-3. Create new queue with name ```review-data-queue```.
-4. Provide meaningful description for the queue, e.g. _Data to review_.
+3. Create new queue with name ```quote-review-queue```.
+4. Provide meaningful description for the queue, e.g. _Submitted Quotes_.
 5. Assign only the _Administrator_ role with _browsing allowed_ option _selected_. 
 6. The queue definition should now look like that that.
 [[/images/modeler/step-by-step/aperte-process-editor-review-queue.png|frame]]
@@ -77,7 +77,7 @@ The ```input-data``` task, as starting point in the process, is something natura
 12. Open the [[Aperte Step Editor]] on the ```review-data``` task.
 [[/images/modeler/step-by-step/aperte-step-editor-input-open.png|frame]]
 13. Switch to ```Assignment``` tab.
-14. In the ```Candidate-group``` parameter type the value ```review-data-queue```. That is the name of the queue that was created in step 3.
+14. In the ```Candidate-group``` parameter type the value ```quote-review-queue```. That is the name of the queue that was created in step 3.
 15. Save your work by pressing the ```Save``` button. That also closes the Aperte Step Editor.
 16. Make sure to save the process diagram.
 
@@ -93,24 +93,26 @@ User tasks require GUI to allow necessary human interaction. This section explai
 4. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
 [[/images/modeler/step-by-step/advanced-data-block-attributes.png|frame]]
 5. Provide value for the following attributes:
-    * Caption: User Data
-    * Comment: Please provide your user data. They are going to be reviewed later.
+    * Caption: Provide Quote
+    * Comment: Please provide your favourite quote and its author.
 6. ```Definition of the widget``` attribute is created with the ```Hierarchy Editor``` tab. The process requires a simple input form when user can type both his first and last name. 
-7. Drag ```FormWidgetElement``` and place two ```InputWidgetElement``` inside it. The result is show below:
+7. Drag ```FormWidgetElement``` to the hierarchy tree. Then drag ```TextAreaWidgetElemen``` and ```InputWidgetElement``` inside it. The result is shown below:
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
 8. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Is full size: _selected_
     * Spacing: _selected_
-9. For the first ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
-    * Bind: firstName
-    * Caption: First Name
-    * Max Length: 40
+9. For the ```TextAreaWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+    * Bind: quote
+    * Caption: Quote text
+    * Max Length: 400
     * Required: _selected_
+    * Rich: _selected_     
+    * Visible lines: 10
     * Width: 100%
-10. For the second ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
-    * Bind: lastName
-    * Caption: Last Name
-    * Max Length: 80
+10. For the ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
+    * Bind: author
+    * Caption: Author
+    * Max Length: 120
     * Required: _selected_
     * Width: 100%
 11. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
@@ -133,7 +135,7 @@ User tasks require GUI to allow necessary human interaction. This section explai
 [[/images/modeler/step-by-step/aperte-step-editor-input-save.png|frame]] 
 21. Open the Aperte Step Editor on the ```review-data``` task.
 22. Defining exactly the same GUI as earlier in ```input-data``` user task. In this step only minor modifications are going to be introduced: 
-    * In both the ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
+    * In both ```TextAreaWidgetElement``` nad ```InputWidgetElements``` inside ```Advanced Data Block``` widget make sure that ```Is read only``` attribute is _selected_.
     * For every used widget on the ```Permission``` tab select only the ```Administrator``` role. 
 23. Switch to ```State definition``` tab and provide following values
     * Description: Review Data Step
