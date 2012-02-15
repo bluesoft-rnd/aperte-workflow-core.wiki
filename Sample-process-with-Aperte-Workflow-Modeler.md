@@ -1,17 +1,18 @@
 The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Workflow Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
 
-To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself, without diving deep into business case and its requirements, which should not be in scope of this article.
+To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself. Diving deep into business case and its requirements is not in scope of this article.
 
-===================================
-== Insert process here when done ==
-===================================
+
+## Scenario
+We want to provide the Users ability to enter their favorite quote, along with its author, and allow Administrators to review those submissions before processing them. 
+
 
 ## Prerequisites
 This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. This can be easily achieved by downloading preconfigured bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
 
 
 ## Authenticating 
-1. Navigate to the Aperte Workflow Modeler webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
+1. Navigate to the [[Aperte Workflow Modeler]] webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
 2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. 
     * User Name: joebloggs 
     * Password: test
