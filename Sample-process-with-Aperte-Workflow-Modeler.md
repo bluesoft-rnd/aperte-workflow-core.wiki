@@ -197,12 +197,12 @@ The modeling work is actually done at that point. What's left are some finishing
 9. Make sure to save the process diagram.
 
 ## Deploying the process
-By this point the process should be fully created and ready to deploy. 
+By this point the process should be fully created and ready for deploying. 
 
 1. Press the ```Deploy``` button in Editor top menu.
 [[/images/modeler/step-by-step/deploy-button.png|frame]]
 2. Wait for the confirmation to appear.
-[[/images/modeler/step-by-step/deploy-success.png]]
+[[/images/modeler/step-by-step/deploy-success.png|frame]]
 
 
 ## Testing the results
