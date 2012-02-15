@@ -141,8 +141,8 @@ User tasks require GUI to allow necessary human interaction. This section explai
 25. Make sure to save the process diagram.
 
 
-## Finishing the GUI with the process actions
-As you may noticed some sequence flows start in user tasks. One needs to provide additional parameters with [[Aperte Action Editor]] to finish the GUI definition.
+## Finishing the user interface with actions
+As you may noticed some sequence flows start in user tasks. One needs to provide additional parameters with [[Aperte Action Editor]] to make the GUI definition complete.
 
 1. Open [[Aperte Action Editor]] on the ```to review``` sequence flow.
 [[/images/modeler/step-by-step/aperte-action-editor-open.png|frame]]
@@ -171,40 +171,11 @@ As you may noticed some sequence flows start in user tasks. One needs to provide
 13. Make sure to save the process diagram.
 
 
-
-
-## Defining to echo sequence flow
-This sequence flow is almost exactly the same as ```to review```.
-
-1. Open the Aperte Action Editor on the ```to echo``` sequence flow.
-2. Select the ```Default``` button type
-3. For the selected button type provide the following attributes:
-    * Description: Accept and process to echo
-    * Label: Accept
-    * Priority: 10
-4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
-
-
-## Defining back to input sequence flow
-Unlike other flow this one uses different button type.
-
-1. Open the Aperte Action Editor on the ```to echo``` sequence flow.
-2. Select the ```CommentButton``` button type
-3. For the selected button type provide the following attributes:
-    * Description: Reject and process to input
-    * Label: Reject
-    * Priority: 20
-4. Save your work by pressing the editor ```Save``` button. You work is done for the ```to review``` sequence flow.
-
-
-## Defining echo-data automatic task
-So far the process contained only human tasks. This is rarely the case in real world as most of the work is automated.
+## Defining automatic task
+So far the process contained only human tasks. This is rarely the case in real world as great amount of work is handled by automated systems.
 
 
 ## Defining process attributes
-
-
-## Internationalization
 
 ## Deploying the process
 
