@@ -179,11 +179,11 @@ So far the process contains only human tasks. This is rarely seen in real world 
 2. Using attribute palette change the ```Tasktype``` attribute to ```LogStep```.
 [[/images/modeler/step-by-step/log-step-tasktype.png|frame]]
 3. Open the Aperte Step Editor on the ```echo-data``` step.
-4. Provide ```Message``` which will display process attributes (remember the ```bind``` attribute in ```Advanced Data Block```?). Example can be seen below.
+4. Provide ```Message``` which will display process attributes. Remember the ```bind``` attributes in ```Advanced Data Block``` you have supplied when creating the user interface? We are going to use them here, enclosed with ```${``` and ```}```.
 [[/images/modeler/step-by-step/log-step-message.png|frame]]
+    * Message: A new quote was accepted: ${quote} -- ${author}
 5. You work is done for the ```back to input``` sequence flow. Save it by pressing the editor ```Save``` button. 
 6. Make sure to save the process diagram.
-
 
 
 ## Defining process attributes
@@ -192,10 +192,10 @@ The modeling work is actually done at that point. What's left are some finishing
 1. If any element is currently selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
 2. Open the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) and provide following attributes:
    * Name: FavoriteQuoteProcess
-   * Aperte process filename: favorite-quote-process
-   * Manifest: Bundle-Name: favorite-quote-process
+   * Aperte process filename: favoritequoteprocess
+   * Manifest: Bundle-Name: favoritequoteprocess
    * Manifest: Bundle-Description: This is a sample quote submission process, developed with Aperte Workflow Modeler and described on the wiki
-   * Manifest: ProcessTool-Process-Deployment: org.aperteworkflow.sample.favorite.quote.process
+   * Manifest: ProcessTool-Process-Deployment: org.aperteworkflow.process.favorite.quote
 3. Open the [[Aperte Process Editor]].
 4. Switch to ```Process Permissions``` tab.
 5. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the process.
