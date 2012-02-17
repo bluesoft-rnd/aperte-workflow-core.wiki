@@ -26,7 +26,7 @@ Copy the plugin jar into your existing Aperte Workflow installation. Place it in
 
 ## Example usage
 
-Sample usage scenario, explaining integraion between Aperte Workflow and Twitter Web Service via Mule ESB can be found on our
+Sample usage scenario, explaining integration between Aperte Workflow and Twitter Web Service via Mule ESB can be found on our
 [demo page](https://awdemo.bluesoft.net.pl/web/guest/mule-integration).
 
 

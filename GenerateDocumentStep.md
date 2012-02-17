@@ -8,7 +8,7 @@ Please note that documents are stored in _${rootFolderPath}/${newFolderPrefix}${
 |**Parameter name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
 | reportName | String | True | | Name of the report that is going to be used. |
-| defaultLocaleName | String | Fale | | Deprecated. |
+| defaultLocaleName | String | False | | Deprecated. |
 | localeAttributeKey | String | False | java.util.Locale | The name of the process instance attribute that hold the locale definition. | 
 | format | String | False | PDF | Generated report file format. Supported values: PDF, HTML, XLS, CSV. |
 | locale | Locale | False | Locale.ENGLISH | Generated report file locale. It can be overwritten with _localeAttributeKey_ parameter. |

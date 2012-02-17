@@ -4,7 +4,7 @@ To keep the tutorial clear we decided on using a very, very simple and short bus
 
 
 ## Scenario
-We want to provide Liferay Users ability to submit their favorite quote, along with its author, and allow Liferay Administrators to review those submissions before allowing further processing. If the quote is accepted is going to be displayed in the process log. If it's rejected the creator is going to have to provide necessary changes and submit it again. 
+We want to provide Liferay Users ability to submit their favorite quote, along with its author, and allow Liferay Administrators to review those submissions before deciding on further processing. If the quote is accepted is going to be displayed in the process log. If it's rejected the creator is going to have to provide necessary changes and submit it again. 
 
 
 ## Prerequisites
@@ -183,26 +183,29 @@ The modeling work is actually done at that point. What's left are some finishing
 
 1. If any element is currently selected on the diagram, click somewhere at the white, empty area. This ensures that the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) is displaying process diagram attributes.
 2. Open the [attribute palette](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes) and provide following attributes:
-   * Name: quoteprocess
-   * Aperte process filename: quoteprocess
-   * Manifest: Bundle-Name: quoteprocess
-   * Manifest: Bundle-Description: This is a sample quote submission process developed with Aperte Workflow Modeler 
-   * Manifest: ProcessTool-Process-Deployment: com.example.quote.process
+   * Name: FavoriteQuoteProcess
+   * Aperte process filename: favorite-quote-process
+   * Manifest: Bundle-Name: favorite-quote-process
+   * Manifest: Bundle-Description: This is a sample quote submission process, developed with Aperte Workflow Modeler and described on the wiki
+   * Manifest: ProcessTool-Process-Deployment: org.aperteworkflow.sample.favorite.quote.process
 3. Open the [[Aperte Process Editor]].
 4. Switch to ```Process Permissions``` tab.
 5. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the process.
 6. Switch to ```Process Definition``` tab.
-7. Provide short ```Commentary``` for the process, e.g. _Favorite quote submission process_.
+7. Provide values for ```Description``` and ```Commentary```.
+    * Description: Favorite Quote Submissions
+    * Commentary: Favorite quote submission process, Aperte Modeler sample
+    
 8. Save your work by pressing the ```Save``` button. Your work with Aperte Process Editor is done.
 9. Make sure to save the process diagram.
 
 ## Deploying the process
-By this point the process should be fully created and ready to deploy. 
+By this point the process should be fully created and ready for deploying. 
 
 1. Press the ```Deploy``` button in Editor top menu.
 [[/images/modeler/step-by-step/deploy-button.png|frame]]
 2. Wait for the confirmation to appear.
-[[/images/modeler/step-by-step/deploy-success.png]]
+[[/images/modeler/step-by-step/deploy-success.png|frame]]
 
 
 ## Testing the results
