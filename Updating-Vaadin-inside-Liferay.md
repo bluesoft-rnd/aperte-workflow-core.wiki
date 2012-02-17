@@ -22,4 +22,4 @@ For convenience main Liferay Portal webapp directory is referred below as _$LIFE
 
 ## Verifing Vaadin version
 
-Just navigate to page containing Vaadin portlet (e.g. Aperte Workflow) and add ?debug to the page url, e.g. [[http://localhost:8080?debug]]. Small console should appear in the right bottom corner of the browser window, providing various diagnostic options - including Vaadin widgetset version.
+Just navigate to page containing Vaadin portlet (e.g. Aperte Workflow) and add ?debug to the page url, e.g. [[http://localhost:8080/?debug]] for default Aperte Workflow demo installation. Small console should appear in the right bottom corner of the browser window, providing various diagnostic options - including Vaadin widgetset version.
