@@ -94,7 +94,7 @@ User tasks require GUI to allow necessary human interaction. This section explai
 [[/images/modeler/step-by-step/advanced-data-block-attributes.png|frame]]
 5. Provide value for the following attributes:
     * Caption: Provide Quote
-    * Comment: Please provide your favourite quote and its author.
+    * Comment: Enter quote content and it's author below.
 6. ```Definition of the widget``` attribute is created with the ```Hierarchy Editor``` tab. The process requires a simple input form when user can type both his first and last name. 
 7. Drag ```FormWidgetElement``` to the hierarchy tree. Then drag ```TextAreaWidgetElemen``` and ```InputWidgetElement``` inside it. The result is shown below:
 [[/images/modeler/step-by-step/advanced-data-block-widget-hierarchy.png|frame]]
