@@ -1,6 +1,6 @@
 This step implementation is part of [[Log Step plugin]]. By invoking it one gets a chance to log a message into the Aperte Workflow logs. 
 
-Each message can be enriched with process instance attributes values by using the ```${attributeKey}``` syntax. However it's up to process instance attribute to provide meaningful to string conversion.
+Each message can be enriched with process instance attributes values by using the ```${attributeKey}``` syntax. However it's up to process instance attribute to provide meaningful to string conversion. Currently no Java Bean syntax is supported, so one can not access directly specific attribute properties.
 
 
 ## Parameters
