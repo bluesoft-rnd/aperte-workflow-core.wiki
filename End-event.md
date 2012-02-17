@@ -1,4 +1,4 @@
-End event is a visual symbol used on the process flow diagram to mark the exit point in business process. Upon reaching that kind of event, process result is returned. On the diagram end event is represented by circle with thick borders.
+End event is a visual symbol used on the [process flow diagram](Aperte Modeler process diagram) to mark the exit point in business process. Upon reaching that kind of event, process result is returned. On the diagram end event is represented by circle with thick borders.
 
 
 ## General rules
@@ -10,7 +10,7 @@ No outgoing sequence flow is allowed from that type of event.
 
 ### None (Untyped)
 
-Currently Aperte Workflow Modeler supports only _none_ process end event. _None_ end event means that the returned value is not  distinguished by the Aperte Workflow engine and its interpretation is yet to be decided.
+Currently [[Aperte Modeler]] supports only _none_ process end event. _None_ end event means that the returned value is not distinguished by the Aperte Workflow engine and its interpretation is yet to be decided.
 
 <center>
 [[/images/modeler/constructs/end.png]]

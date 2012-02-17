@@ -1,4 +1,4 @@
-Aperte Action Editor is a part of the Aperte Workflow Modeler Editor window, designed to configure action parameters.
+Aperte Action Editor is a part of the [[Aperte Modeler Editor window]], designed to configure action parameters for user tasks.
 
 In order to open editor's window, select an arrow representing the action and click on Aperte Workflow logo, which appears below.
 

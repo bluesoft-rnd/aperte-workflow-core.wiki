@@ -1,4 +1,4 @@
-Aperte Process Editor is part of the [[Aperte Workflow Modeler Editor window]]. It's focused on providing functionality to edit those process parameters that are directly related to the Aperte Workflow runtime.
+Aperte Process Editor is part of the [[Aperte Modeler Editor window]]. It's focused on providing functionality to edit those process parameters that are directly related to the Aperte Workflow runtime.
 
 Aperte Process Editor is tightly integrated with Aperte Workflow runtime infrastructure. This requires a fully working and running Aperte Workflow installation to be accessible via HTTP to the editor.
 
