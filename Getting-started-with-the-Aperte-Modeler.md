@@ -23,7 +23,7 @@ This approach assumes one have previously installed and configured Aperte Workfl
     - Make sure that ```fileSystemRootDirectory``` parameter value points to a valid system directory. If this parameter is left __empty__, the path is going to be resolved as: ```${aperte.workflow.home}/modeler-repo```,  ```${liferay.home}/modeler-repo``` or just ```./modeler-repo```. At least one of those must exist.
     - Make sure that ```jbpmGuiUrl``` parameter value points to the context root of the Aperte Workflow runtime [aperteworkflow web application](http://sourceforge.net/projects/aperteworkflow/files/AW1.0/aperteworkflow.war).
 4. Make sure that Aperte Workflow runtime is running and is accessible. 
-5. Navigate to Aperte Modeler page inside your browser, e.g. http://localhost:8080/apertemodeler.
-6. When asked to authenticate, log in using your credentials in the Liferay Portal instance on which Aperte Workflow runtime was installed. The default username usually is **joebgloggs** and password is **test**.
+5. Navigate to Aperte Modeler page inside your browser, e.g. ```http://localhost:8080/apertemodeler```.
+6. When asked to authenticate, log in using your credentials in the Liferay Portal instance on which Aperte Workflow runtime was installed. The default username usually is ``joebgloggs`` and password is ``test``.
 
 [[/images/modeler/architecture/authentication.png|frame|align=center|alt=Authentication to the Aperte Modeler]]
