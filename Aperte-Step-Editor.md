@@ -47,4 +47,4 @@ Aperte Step Editor can be invoked on any automatic step. This operation is shown
 
 Upon accessing the Aperte Step Editor on an automatic step a new popup window is opened. The window allows to edit step attributes that are not directly represented in the Aperte Modeler Editor window. These additional attributes are then stored inside _Aperte Configuration_ attribute. 
 
-[[/images/modeler/step-editor/step editor auto.png|alt=Editor popup window for automatic step|frame|align=center]]
+[[/images/modeler/step-editor/step editor auto.png|alt=Editor popup window for automatic Log Step|frame|align=center]]
