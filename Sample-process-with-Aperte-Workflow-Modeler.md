@@ -173,9 +173,17 @@ As you may noticed some sequence flows start in user tasks. One needs to provide
 
 
 ## Defining automatic task
-So far the process contained only human tasks. This is rarely the case in real world as great amount of work is handled by automated systems. 
+So far the process contains only human tasks. This is rarely seen in real world as great amount of work is handled by automated systems. To introduce that kind of automation we are going to use the [[Log Step plugin]] which is going to allow to display the submitted quote in the logs.  
 
-=== TODO ===
+1. Click on the ```echo-data`` step to select it.
+2. Using attribute palette change the ```Tasktype``` attribute to ```LogStep```.
+[[/images/modeler/step-by-step/log-step-tasktype.png|frame]]
+3. Open the Aperte Step Editor on the ```echo-data``` step.
+4. Provide ```Message``` which will display process attributes (remember the ```bind``` attribute in ```Advanced Data Block```?). Example can be seen below.
+[[/images/modeler/step-by-step/log-step-message.png|frame]]
+5. You work is done for the ```back to input``` sequence flow. Save it by pressing the editor ```Save``` button. 
+6. Make sure to save the process diagram.
+
 
 
 ## Defining process attributes
@@ -209,3 +217,6 @@ By this point the process should be fully created and ready for deploying.
 
 
 ## Testing the results
+
+
+## Further read
