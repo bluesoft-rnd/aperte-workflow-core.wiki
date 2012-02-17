@@ -1,6 +1,6 @@
-The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Workflow Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
+The goal of this article is to sum up all required steps for creating and deploying Aperte Workflow process with [[Aperte Modeler]]. Everything here was split into consistent, logical chunks with a short preface. That way each time a section is completed, something new and meaningful is added to the process diagram.  
 
-To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Workflow Modeler]], and on another allows to keep the focus on the tool itself. Diving deep into business case and its requirements is not in scope of this article.
+To keep the tutorial clear we decided on using a very, very simple and short business process definition.  On one hand, this is enough to bring up essential features of the [[Aperte Modeler]], and on another allows to keep the focus on the tool itself. Diving deep into business case and its requirements is not in scope of this article.
 
 
 ## Scenario
@@ -8,11 +8,11 @@ We want to provide Liferay Users ability to submit their favorite quote, along w
 
 
 ## Prerequisites
-This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Workflow Modeler]]. At least two different users account are going to be necessary. One should be a simple User and second one should have Administrator credentials. All this can be easily achieved by downloading preconfigured DEMO bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
+This tutorial assumes that one have already installed and configured Aperte Workflow runtime environment with [[Aperte Modeler]]. At least two different users account are going to be necessary. One should be a simple User and second one should have Administrator credentials. All this can be easily achieved by downloading preconfigured DEMO bundle, as described in [[quick start guide]] and in fact this article was prepared by using that kind of bundle. 
 
 
 ## Authenticating 
-1. Navigate to the [[Aperte Workflow Modeler]] webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
+1. Navigate to the [[Aperte Modeler]] webpage, e.g. [[http://localhost:8080/apertemodeler]]. 
 2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. 
     * User Name: joebloggs 
     * Password: test
@@ -57,7 +57,7 @@ This part shows how to set up simple process model using the BPMN 2.0 notation. 
 6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules a little, so you can see how custom action buttons can be used for the user tasks.
 7. Make sure to save the process diagram.
 
-
+<a name="defining-task-assignment"></a>
 ## Defining task assignment
 The ```input-data``` task, as starting point in the process, is something naturally assigned to its creator. For the ```review-data``` task however, we are going to use a task queue which allows users in particular role to claim and solve tasks.
 
@@ -175,7 +175,7 @@ As you may noticed some sequence flows start in user tasks. One needs to provide
 ## Defining automatic task
 So far the process contains only human tasks. This is rarely seen in real world as great amount of work is handled by automated systems. To introduce that kind of automation we are going to use the [[Log Step plugin]] which is going to allow to display the submitted quote in the logs.  
 
-1. Click on the ```echo-data`` step to select it.
+1. Click on the ```echo-data``` step to select it.
 2. Using attribute palette change the ```Tasktype``` attribute to ```LogStep```.
 [[/images/modeler/step-by-step/log-step-tasktype.png|frame]]
 3. Open the Aperte Step Editor on the ```echo-data``` step.
@@ -194,7 +194,7 @@ The modeling work is actually done at that point. What's left are some finishing
    * Name: FavoriteQuoteProcess
    * Aperte process filename: favoritequoteprocess
    * Manifest: Bundle-Name: favoritequoteprocess
-   * Manifest: Bundle-Description: This is a sample quote submission process, developed with Aperte Workflow Modeler and described on the wiki
+   * Manifest: Bundle-Description: This is a sample quote submission process, developed with Aperte Modeler and described on the wiki
    * Manifest: ProcessTool-Process-Deployment: org.aperteworkflow.process.favorite.quote
 3. Open the [[Aperte Process Editor]].
 4. Switch to ```Process Permissions``` tab.
@@ -208,15 +208,27 @@ The modeling work is actually done at that point. What's left are some finishing
 9. Make sure to save the process diagram.
 
 ## Deploying the process
-By this point the process should be fully created and ready for deploying. 
+By this point the process should be fully developed and thus ready for deploying. Let's give it a try. 
 
-1. Press the ```Deploy``` button in Editor top menu.
+1. The finished process should look like shown below.
+[[/images/modeler/step-by-step/process-definition-finished.png|frame]]
+2. Press the ```Deploy``` button in Editor top menu.
 [[/images/modeler/step-by-step/deploy-button.png|frame]]
-2. Wait for the confirmation to appear.
+3. Wait for the confirmation to appear.
 [[/images/modeler/step-by-step/deploy-success.png|frame]]
 
 
-## Testing the results
+## Testing the process
+To test the process you will need to navigate to Aperte Workflow runtime environment and display [[Aperte Workflow Activities]] portlet.
+
+1. Start new process instance for ```Favorite Quote Submissions``` process. 
+[[/images/modeler/step-by-step/activities-start-new-process.png|frame]]
+2. Fill in the quote and it's author. You may also provide comments by pressing the ```Add comment``` button. Press ```Submit``` when done.
+3. You should see that new task has appeared in ```Submitted Quotes```. Click on the queue name and claim the task. Do note that you need Liferay Administrator role for that. If you have submitted the quote from normal Liferay User account, you may need to switch accounts and login again. We configured that intentionally in [defining task assignment section](#wiki-defining-task-assignment).
+[[/images/modeler/step-by-step/activities-queues-new-submission.png|frame]] 
+4. If you decide to accept the quote, by pressing the ```Accept data```, open your web server logs (if you use our bundles open the _<bundle-home>/tomcat-6.0.29/logs/catalina.out_ file) and search for it there. 
+5. If you decide to reject the quote you are going to be asked to provide short comment after pressing ```Reject data``` button. The process is going to be redirected to ```input-data``` task and assigned to the user who created it.
 
 
-## Further read
+## Epilogue
+We hope that now, after completing this tutorial, you are more familiar with [[Aperte Modeler]]. We encourage you to experiment with this tool by creating more sophisticated user interface and employing provided automatic steps to integrate [Drools](Drools Step plugin) or [Mule ESB](Mule ESB plugin).

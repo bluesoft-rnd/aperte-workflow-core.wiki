@@ -1,9 +1,9 @@
-This article serves as basic overview for process diagram that can be constructed with Aperte Workflow Modeler. All currently available BPMN2.0/JPDL4 constructs are described here. For Aperte Workflow specific constructs one may want to read separate articles on [[Aperte Action Editor]], [[Aperte Step Editor]] and [[Aperte Process Editor]].
+This article serves as basic overview for process diagram that can be constructed in [[Aperte Modeler]]. All currently available BPMN 2.0 /JPDL 4 elements are described here. For Aperte Workflow specific constructs one may want to read separate articles on [[Aperte Action Editor]], [[Aperte Step Editor]] and [[Aperte Process Editor]].
 
 
-## BPMN2.0/JPDL4 constructs
+## BPMN 2.0 / JPDL 4 constructs
 
-Aperte Workflow Modeler currently provides only certain set of supported diagram symbols. We are working towards full BPMN2.0 compatibility in next releases. 
+Aperte Modeler currently provides only certain set of supported diagram symbols. We are working towards full BPMN 2.0 compatibility in next releases however we are not there just yet. 
 
 * [[Start event]]
 * [[End event]]
