@@ -2,7 +2,7 @@
 
 ## Plugin capabilities
 
-* Executing Drools rules as process steps
+* Executing Drools rules in process steps, returning evaluated value as process attribute
 
 
 ## Provided components
