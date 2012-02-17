@@ -1,4 +1,4 @@
-[[Aperte Modeler]] utilizes acknowledged open source technologies while not requiring full JavaEE stack functionality. That combination greatly increases portability. Therefore even if your application server of choice is not listed here, chances are it still may support the Aperte Workflow Modeler. 
+[[Aperte Modeler]] utilizes acknowledged open source technologies while not requiring full JavaEE stack functionality. That combination greatly increases portability. Therefore even if your application server of choice is not listed here, chances are it still may support the Aperte Modeler. 
 
 
 ## Servlet Containers / Application Servers
@@ -14,7 +14,7 @@ The list below consists servlet containers / application servers that Aperte Mod
 
 ## Web browsers
 
-Aperte Workflow Modeler is accessible from every web browser supported by Signavio Core Components library. 
+Aperte Modeler is accessible from every web browser supported by Signavio Core Components library. 
 
 |**Web browser**|**Status**|**Notes**|
 |:--------------|:---------|:--------|
