@@ -1,4 +1,4 @@
-This step implementation is part of [[Drools Step plugin]]. It provides means to invoke a predefined [Drools](http://www.jboss.org/drools) rule. During rule evaluation process instance object and all of it's attributes are available as rule facts. This not only provides an easy way to read process information, but also allows rules to set new attributes, if something more than just one atomic rule result is desired. The rule result is stored inside _result_ process variable.
+This step implementation is part of [[Drools Step plugin]]. It provides means to invoke a predefined [Drools](http://www.jboss.org/drools) rule. During rule evaluation process instance object and all of it's attributes are available as rule facts. This not only provides an easy way to read process information, but also allows rules to set new attributes, if something more than just a single rule result is required. The actual rule result is always stored inside _result_ process variable.
 
 
 ## Parameters
