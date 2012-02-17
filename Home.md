@@ -19,7 +19,7 @@
 * [[JTA support in Aperte Workflow]]
 
 # Development
-* [[Aperte Workflow Modeler]]
+* [[Aperte Modeler]]
 * [[Aperte Workflow source code repositories]] 
 * [[Setting up development environment with Apache Maven]]
 * [[Setting up development environment with Eclipse]]
