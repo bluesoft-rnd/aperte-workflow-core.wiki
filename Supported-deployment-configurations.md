@@ -30,7 +30,7 @@ The list below consists servlet containers/application servers that Aperte Workf
 | Tomcat 6 | OK | |
 | Tomcat 7 | OK | |
 | Jetty 6.1.24 | needs testing | |
-| JBoss AS 5.1 | OK | |
+| JBoss AS 5.1 | OK | To run Aperte Modeler in JBoss, you may need to unpack apertemodeler.war file |
 | JBoss AS 6.0 | needs testing | |
 | JBoss AS 7.1 | needs testing | |
 | WebSphere Application Server 7 | OK* | *support for IBM WebSphere AS is not yet available in Open Source version |
