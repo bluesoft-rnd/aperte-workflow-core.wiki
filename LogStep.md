@@ -1,4 +1,4 @@
-This step implementation is part of [[Log Step plugin]]. By invoking it one gets a chance to log a message into the Aperte Workflow logs. 
+This step implementation is part of [[Log Step plugin]]. By invoking it one gets a chance to log a message into the Aperte Workflow logs. The message itself is also returned as step result.
 
 Each message can be enriched with process instance attributes values by using the ```${attributeKey}``` syntax. However it's up to process instance attribute to provide meaningful to string conversion. Currently no Java Bean syntax is supported, so one can not access directly specific attribute properties.
 
@@ -17,9 +17,13 @@ Each message can be enriched with process instance attributes values by using th
 This examples shows how to log a message in ```log-user-step``` that contains a process instance attribute available by key ```user```.
 
 ```xml
-<java auto-wire="true" cache="false" 
+<java name="log-user-step"  
       class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction"
-      g="460,25,100,80" method="invoke" name="log-user-step" var="result">
+      g="460,25,100,80"
+      auto-wire="true" 
+      cache="false"
+      method="invoke" 
+      var="result">
   <field name="stepName">
     <string value="LogStep"/>
   </field>
