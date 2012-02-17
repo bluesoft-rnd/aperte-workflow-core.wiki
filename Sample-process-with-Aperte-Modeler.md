@@ -12,7 +12,7 @@ This tutorial assumes that one have already installed and configured Aperte Work
 
 
 ## Authenticating 
-1. Navigate to the [[Aperte Modeler]] webpage, e.g. [[http://localhost:8080/modeler-1.0]]. 
+1. Navigate to the [[Aperte Modeler]] webpage, e.g. [[http://localhost:8080/apertemodeler]]. 
 2. If asked for credentials, provide them from the underlying Liferay Portal installation, e.g. 
     * User Name: joebloggs 
     * Password: test
@@ -219,7 +219,7 @@ By this point the process should be fully developed and thus ready for deploying
 
 
 ## Testing the process
-To test the process you will need to log into Aperte Workflow runtime environment and open up [[Aperte Workflow Activities]] portlet.
+To test the process you will need to navigate to Aperte Workflow runtime environment and display [[Aperte Workflow Activities]] portlet.
 
 1. Start new process instance for ```Favorite Quote Submissions``` process. 
 [[/images/modeler/step-by-step/activities-start-new-process.png|frame]]
@@ -230,5 +230,5 @@ To test the process you will need to log into Aperte Workflow runtime environmen
 5. If you decide to reject the quote you are going to be asked to provide short comment after pressing ```Reject data``` button. The process is going to be redirected to ```input-data``` task and assigned to the user who created it.
 
 
-## 
-
+## Epilogue
+We hope that now, after completing this tutorial, you are more familiar with [[Aperte Modeler]]. We encourage you to experiment with this tool by creating more sophisticated user interface and employing provided automatic steps to integrate [Drools](Drools Step plugin) or [Mule ESB](Mule ESB plugin).
