@@ -5,7 +5,7 @@ This step implementation is part of [[Drools Step plugin]]. It provides means to
 
 |**Parameter name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
-| ruleUrl | String | True | | Resource path of the drools rule _.drl_ source file. If the path is not absolute, it is going to be prepended with _drools.rules.baseurl_ setting from _pt_setting_ table. |
+| ruleUrl | String | True |- | Resource path of the drools rule _.drl_ source file. If the path is not absolute, it is going to be prepended with _drools.rules.baseurl_ setting from _pt_setting_ table. |
 
 
 ## Example
