@@ -13,7 +13,8 @@ Aperte Process Editor can be accessed from the diagram top menu, by clicking it'
 
 Upon accessing the editor opens new popup window split into four tabs:
 
-* Process permissions 
+* Process permissions
+* Process definition 
 * Process queues
 * Process messages
 * Other
@@ -32,6 +33,13 @@ Although a default set of roles loaded from Liferay Portal installation is alway
 [[/images/modeler/process-editor/process-permissions-custom-role.png|alt=Defining custom role, press Enter to accept|frame|align=center]]
 
 
+## Process definition
+
+This tab allows to input both the process description and commentary. Those values are not necessary however it's a good idea to provide them because they will be used to display the process to the user, and generated defaults may not always adequate.
+
+[[/images/modeler/process-editor/process-definition.png|alt=Providing process description and commentary|frame|align=center]]
+
+
 ## Process queues
 
 The process queues tab allows to define queues used for process' task assignment and segregation. For each queue a separate horizontal component is displayed, consisting of queue name, editable description and editable list of roles. 
@@ -43,7 +51,9 @@ The role list behavior is similar to process permissions tab, however here every
 
 ## Process messages
 
-The process messages tab provides a simple properties editor that can be used to internationalize strings used by the process. Please remember that when providing input one should obey the [Java Properties](http://docs.oracle.com/javase/1.6/docs/api/java/util/Properties.html) format and rules. Although the properties are always encoded in US-ASCII the editor allows to enter UTF-8 characters, taking care of proper escaping and conversion to \uXXX syntax.
+The process messages tab provides a simple properties editor that can be used to internationalize strings used by the process. Please remember that when providing input one should obey the [Java Properties](http://docs.oracle.com/javase/1.6/docs/api/java/util/Properties.html) format and rules. Although the properties are always encoded in US-ASCII the editor allows to enter UTF-8 characters, taking care of proper escaping and conversion to \uXXX syntax. 
+
+Each nested tab represents one particular set of language translations.
 
 [[/images/modeler/process-editor/process-messages.png|alt=Process messages editor with UTF-8 characters|frame|align=center]] 
 
@@ -55,6 +65,4 @@ This tab contains all the little things that were to small to give them their ow
 * Process logo icon 
  
 [[/images/modeler/process-editor/other.png|alt=Custom process logo icon|frame|align=center]] 
-
- 
 
