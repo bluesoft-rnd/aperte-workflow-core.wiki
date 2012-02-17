@@ -9,7 +9,7 @@ Each message can be enriched with process instance attributes values by using th
 |:-----------------|:-------|:-----------|:----------------|:--------------|
 | loggerLevel | String | False | INFO | Level of the logger to be used, as described by [Java Util Logging](http://docs.oracle.com/javase/6/docs/api/java/util/logging/Level.html).  |
 | loggerName | String | False | org.aperteworkflow.plugin.ext.log.LogStep | Name of the logger to be used, as described tby the [Java Util Logging](http://docs.oracle.com/javase/6/docs/api/java/util/logging/Logger.html) |
-| message | String | required |- | The message to be used |
+| message | String | required |- | The message content to be used. |
 
 
 ## Example
