@@ -37,6 +37,7 @@
 * [[Drools Step plugin]]
 * [[Email Capture plugin]]
 * [[Files Capture plugin]]
+* [[Log Step plugin]]
 * [[Mule ESB plugin]]
 * [[Process Deadlines plugin]]
 * [[Report Step plugin]]
