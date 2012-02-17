@@ -16,14 +16,8 @@ Base Widgets plugin provides the basic set of widgets that can be reused or exte
 
 The plugin source code can be obtained from its Aperte Workflow [github repository](https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/plugins/base-widgets/).
 
+
 ## Plugin installation
 
-Copy the plugin jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either _${aperte.workflow.home}/osgi-plugins_ or _${liferay.home}/osgi-plugins_.
-
-Base widgets distribution is included with [Aperte Workflow installation bundles](https://sourceforge.net/projects/aperteworkflow/files/). 
-
-
-
-
-
+Copy the plugin jar into your existing Aperte Workflow installation. Place it into bundle installation directory. If not changed in PluginServlet init parameters it should be either ```${aperte.workflow.home}/osgi-plugins``` or ```${liferay.home}/osgi-plugins```.
   
