@@ -14,10 +14,12 @@ Each message can be enriched with process instance attributes values by using th
 
 ## Example
 
-This examples shows how to log a message that contains a process instance attribute by key ```user```.
+This examples shows how to log a message in ```log-user-step``` that contains a process instance attribute available by key ```user```.
 
 ```xml
-<java auto-wire="true" cache="false" class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction" g="460,25,100,80" method="invoke" name="echo-data" var="result">
+<java auto-wire="true" cache="false" 
+      class="pl.net.bluesoft.rnd.pt.ext.jbpm.JbpmStepAction"
+      g="460,25,100,80" method="invoke" name="log-user-step" var="result">
   <field name="stepName">
     <string value="LogStep"/>
   </field>
