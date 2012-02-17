@@ -1,9 +1,9 @@
-Aperte Workflow Modeler utilizes acknowledged open source technologies and doesn't require full JavaEE stack functionality. That combination greatly increases portability. Therefore even if your application server of choice is not listed here, chances are it still may support the Aperte Workflow Modeler. 
+[[Aperte Modeler]] utilizes acknowledged open source technologies while not requiring full JavaEE stack functionality. That combination greatly increases portability. Therefore even if your application server of choice is not listed here, chances are it still may support the Aperte Workflow Modeler. 
 
 
-## Servlet Containers/Application Servers
+## Servlet Containers / Application Servers
 
-The list below consists servlet containers/application servers that Aperte Workflow Modeler is regularly tested against.
+The list below consists servlet containers / application servers that Aperte Modeler is regularly tested against.
 
 |**Container**|**Status**|**Notes**|
 |:------------|:---------|:--------|
