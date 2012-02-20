@@ -1,6 +1,8 @@
 [[/images/logo.png]]
 
-[[BETA2 Release notes]]
+# Version history
+* 2011-02-17: Aperte Workflow 1.0 [[1.0 Release notes]] | [Download](https://sourceforge.net/projects/aperteworkflow/files/AW1.0/)
+* 2011-02-02: Aperte Workflow BETA2 [[BETA2 Release notes]] | [Download](https://sourceforge.net/projects/aperteworkflow/files/BETA2/)
 
 # Installation 
 * [[Quick start guide]]
