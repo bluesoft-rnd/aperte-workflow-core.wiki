@@ -1,5 +1,7 @@
 [[/images/logo.png]]
 
+Aperte Workflow is a compilation of well-known, stable and mature frameworks into a complete BPM solution suite available under GNU LGPL. For more information, please visit project site at [[http://www.aperteworkflow.org/]].
+
 # Version history
 * 2011-02-17: Aperte Workflow 1.0 [[1.0 Release notes]] | [Download](https://sourceforge.net/projects/aperteworkflow/files/AW1.0/)
 * 2011-02-02: Aperte Workflow BETA2 [[BETA2 Release notes]] | [Download](https://sourceforge.net/projects/aperteworkflow/files/BETA2/)
@@ -9,7 +11,6 @@
 * [[Supported deployment configurations]]
 * [[Demonstration environment]]
 * [[External documentation]]
-
 
 # Overview
 * [[Architecture overview]]
