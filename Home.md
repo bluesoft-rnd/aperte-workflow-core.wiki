@@ -29,6 +29,7 @@ Aperte Workflow is a compilation of well-known, stable and mature frameworks int
 * [[Setting up development environment with IntelliJ IDEA Community Edition]]
 * [[Creating simple process]]
 * [[Creating sample widgets]]
+* [[Dynamic widgets - scripting]] 
 
 # Management
  * [[Administrative portlets]]
