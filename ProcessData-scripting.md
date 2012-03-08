@@ -20,11 +20,11 @@ Script has access to argument map, containing:
 
 ## Example
 
-Widget definition below renders option group select (radio buttons) and two date fields:
+Widget definition below:
 
     <widgetsDefinition>
         <form>
-          <radioSelect id="select" dynamicValidation="true" defaultSelect="0">
+          <radioSelect id="select" dynamicValidation="true" defaultSelect="1">
             <item key="1" value="One-way"/>
             <item key="2" value="Round-trip"/>
           </radioSelect>
@@ -32,6 +32,10 @@ Widget definition below renders option group select (radio buttons) and two date
           <date bind="returnDate" caption="Return" id="rd" visible="false" format="dd-MM-yyyy"/>
         </form>
     </widgetsDefinition>
+
+renders simple form:
+
+[[/images/modeler/widgets/processdata widgets scripting example.png]]
 
 This groovy snippet shows/hides the second date field, depending on selected option:
 
