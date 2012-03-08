@@ -15,27 +15,27 @@ Script code could be provided via URL to external resource or entered directly (
 
 Script has access to argument map, containing:
 
-* objects of [WidgetElement](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/plugins/base-widgets/src/main/java/pl/net/bluesoft/rnd/processtool/ui/basewidgets/xml/jaxb/WidgetElement.java) class, with its _id_ property as a key (has to be not null and unique in scope of the widget)
-* one object of [ProcessInstance](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/core/model/src/main/java/pl/net/bluesoft/rnd/processtool/model/ProcessInstance.java) class, identified by "process" key
+* objects of [WidgetElement](https://github.com/bluesoft-rnd/aperte-workflow-core/wiki/ProcessData-simple-form-elements) class, with its _id_ property as a key (has to be not null and unique in scope of the widget)
+* [ProcessInstance](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/core/model/src/main/java/pl/net/bluesoft/rnd/processtool/model/ProcessInstance.java) object, identified by "process" key
 
-WidgetElement class represents properties of basic widget elements, like forms fields and layouts.  ProcessInstance allows access to process attributes.
+WidgetElement class represents properties of basic widget elements, like forms fields and layouts.  ProcessInstance e.g. allows access also to not bound process attributes.
 
-## Sample code
+## Example
 
-Widget definition
+Widget definition below renders option group select (radio buttons) and two date fields:
 
     <widgetsDefinition>
-      <radioSelect fullSize="false" undefinedSize="false" readonly="false" id="select" dynamicValidation="true" defaultSelect="0" required="false">
-        <item key="1" value="One-way"/>
-        <item key="2" value="Round-trip"/>
-      </radioSelect>
         <form>
-          <date bind="departureDate" readonly="false" caption="Departure date" id="dd" dynamicValidation="false" format="dd-MM-yyyy" required="true"/>
-          <date bind="returnDate" readonly="false" caption="Return" id="rd" visible="false" dynamicValidation="false" format="dd-MM-yyyy" required="false"/>
+          <radioSelect id="select" dynamicValidation="true" defaultSelect="0">
+            <item key="1" value="One-way"/>
+            <item key="2" value="Round-trip"/>
+          </radioSelect>
+          <date bind="departureDate" readonly="false" caption="Departure date" id="dd" format="dd-MM-yyyy"/>
+          <date bind="returnDate" caption="Return" id="rd" visible="false" format="dd-MM-yyyy"/>
         </form>
     </widgetsDefinition>
 
-Script code (in groovy)
+This groovy snippet shows/hides the second date field, depending on selected option:
 
 ```groovy
 if(select.getValue().equals("1"))
