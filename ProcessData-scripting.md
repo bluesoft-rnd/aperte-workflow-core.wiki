@@ -2,7 +2,7 @@ Scripting feature allows to enhance [[ProcessData widget]] elements with dynamic
 
 ## Scripting engines
 
-In order to enable scripting, there should be installed [[Scripting plugin]] and at least one engine plugin. At the moment, supported are languages:
+In order to enable scripting, there should be installed [[Scripting module]] and at least one engine plugin. At the moment, supported are languages:
 
 * [Groovy](http://groovy.codehaus.org/)
 * [Drools](http://www.jboss.org/drools)
