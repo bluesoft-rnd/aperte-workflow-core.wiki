@@ -8,11 +8,8 @@ Another language processor can be added by implementing interface:
 
 ```java
 package org.aperteworkflow.scripting;
-
 public interface ScriptProcessor {
-
     Map<String, Object> process(Map<String, Object> vars, InputStream script) throws Exception;
-
     void validate(InputStream script) throws ScriptValidationException;
 }
 ``` 
