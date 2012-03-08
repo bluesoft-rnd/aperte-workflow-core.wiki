@@ -8,11 +8,15 @@ Another language processor can be added by implementing interface:
 
 ```java
 package org.aperteworkflow.scripting;
+
 public interface ScriptProcessor {
+
     Map<String, Object> process(Map<String, Object> vars, InputStream script) throws Exception;
+
     void validate(InputStream script) throws ScriptValidationException;
 }
 ``` 
+
 Implementation of the interface should be bundled with necessary dependencies. OSGi bundle /META-INF/MANIFEST.MF file should contain **Script-Processor-Classes** instruction with qualified names of classes implementing ScriptProcessor interface, for example:
 
     Script-Processor-Classes: org.aperteworkflow.contrib.script.groovy.GroovyScriptProcessor
