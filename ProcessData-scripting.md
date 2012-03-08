@@ -35,7 +35,7 @@ Widget definition below:
 
 renders simple form:
 
-[[/images/modeler/widgets/processdata widgets scripting example.png]]
+[[/images/modeler/widgets/processdata widget scripting example.png]]
 
 This groovy snippet shows/hides the second date field, depending on selected option:
 
