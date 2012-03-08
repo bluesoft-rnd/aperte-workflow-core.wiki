@@ -17,11 +17,10 @@ This widget is part of [[Base Widgets plugin]].
 |:------------------|:--------------|
 | EDIT | Required to edit any form element inside this widget. Otherwise the form element is read only. |
 
+## Scripting
+See dedicated page [[ProcessData scripting]].
 
 ## Available form elements
-
-### Scripting
-See dedicated page [[ProcessData scripting]].
 
 ### Simple form elements 
 See dedicated page [[ProcessData simple form elements]].
