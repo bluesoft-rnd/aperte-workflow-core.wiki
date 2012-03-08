@@ -7,6 +7,7 @@ Aperte Workflow currently provides support for [Groovy](http://groovy.codehaus.o
 Another language processor can be added by implementing interface:
 
 ```java
+
 package org.aperteworkflow.scripting;
 
 public interface ScriptProcessor {
@@ -15,6 +16,7 @@ public interface ScriptProcessor {
 
     void validate(InputStream script) throws ScriptValidationException;
 }
+
 ``` 
 
 Implementation of the interface should be bundled with necessary dependencies. OSGi bundle /META-INF/MANIFEST.MF file should contain **Script-Processor-Classes** instruction with qualified names of classes implementing ScriptProcessor interface, for example:
