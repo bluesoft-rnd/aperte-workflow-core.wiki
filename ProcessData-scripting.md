@@ -11,14 +11,14 @@ In order to enable scripting, there should be installed [[Scripting plugin]] and
 
 Script code could be provided via URL to external resource or entered directly (if URL is not specified).   Please note that in first case, only URL is stored in process definition - source code is loaded every time script is run.
 
-## Script input
+## Script arguments
 
 Script has access to argument map, containing:
 
-* objects of [WidgetElement](https://github.com/bluesoft-rnd/aperte-workflow-core/wiki/ProcessData-simple-form-elements) class, with its _id_ property as a key (has to be not null and unique in scope of the widget)
-* [ProcessInstance](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/core/model/src/main/java/pl/net/bluesoft/rnd/processtool/model/ProcessInstance.java) object, identified by "process" key
+* [WidgetElement](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/plugins/base-widgets/src/main/java/pl/net/bluesoft/rnd/processtool/ui/basewidgets/xml/jaxb/WidgetElement.java) objects, with its _id_ property as a key (has to be defined)
+* [ProcessInstance](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/core/model/src/main/java/pl/net/bluesoft/rnd/processtool/model/ProcessInstance.java) object, which contains all of the process attributes. In argument map identified by "process" key.
 
-WidgetElement class represents properties of basic widget elements, like forms fields and layouts.  ProcessInstance e.g. allows access also to not bound process attributes.
+WidgetElement class represents properties of basic widget elements, like forms fields and layouts. Properties of this elements are described in [ProcessData Widget documentation](https://github.com/bluesoft-rnd/aperte-workflow-core/wiki/ProcessData-simple-form-elements).  
 
 ## Example
 
