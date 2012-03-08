@@ -20,6 +20,9 @@ This widget is part of [[Base Widgets plugin]].
 
 ## Available form elements
 
+### Scripting
+See dedicated page [[ProcessData scripting]].
+
 ### Simple form elements 
 See dedicated page [[ProcessData simple form elements]].
 
