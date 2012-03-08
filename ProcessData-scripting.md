@@ -35,9 +35,9 @@ Widget definition
         </form>
     </widgetsDefinition>
 
-Script code
+Script code (in groovy)
 
-```
+```groovy
 if(select.getValue().equals("1"))
    rd.setVisible(false)
 if(select.getValue().equals("2"))
