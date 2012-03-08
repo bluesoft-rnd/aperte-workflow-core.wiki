@@ -18,8 +18,6 @@ Script has access to argument map, containing:
 * [WidgetElement](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/plugins/base-widgets/src/main/java/pl/net/bluesoft/rnd/processtool/ui/basewidgets/xml/jaxb/WidgetElement.java) objects, with its _id_ property as a key (has to be defined). Those objects represent ProcessData form elements: [containers](https://github.com/bluesoft-rnd/aperte-workflow-core/wiki/ProcessData-container-form-elements) and [simple elements](https://github.com/bluesoft-rnd/aperte-workflow-core/wiki/ProcessData-simple-form-elements). 
 * [ProcessInstance](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/core/model/src/main/java/pl/net/bluesoft/rnd/processtool/model/ProcessInstance.java) object, which contains all of the process attributes. In argument map identified by "process" key.
 
-WidgetElement class represents properties of basic widget elements, like forms fields and layouts. Properties of this elements are described in [ProcessData Widget documentation](https://github.com/bluesoft-rnd/aperte-workflow-core/wiki/ProcessData-simple-form-elements).  
-
 ## Example
 
 Widget definition below renders option group select (radio buttons) and two date fields:
