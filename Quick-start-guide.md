@@ -77,8 +77,7 @@ This approach assumes one has previously installed and configured Liferay Portal
 6. From the top bar select _Add > More_. Now You should see new Aperte Workflow group with four portlets, as on the picture below [[/images/liferay/aperte-workflow-portlets-adding.png]]
 7. Drag or add the _Aperte Workflow Activities portlet_ to the page.
 8. You can put any additional Aperte Workflow plugins (widgets, mule plugin, process definitions) into _osgi-plugins_ directory - they should be detected and deployed automatically. Or you can use administrative portlets from Liferay Control Panel to manage plugins, process definitions and process instances.
-9. To install Aperte Modeler, follow these [[instructions | Getting started with the Aperte Workflow Modeler]].
+9. To install Aperte Modeler, follow these [[instructions | Getting started with the Aperte Modeler]].
 10. Please note, that in this configuration, no plugins have been installed. You can download ready-to-use plugins from [[https://sourceforge.net/projects/aperteworkflow/files/AW1.0/plugins/]] and deploy them using Aperte Workflow Plugin Manager portlet available in Liferay Control Panel or by putting them inside of _$LIFERAY_HOME/osgi-plugins_ directory.
-
 
 
