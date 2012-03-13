@@ -8,6 +8,7 @@ Aperte Workflow is a compilation of well-known, stable and mature frameworks int
 
 # Installation 
 * [[Quick start guide]]
+* [[Compilation guide]]
 * [[Supported deployment configurations]]
 * [[Demonstration environment]]
 * [[External documentation]]
