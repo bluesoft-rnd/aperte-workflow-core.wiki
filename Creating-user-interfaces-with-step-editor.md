@@ -1,9 +1,9 @@
 In this tutorial, you will learn how to build complex user interfaces for human steps. Tutorial includes:
 
-1. Assumptions
-2. Creating dummy process
-3. Creating task's layout
-4. Adding dynamical behaviour with scripting
+**1. Assumptions**
+**2. Creating dummy process**
+**3. Creating task's layout**
+**4. Adding dynamical behaviour with scripting**
 
 # Assumptions
 
@@ -27,24 +27,24 @@ At first, create in Aperte Modeler a dummy process with only one step, following
 5. Save the design - your dummy process is ready.
 
 # Creating task's layout
-Step Editor is a tool for creating user step interface. Open it by clicking on the task and later on Aperte Workflow logo, which will apear below.
+Now we will edit step layout with Step Editor.
 
+1. Open it by clicking on the task and later on Aperte Workflow logo, which will apear below.    
     [[/images/modeler/tutorials/interface/4.png|frame]]
-
-1. Click on _Assignment_ tab and set _Assignee_ field to value _#{initiator}_:
+2. Click on _Assignment_ tab and set _Assignee_ field to value _#{initiator}_:
     [[/images/modeler/tutorials/interface/2.1.png|frame]]
-2. Drag _Advanced Data Block_ from available widgets list and drop below _Step_ in the _Step Structure_ tree. Click on the new node to edit its attributes.
+3. Drag _Advanced Data Block_ from available widgets list and drop below _Step_ in the _Step Structure_ tree. Click on the new node to edit its attributes.
     [[/images/modeler/tutorials/interface/5.png|frame]]
-3. In the _Hierarchy editor_, drag and drop elements to widget hierarchy tree to create structure as on the picture below.
+4. In the _Hierarchy editor_, drag and drop elements to widget hierarchy tree to create structure as on the picture below.
     [[/images/modeler/tutorials/interface/6.png|frame]]
-4. Edit each properties as shown on pictures below:
+5. Edit each properties as shown on pictures below:
     [[/images/modeler/tutorials/interface/7.1.png|frame]]
     [[/images/modeler/tutorials/interface/7.2.png|frame]]
     [[/images/modeler/tutorials/interface/7.3.png|frame]]
     [[/images/modeler/tutorials/interface/7.4.png|frame]]
     [[/images/modeler/tutorials/interface/7.5.png|frame]]
 
-5. Click on _Widget preview_ tab - you should see something like on the picture:
+6. Click on _Widget preview_ tab - you should see something like on the picture:
     [[/images/modeler/tutorials/interface/8.png|frame]]
 
 # Adding dynamical behaviour with scripting
