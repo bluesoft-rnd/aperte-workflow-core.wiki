@@ -94,5 +94,4 @@ if("FALSE".equals(tripType.getValue()))
 
 [[/images/modeler/tutorials/interface/12.png|frame]]
 
-[[/images/modeler/tutorials/interface/13.1.png|frame]]
-[[/images/modeler/tutorials/interface/13.2.png|frame]]
+[[/images/modeler/tutorials/interface/13.1.png|frame]][[/images/modeler/tutorials/interface/13.2.png|frame]]
