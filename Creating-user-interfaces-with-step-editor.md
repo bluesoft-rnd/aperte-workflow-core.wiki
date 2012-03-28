@@ -7,7 +7,7 @@ In this tutorial, you will learn how to build complex user interfaces for human 
 
 # Assumptions
 
-We assume that you have previously [installed] Aperte Workflow with Aperte Modeler and have deployed those bundles:
+We assume that you have previously [[installed|Quick start guide]] Aperte Workflow with Aperte Modeler and have deployed those bundles:
 
 * base-widgets 
 * scripting 
