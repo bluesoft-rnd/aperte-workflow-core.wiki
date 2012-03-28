@@ -1,9 +1,11 @@
 In this tutorial, you will learn how to build complex user interfaces for human steps. Tutorial includes:
 
-**1. Assumptions**
-**2. Creating dummy process**
-**3. Creating task's layout**
-**4. Adding dynamical behaviour with scripting**
+**
+1. Assumptions
+2. Creating dummy process
+3. Creating task's layout
+4. Adding dynamical behaviour with scripting
+**
 
 # Assumptions
 
