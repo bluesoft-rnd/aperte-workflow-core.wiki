@@ -28,7 +28,9 @@ At first, create in Aperte Modeler a dummy process with only one step, following
 
 # Creating task's layout
 Step Editor is a tool for creating user step interface. Open it by clicking on the task and later on Aperte Workflow logo, which will apear below.
+
     [[/images/modeler/tutorials/interface/4.png|frame]]
+
 1. Click on _Assignment_ tab and set _Assignee_ field to value _#{initiator}_:
     [[/images/modeler/tutorials/interface/2.1.png|frame]]
 2. Drag _Advanced Data Block_ from available widgets list and drop below _Step_ in the _Step Structure_ tree. Click on the new node to edit its attributes.
@@ -42,7 +44,7 @@ Step Editor is a tool for creating user step interface. Open it by clicking on t
     [[/images/modeler/tutorials/interface/7.4.png|frame]]
     [[/images/modeler/tutorials/interface/7.5.png|frame]]
 
-4. Click on _Widget preview_ tab - you should see something like on the picture:
+5. Click on _Widget preview_ tab - you should see something like on the picture:
     [[/images/modeler/tutorials/interface/8.png|frame]]
 
 # Adding dynamical behaviour with scripting
@@ -65,6 +67,9 @@ We can achieve this using scripting supported by Aperte Workflow. In this tutori
         returnDate.setVisible(true);
     ``` 
     [[/images/modeler/tutorials/interface/11.png|frame]]
-5. To test it, click _Widget preview_ tab in Step Editor or save it and deploy the process - scripting works in both ways. 
+5. To test it, click _Widget preview_ tab in Step Editor or save it and deploy the process - scripting works in both cases. 
+
+Preview:
     [[/images/modeler/tutorials/interface/12.png|frame]]
-    [[/images/modeler/tutorials/interface/13.1.png|frame]][[/images/modeler/tutorials/interface/13.2.png|frame]]
+Deployed process:
+[[/images/modeler/tutorials/interface/13.1.png|frame]][[/images/modeler/tutorials/interface/13.2.png|frame]]
