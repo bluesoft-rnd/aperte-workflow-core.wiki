@@ -35,4 +35,4 @@ To get familiar with some concepts and the application itself we provide a set o
 7. [[Aperte Workflow runtime editors]]
 8. [[Sample process with Aperte Modeler]]
 9. [[Creating user interfaces with Step Editor]]
-10. [[Creating automatic steps]]
+10. [[Creating automatic steps with Mule]]
