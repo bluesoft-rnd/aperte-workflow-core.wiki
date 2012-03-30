@@ -139,7 +139,7 @@ Using Aperte Workflow's Mule plugin, we can embed mule service inside our applic
     mvn clean:package
     ```
 
-    This will build our bundle. You should find it as target/simple-mule-step-1.0-SNAPSHOT.jar.
+    This will build our bundle. You should find it as **target/simple-mule-step-1.0-SNAPSHOT.jar**.
 
 5. To deploy the bundle to Aperte Workflow just copy the jar file into osgi-plugins inside AWF's Liferay distribution.
 
