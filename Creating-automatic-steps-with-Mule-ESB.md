@@ -25,27 +25,37 @@ During this tutorial we will create a simple process, which:
 #Create the sample process in Modeler
 
 1. Create the diagram as on the picture
-    [1]
+    [[/images/modeler/tutorials/mulestep/1.png|frame]]
 2. Edit process attributes
-    [2]
+    [[/images/modeler/tutorials/mulestep/2.png|frame]]
 3. Set _Process data_ task type to _MuleStep_
-    [3]
+    [[/images/modeler/tutorials/mulestep/3.png|frame]]
 4. Edit _Process data_ task
-    [5]
-
+    [[/images/modeler/tutorials/mulestep/4.png|frame]]
+5. Create simple forms in human tasks, adding AdvancedDataBlock widget with one InputWidgetElement in each. Bind elements to process instance's attributes with _bind_ property:
+     [[/images/modeler/tutorials/mulestep/2.1.png|frame|alt=Enter data task]]
+     [[/images/modeler/tutorials/mulestep/2.2.png|frame|alt=Display data task]]
+     Don't forget about setting permissions and assignments in those tasks!
 
 #Create mule service to be called	
 
 Using Aperte Workflow's Mule plugin, we can embed mule service inside our application just as an OSGi bundle.  Now we will create maven project to build such a bundle.
 
-1. Using maven archetype plugin, create directory structure of the project. Open console window and type:
+1. Create directory structure as below (without files):
 
-    ```  
-    mvn archetype:generate -DgroupId=org.aperteworkflow.tutorial.mule -DartifactId=simple-mule-step -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
     ```
+    $ tree
+    .
+    └── simple-mule-step
+        ├── (pom.xml)
+        └── src
+            └── main
+                └── resources
+                    └── (simple-mule-step.xml)
 
-    We need only pom.xml file and src/main/resources directory, the rest can be deleted.
-2. Open pom.xml file and replace its contents with code below:
+    ```
+      
+2. Create pom.xml file with code below as a content:
 
     ```xml
     <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -135,6 +145,7 @@ Using Aperte Workflow's Mule plugin, we can embed mule service inside our applic
 
 #Summary
 Now you can test the sample process - just deploy the process from Modeler and start it from Aperte's Activities portlet - it should look like this:
-[6 x3]
+
+[[/images/modeler/tutorials/mulestep/6.1.png|frame|alt=Enter data task]][[/images/modeler/tutorials/mulestep/6.2.png|frame|alt=Display data task]]
 
 For further reference, please check Mule ESB documentation at <http://www.mulesoft.org>.
