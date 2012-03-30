@@ -38,14 +38,21 @@ During this tutorial we will create a simple process, which:
 
 Using Aperte Workflow's Mule plugin, we can embed mule service inside our application just as an OSGi bundle.  Now we will create maven project to build such a bundle.
 
-1. Using maven archetype plugin, create directory structure of the project. Open console window and type:
+1. Create directory structure as below (without files):
 
-    ```  
-    mvn archetype:generate -DgroupId=org.aperteworkflow.tutorial.mule -DartifactId=simple-mule-step -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
     ```
+    $ tree
+    .
+    └── simple-mule-step
+        ├── (pom.xml)
+        └── src
+            └── main
+                └── resources
+                    └── (simple-mule-step.xml)
 
-    We need only pom.xml file and src/main/resources directory, the rest can be deleted.
-2. Open pom.xml file and replace its contents with code below:
+    ```
+      
+2. Create pom.xml file with code below as a content:
 
     ```xml
     <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
