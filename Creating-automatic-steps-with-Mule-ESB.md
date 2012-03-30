@@ -25,13 +25,13 @@ During this tutorial we will create a simple process, which:
 #Create the sample process in Modeler
 
 1. Create the diagram as on the picture
-    [1]
+    [[/images/modeler/tutorials/mulestep/1.png|frame]]
 2. Edit process attributes
-    [2]
+    [[/images/modeler/tutorials/mulestep/2.png|frame]]
 3. Set _Process data_ task type to _MuleStep_
-    [3]
+    [[/images/modeler/tutorials/mulestep/3.png|frame]]
 4. Edit _Process data_ task
-    [5]
+    [[/images/modeler/tutorials/mulestep/4.png|frame]]
 
 
 #Create mule service to be called	
