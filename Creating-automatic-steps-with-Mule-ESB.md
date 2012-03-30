@@ -12,7 +12,7 @@ This tutorial covers configuration of steps integrating process with external se
 
 We assume that you have previously installed Aperte Workflow with Aperte Modeler with deployed Mule ESB plugin to enable Mule integration. Additionally, you will need installed Apache Maven in order to build mule service bundle.
 
-We assume that you are familiar with Aperte Modeler, if not please refer to it's [[ tutorials]]
+We assume that you are familiar with Aperte Modeler, if not please refer to it's [[tutorials|Aperte-Modeler]]
 
 #Sample process overview
 
