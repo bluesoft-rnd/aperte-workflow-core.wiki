@@ -11,12 +11,12 @@ Table of contents:
 
 We assume that you have previously [[installed|Quick start guide]] Aperte Workflow with Aperte Modeler and have deployed those bundles:
 
-* base-widgets 
+* base-widgets \*
 * scripting 
 * groovy-script-processor
 
-**Please note that scripting will be supported since version 1.1.** 
-**Until it's officially released,  in order to use scripting you have to build _base-widgets_ from current development version (available in branch master).**
+*\*Please note that scripting will be supported since version 1.1.*
+*Until it's officially released,  in order to use scripting you have to build _base-widgets_ from current development version (available in branch master).*
 
 
 # Creating dummy process
