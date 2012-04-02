@@ -14,7 +14,11 @@ We assume that you have previously [[installed|Quick start guide]] Aperte Workfl
 * base-widgets 
 * scripting 
 * groovy-script-processor
- 
+
+**Please note that scripting will be supported since version 1.1.** 
+**Until it's officially released,  in order to use scripting you have to build _base-widgets_ from current development version (available in branch master).**
+
+
 # Creating dummy process
 
 At first, create in Aperte Modeler a dummy process with only one step, following those steps:
