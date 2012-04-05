@@ -52,29 +52,7 @@ In order to provide access to _SampleWidgetComponent_ class fields, you have to 
 ```java
 package org.aperteworkflow.custom.mywidget;
 
-import java.text.SimpleDateFormat;
-import java.util.Set;
-
-import pl.net.bluesoft.rnd.processtool.ProcessToolContext;
-import pl.net.bluesoft.rnd.processtool.bpm.ProcessToolBpmSession;
-import pl.net.bluesoft.rnd.processtool.model.UserData;
-import pl.net.bluesoft.rnd.processtool.model.config.ProcessStateConfiguration;
-import pl.net.bluesoft.rnd.processtool.model.config.ProcessStateWidget;
-import pl.net.bluesoft.rnd.processtool.ui.widgets.ProcessToolWidget;
-import pl.net.bluesoft.rnd.processtool.ui.widgets.annotations.AliasName;
-import pl.net.bluesoft.rnd.processtool.ui.widgets.annotations.ChildrenAllowed;
-import pl.net.bluesoft.rnd.processtool.ui.widgets.impl.BaseProcessToolVaadinWidget;
-import pl.net.bluesoft.rnd.util.i18n.I18NSource;
-
-import com.liferay.portal.kernel.exception.PortalException;
-import com.liferay.portal.kernel.exception.SystemException;
-import com.liferay.portal.model.Role;
-import com.liferay.portal.model.User;
-import com.liferay.portal.service.UserServiceUtil;
-import com.vaadin.Application;
-import com.vaadin.data.Container;
-import com.vaadin.data.util.BeanItemContainer;
-import com.vaadin.ui.Component;
+[imports...]
 
 @AliasName(name = "Sample Widget")
 @ChildrenAllowed(value = false)
@@ -90,14 +68,11 @@ public class SampleWidget extends BaseProcessToolVaadinWidget {
 			Set<String> permissions, boolean isOwner) {
 
 //		get user from context
-		UserData user = bpmSession.getUser(ProcessToolContext.Util
-				.getThreadProcessToolContext());
-		try {
-			
+		UserData user = bpmSession.getUser(ProcessToolContext.Util				.getThreadProcessToolContext());
+		try {			
 //		load associated liferay user 
 			liferayUser = UserServiceUtil.getUserByEmailAddress(
 					user.getCompanyId(), user.getEmail());
-
 		} catch (SystemException e) {
 			e.printStackTrace();
 		} catch (PortalException e) {
@@ -109,9 +84,7 @@ public class SampleWidget extends BaseProcessToolVaadinWidget {
 
 	@Override
 	public Component render() {
-		return new SampleWidgetComponent() {
-
-			
+		return new SampleWidgetComponent() {			
 			
 			@Override
 			protected void loadData() {
@@ -138,13 +111,10 @@ public class SampleWidget extends BaseProcessToolVaadinWidget {
 		};
 	}
 
-
 	@Override
 	public void addChild(ProcessToolWidget child) {
 		throw new UnsupportedOperationException();
-
 	}
-
 }
 
 ```
