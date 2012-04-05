@@ -23,23 +23,25 @@ This tutorial assumes that you have successfuly installed:
 
 1. From the menu bar, select _File -> New -> Other..._. 
 2. In the opened window select _Maven -> Maven Project_.
-    [6]
+    [[/images/tutorials/custom-widget/6.png|frame]]
 3. Select desired project name and location
 4. Select archetype _org.aperteworkflow:custom-widget-archetype:1.0.1_
-    [7]
+    [[/images/tutorials/custom-widget/7.png|frame]]
     If the archetype's artifact is not on the list, you can add it manually:
-    [9] 
+    [[/images/tutorials/custom-widget/9.png|frame]]
 5. Configure archetype parameters. Additional parameter _widgetName_ is widget's name that will be displayed in modeler.  
-    [8]
+    [[/images/tutorials/custom-widget/8.png|frame]]
 
 
 #Create layout in Visual Designer
 
 1. In the Package Explorer right-click on _SampleWidgetComponent_ and select _Open with -> Vaadin editor_ 
-2. Create layout as on the picture
+2. Create layout as on the picture:
+    
+    [[/images/tutorials/custom-widget/1.png|frame]]
 
-[1]
-
+_Tip: if a desired component is not available from Components palette, i.e. FormLayout, you can set it's type directly in the code_
+ 
 In order to provide access to _SampleWidgetComponent_ class fields, you have to whether generate getters for them or make them protected. In the second option, please not that after any change, Visual Designer  will make them private back.
 
 #Add widget's logic
@@ -161,11 +163,11 @@ public class SampleWidget extends BaseProcessToolVaadinWidget {
 
 1. Enter Aperte Modeler
 2. Create new design as on the picture:
-    [2]
+    [[/images/tutorials/custom-widget/2.png|frame]]
 3. Edit step: drag and drop _Sample Widget_ from available widgets list
-    [3]
+    [[/images/tutorials/custom-widget/3.png|frame]]
 4. Set it's permissions:
-    [4]
+    [[/images/tutorials/custom-widget/4.png|frame]]
 5. Deploy process
 6. Sign in to liferay and test:
-    [5]
+    [[/images/tutorials/custom-widget/5.png|frame]]
