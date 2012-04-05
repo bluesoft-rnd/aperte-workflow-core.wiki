@@ -31,7 +31,8 @@ This tutorial assumes that you have successfuly installed:
     [[/images/tutorials/custom-widget/9.png|frame]]
 5. Configure archetype parameters. Additional parameter _widgetName_ is widget's name that will be displayed in modeler.  
     [[/images/tutorials/custom-widget/8.png|frame]]
-
+6. Generated project should look like this:
+    [[/images/tutorials/custom-widget/10.png|frame]]
 
 #Create layout in Visual Designer
 
