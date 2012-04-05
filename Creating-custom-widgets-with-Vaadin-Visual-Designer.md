@@ -69,7 +69,7 @@ public class SampleWidget extends BaseProcessToolVaadinWidget {
 			Set<String> permissions, boolean isOwner) {
 
 //		get user from context
-		UserData user = bpmSession.getUser(ProcessToolContext.Util				.getThreadProcessToolContext());
+		UserData user = bpmSession.getUser(ProcessToolContext.Util.getThreadProcessToolContext());
 		try {			
 //		load associated liferay user 
 			liferayUser = UserServiceUtil.getUserByEmailAddress(
