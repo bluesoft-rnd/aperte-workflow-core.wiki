@@ -142,3 +142,5 @@ public class SampleWidget extends BaseProcessToolVaadinWidget {
 5. Deploy process
 6. Sign in to liferay and test - you should see something like this:
     [[/images/tutorials/custom-widget/5.png|frame]]
+
+Code for this sample is available in _samples/custom-widget-sample_ (since version 1.1).
