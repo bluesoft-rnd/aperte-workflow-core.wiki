@@ -169,5 +169,5 @@ public class SampleWidget extends BaseProcessToolVaadinWidget {
 4. Set it's permissions:
     [[/images/tutorials/custom-widget/4.png|frame]]
 5. Deploy process
-6. Sign in to liferay and test:
+6. Sign in to liferay and test - you should see something like this:
     [[/images/tutorials/custom-widget/5.png|frame]]
