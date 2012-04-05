@@ -48,7 +48,7 @@ In order to provide access to _SampleWidgetComponent_ class fields, you have to 
 2. Implement _setContext_ and _render_ methods as on code listing below:
 
 ```java
-package org.aperteworkflow.custom;
+package org.aperteworkflow.custom.mywidget;
 
 import java.text.SimpleDateFormat;
 import java.util.Set;
