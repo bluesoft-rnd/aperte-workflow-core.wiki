@@ -37,6 +37,9 @@ This section addresses creating the process diagram and preserving it under the 
 [[/images/modeler/step-by-step/save-process-diagram-button.png|frame]]
 4. Provide the process diagram name ```my-process-diagram``` and suitable description
 [[/images/modeler/step-by-step/save-process-diagram-popup.png|frame]]
+
+**Warning:** Process title should not contains any special characters like: **@#$%^&**, **newline** or any **whitespaces**!
+
 5. Go back to Explorer window and navigate to ```my-modeler-sample``` folder. You should see a new file entitled  ```my-process-diagram```. If during that you are asked by a popup to refresh the view, confirm. Otherwise manual refresh may be required to see your changes.
 [[/images/modeler/step-by-step/save-process-diagram-explorer.png|frame]]
 
@@ -47,6 +50,10 @@ This part shows how to set up simple process model using the BPMN 2.0 notation. 
 1. From the Editor Shape Repository palette [drag and drop](Aperte-Workflow-Modeler-Editor-window#wiki-adding-elements-from-the-shape-repository) ```Start Event``` element.
 2. Name it ```start```. This can be done either by double-clicking the element or by [editing element attributes](Aperte-Workflow-Modeler-Editor-window#wiki-editing-element-attributes).
 3. Using newly created start event element [shortcut menu](Aperte-Workflow-Modeler-Editor-window#wiki-adding-elements-from-the-shortcut-menu) create new ```Task```. Name it ```input-data```.
+ 
+ **Warning:** Task name should not contains any special characters like: **@#$%^&**, **newline** or any **whitespaces**! If one of them occure, modeler automaticly will remove it or, if it is whitespace, will change it to: "_"!
+Additionally every name must be unique.
+
 4. Name the ```Sequence Flow``` between those two elements ```to input```. Your process diagram should look like that now:
 [[/images/modeler/step-by-step/process-definition-first-elements.png|frame]]
 5. Add additional elements and connect them together to create the following model. Make sure that every used ```Sequence Flow``` is named. If you need to change its shape use [dockers](Sequence-flow#wiki-working-with-dockers).
