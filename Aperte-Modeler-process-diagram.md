@@ -7,6 +7,8 @@ Aperte Modeler currently provides only certain set of supported diagram symbols.
 
 * [[Start event]]
 * [[End event]]
+* [[Parallel gateway]]
+* [[Collapsed Subprocess]]
 * [[Decision activity]]
 * [[Sequence flow]]
 * [[Task activity]]
