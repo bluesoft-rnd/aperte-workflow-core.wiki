@@ -4,7 +4,7 @@ The best and simplest way to update Vaadin version in Liferay, is to install and
 
 Vaadin, being a very active project, releases new versions quite often. Most of the time security patches, bug fixes and optimizations are important and useful. However Liferay 6.0.6 ships with outdated version of Vaadin (6.4), so one should expect that some portlets are going to be broken after a major upgrade e.g. default Liferay Mail (Vaadin) portlet.
 
-Currently, Aperte Workflow requires Vaadin **6.7.4** or newer. It will try to use whatever version of Vaadin is installed on Liferay.
+Currently, Aperte Workflow requires Vaadin **6.8.3** or newer. It will try to use whatever version of Vaadin is installed on Liferay.
 
 For convenience main Liferay Portal webapp directory is referred below as _$LIFERAY_WEBAPP_. If one is using default Tomcat bundle, than _$LIFERAY_WEBAPP_ is pointing to _$LIFERAY_HOME/tomcat-6.0.29/webapps/ROOT_.
 
