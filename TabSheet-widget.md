@@ -31,21 +31,15 @@ This widget does not support permissions.
 This example shows how to put together two [[VerticalLayout widgets|VerticalLayout widget]] inside one TabSheet widget.
 
 ```xml
-<config.ProcessStateWidget className="TabSheet">
-    <children>
-        <config.ProcessStateWidget className="VerticalLayout" priority="1">
-            <attributes>
-                <config.ProcessStateWidgetAttribute name="caption" value="Submission data"/>
-            </attributes>
-            <!--- rest of children widget definition ... --->
-        </config.ProcessStateWidget>
-        <config.ProcessStateWidget className="VerticalLayout" priority="5">
-            <attributes>
-                <config.ProcessStateWidgetAttribute name="caption" value="Process data"/>
-            </attributes>
-            <!--- rest of children widget definition ... --->
-        </config.ProcessStateWidget>
-    </children>
+<config.ProcessStateWidget className="SwitchWidgets" priority="2">
+<attributes>
+<config.ProcessStateWidgetAttribute name="conditions" value="first,second"/><config.ProcessStateWidgetAttribute name="selectorKey" value="selectorKey"/></attributes>
+<children>
+<config.ProcessStateWidget className="CaptionPanel" priority="2">
+</config.ProcessStateWidget>
+<config.ProcessStateWidget className="CmisDocumentList" priority="3">
+</config.ProcessStateWidget>
+</children>
 </config.ProcessStateWidget>
 ```
 
