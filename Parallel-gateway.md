@@ -21,7 +21,7 @@ A parallel gateway does not evaluate conditions. If conditions are defined on th
 ## Aperte Modeler examples
 
 
-[[/images/modeler/constructs/decision-condition.png|frame|align=center|alt=Fork/Join example]]
+[[/images/modeler/constructs/parallel.png|frame|align=center|alt=Fork/Join example]]
 
 ## Attributes
 
