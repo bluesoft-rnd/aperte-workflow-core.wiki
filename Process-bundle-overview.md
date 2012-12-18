@@ -24,7 +24,7 @@ Complete process definition (for jBPM4 Aperte Workflow package) consists of mult
 * queues-config.xml - definition of task queues/groups in the process, mandatory
 * processdefinition.png - image showing process flow, optional
 * processdefinition-logo.png - small process logo displayed inside Activities Portlet, optional
-* roles-config.xml - (Since 2.0) When found in bundle, aperte creates new roles in liferay(created [[manual]]), optional 
+* [[roles-config.xml]] - (Since 2.0) When found in bundle, aperte creates new roles in liferay, optional 
 * process-dictionaries.xml - (Since 2.0) Dictionary which can be used in process, build with modeler, optional
 
 
