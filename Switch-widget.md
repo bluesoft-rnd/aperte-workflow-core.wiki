@@ -1,4 +1,4 @@
-Allows to select on of grouped widgets. Based on value of selector. Mechanism is very simple, if selector value is equals to first element in condition list, then first widget is executed. Selection is based on index number in condtions list.
+Allows to select on of the grouped widget. Based on value of selector. Mechanism is very simple, if selector value is equals to first element in condition list, then first widget is executed. Selection is based on index number, in conditon list.
 
 This widget is part of [[Switch widget plugin]].
 
@@ -7,8 +7,8 @@ This widget is part of [[Switch widget plugin]].
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
-| Conditions| String | True| |List of conditions, elements are separated with comma "," |
-| SelectorKey| String | True| | Name of the binded variable |
+| Conditions| String | True| |List of conditions. Elements are separated with comma "," |
+| SelectorKey| String | True| | Name of the "bind" variable |
 
 
 ## Children attributes
@@ -28,25 +28,22 @@ This widget does not support permissions.
 
 ## Examples
 
-This example shows how to put together two [[VerticalLayout widgets|VerticalLayout widget]] inside one TabSheet widget.
+This example shows how to put together two: CaptionPanel widgets and CmisDocumentList widget inside one Selector widget.
 
 ```xml
-<config.ProcessStateWidget className="TabSheet">
-    <children>
-        <config.ProcessStateWidget className="VerticalLayout" priority="1">
-            <attributes>
-                <config.ProcessStateWidgetAttribute name="caption" value="Submission data"/>
-            </attributes>
-            <!--- rest of children widget definition ... --->
-        </config.ProcessStateWidget>
-        <config.ProcessStateWidget className="VerticalLayout" priority="5">
-            <attributes>
-                <config.ProcessStateWidgetAttribute name="caption" value="Process data"/>
-            </attributes>
-            <!--- rest of children widget definition ... --->
-        </config.ProcessStateWidget>
-    </children>
-</config.ProcessStateWidget>
+	         <config.ProcessStateWidget className="SwitchWidgets" priority="2">
+					<attributes>
+						<config.ProcessStateWidgetAttribute name="conditions" value="first,second"/>
+						<config.ProcessStateWidgetAttribute name="selectorKey" value="selectorKey"/>
+					</attributes>
+					<children>
+						<config.ProcessStateWidget className="CaptionPanel" priority="2">
+						</config.ProcessStateWidget>
+						<config.ProcessStateWidget className="CmisDocumentList" priority="3">
+						</config.ProcessStateWidget>
+					</children>
+				</config.ProcessStateWidget>
 ```
 
-[[/images/plugin/switch-widget/switch.png]]
+
+[[/images/plugin/switch-widget/selector.png]]
