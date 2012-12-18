@@ -1,4 +1,4 @@
-Since aperte 2.0, a new web service mechanism is avaliable. It allows to perform simple actions through web services, like: **starting new process, pushing process to next stage etc.** For more information it is worth visiting [[Web Service API]]. Although api contains a large number of methods only few of them are avaliable through WS. So during study of api, it is worth to pay attention, if the current method is avaliable.
+Since aperte 2.0, a new web service mechanism is avaliable. It allows to perform simple actions through web services, like: **starting new process, pushing process to next stage etc.** For more information it is worth visiting [Web Service API] (http://bluesoft-rnd.github.com/aperte-workflow-core/webservice-doc/). Although api contains a large number of methods only few of them are avaliable through WS. So during study of api, it is worth to pay attention, if the current method is avaliable.
 
 ##Usage
 The WSDL is avaliable under **http://[host]/aperteworkflow/services/data?wsdl** and **http://[host]/aperteworkflow/services/process?wsdl**
