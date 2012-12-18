@@ -20,7 +20,7 @@ Aperte Workflow is a compilation of well-known, stable and mature frameworks int
 * [[Widget bundle overview]]
 * [[I18n bundle overview]]
 * [[Automatic step bundle overview]]
-* [[Custom Aperte Workflow API bundle overview]]
+* [[Aperte Web Services]]
 * [[JTA support in Aperte Workflow]]
 
 # Development
