@@ -46,9 +46,10 @@ Aperte Workflow is a compilation of well-known, stable and mature frameworks int
 * [[Mule ESB plugin]]
 * [[Process Deadlines plugin]]
 * [[Report Step plugin]]
+* [[Switch Widget plugin]]
 * [[UserData Widget plugin]]
 
 
 # Other 
-* [Web Service API] (http://bluesoft-rnd.github.com/aperte-workflow-core/webservice-doc/)
 * [[Updating Vaadin inside Liferay]]
+* [Web Service API] (http://bluesoft-rnd.github.com/aperte-workflow-core/webservice-doc/)
