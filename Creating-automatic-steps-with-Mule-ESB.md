@@ -148,4 +148,10 @@ Now you can test the sample process - just deploy the process from Modeler and s
 
 [[/images/modeler/tutorials/mulestep/6.1.png|frame|alt=Enter data task]][[/images/modeler/tutorials/mulestep/6.2.png|frame|alt=Display data task]]
 
+# Automatic Step as first or only in process(Since 2.0)
+Until 2.0 version it was not possible to have only automatic step without human step which precedes it.
+In 2.0 we added workaround, if you want to have Automatic step first in process add human step before which name is: *AUTO_SKIP*
+*Like this:*
+[[/images/modeler/tutorials/mulestep/autoSkipExample.png|frame|alt=Auto skip]]
+
 For further reference, please check Mule ESB documentation at <http://www.mulesoft.org>.
