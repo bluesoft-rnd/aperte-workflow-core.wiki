@@ -18,7 +18,7 @@ We assume that you have previously [[installed|Quick start guide]] Aperte Workfl
 1. Open your [[Aperte Process Editor]], and dictionary tab.
 2. Assign dictionary name and language by clicking on buttons.
  [[/images/modeler/tutorials/dictionary/ped1.png|frame]] 
-3. Select the default language, it is necesarry when dictionary don't have currently using language.
+3. Select the default language, it is necesarry when dictionary don't contains in definition currently using language in liferay.
 [[/images/modeler/tutorials/dictionary/ped2.png|frame]] 
 4. Fill the dictionary definition part.
 [[/images/modeler/tutorials/dictionary/ped3.png|frame]] 
@@ -34,7 +34,7 @@ We assume that you have previously [[installed|Quick start guide]] Aperte Workfl
 [[/images/modeler/tutorials/dictionary/ped8.png|frame]] 
 
 # Binding dictionary to widgets.
-1. Now its time to bind dictionary to  element in ProcessDataBlock. First add and select combobox or radioButton, any kind of element witch needs children.  
+1. Now its time to bind dictionary to  element in ProcessDataBlock. First add and select combobox or radioButton, or any kind of element witch needs children.  
 2. In *"dictionary provider"* write dictionary name(The name you give, in our case: "states" ).
 3. In element provider write *"db"*
 4. Now it should look like this:
