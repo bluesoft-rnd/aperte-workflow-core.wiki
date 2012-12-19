@@ -18,7 +18,7 @@ We assume that you have previously [[installed|Quick start guide]] Aperte Workfl
 1. Open your [[Aperte Process Editor]], and dictionary tab.
 2. Assign dictionary name and language by clicking on buttons.
  [[/images/modeler/tutorials/dictionary/ped1.png|frame]] 
-3. Select the default language, it is necesarry when dictionary don't contains in definition currently using language in liferay.
+3. Select the default language, it is necesarry when dictionary don't contains, in definition, currently using language in liferay.
 [[/images/modeler/tutorials/dictionary/ped2.png|frame]] 
 4. Fill the dictionary definition part.
 [[/images/modeler/tutorials/dictionary/ped3.png|frame]] 
