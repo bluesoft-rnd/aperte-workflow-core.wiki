@@ -26,12 +26,13 @@ We assume that you have previously [[installed|Quick start guide]] Aperte Workfl
 [[/images/modeler/tutorials/dictionary/ped4.png|frame]]
 6. Set name of attribute:
 [[/images/modeler/tutorials/dictionary/ped5.png|frame]] 
-7. And add one value:
+7. Add one value:
 [[/images/modeler/tutorials/dictionary/ped6.png|frame]] 
-8. And set it:
+8. Set it:
 [[/images/modeler/tutorials/dictionary/ped7.png|frame]] 
 8. As we can see I added 2 attributes: minor and major:
 [[/images/modeler/tutorials/dictionary/ped8.png|frame]] 
+
 # Binding dictionary to widgets.
 1. Now its time to bind dictionary to  element in ProcessDataBlock. First add and select combobox or radioButton, any kind of element witch needs children.  
 2. In *"dictionary provider"* write dictionary name(The name you give, in our case: "states" ).
