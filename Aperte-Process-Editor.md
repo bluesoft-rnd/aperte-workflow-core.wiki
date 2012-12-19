@@ -17,6 +17,7 @@ Upon accessing the editor opens new popup window split into four tabs:
 * Process definition 
 * Process queues
 * Process messages
+* Dictionary
 * Other
 
 [[/images/modeler/process-editor/editor-popup.png|alt=Aperte Process Editor tabs|frame|align=center]]
@@ -57,12 +58,17 @@ Each nested tab represents one particular set of language translations.
 
 [[/images/modeler/process-editor/process-messages.png|alt=Process messages editor with UTF-8 characters|frame|align=center]] 
 
+## Dictionary
+
+This tab provides editor that can be used to build dictionary with support of i18n. For more info see: [[Creating process dictionary with process editor]]
+
+[[/images/modeler/process-editor/processEditorDictionary.png|alt=Process Dictionary editor |frame|align=center]] 
 
 ## Other
 
 This tab contains all the little things that were to small to give them their own window. Currently one can edit here:
 
 * Process logo icon 
+* ClassTaskIteam
  
 [[/images/modeler/process-editor/other.png|alt=Custom process logo icon|frame|align=center]] 
-
