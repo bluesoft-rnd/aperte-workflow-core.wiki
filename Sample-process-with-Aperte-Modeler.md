@@ -61,8 +61,8 @@ Additionally every name must be unique.
     * ```Task``` with name ```review-data```
     * ```Task``` with name ```echo-data```
     * ```End Event``` with name ```end```
-6. This model is not exactly a valid BPMN 2.0 definition. In fact there should be no more than one outgoing transition from each task and XOR gateway should be used to provide the decision mechanism. However jBPM v4, which is used as Aperte Workflow process engine here, allows that kind of construct. We brake the BPMN 2.0 rules a little, so you can see how custom action buttons can be used for the user tasks.
-7. Make sure to save the process diagram.
+
+6. Make sure to save the process diagram.
 
 <a name="defining-task-assignment"></a>
 ## Defining task assignment
@@ -95,10 +95,10 @@ User tasks require GUI to allow necessary human interaction. This section explai
 1. Open the [[Aperte Step Editor]] on the ```input-data``` task.
 2. If not selected by default, switch to ```User Interface Definition``` tab.
 3. Drag new ```Vertical Layout``` widget to the widget hierarchy tree. 
-4. Drag new ```Advanced Data Block``` and ```Process Comments``` widgets to the ```Vertical Layout``` added before to create tree structure. The widget hierarchy in the step should now look like that:
+4. Drag new ```Process Data Block``` and ```Process Comments``` widgets to the ```Vertical Layout``` added before to create tree structure. The widget hierarchy in the step should now look like that:
 [[/images/modeler/step-by-step/aperte-step-editor-input-step-structure.png|frame]]
 4. Click on the ```Advanced Data Block``` widget and navigate to the ```Attributes``` tab. 
-[[/images/modeler/step-by-step/advanced-data-block-attributes.png|frame]]
+[[/images/modeler/step-by-step/process-data-block-attributes.png|frame]]
 5. Provide value for the following attributes:
     * Caption: Provide Quote
     * Comment: Enter quote content and it's author below.
@@ -108,24 +108,27 @@ User tasks require GUI to allow necessary human interaction. This section explai
 8. For the ```FormWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Is full size: _selected_
     * Spacing: _selected_
+    * Visible: _selected_
 9. For the ```TextAreaWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: quote
     * Caption: Quote
     * Max Length: 400
-    * Required: _selected_
-    * Rich: _selected_     
+    * Is required: _selected_
+    * Is rich text: _selected_ 
+    * Visible: _selected_    
     * Visible lines: 4
     * Width: 100%
 10. For the ```InputWidgetElement``` edit the following attributes. Remember to press ```Commit``` button below the attributes when done.
     * Bind: author
     * Caption: Author
     * Max Length: 120
-    * Required: _selected_
+    * Is required: _selected_
+    * Visible: _selected_
     * Width: 100%
-11. Switch to ```Permissions``` tab in the ```Advanced Data Block``` widget.
-[[/images/modeler/step-by-step/advanced-data-block-permissions.png|frame]]
+11. Switch to ```Permissions``` tab in the ```Process Data Block``` widget.
+[[/images/modeler/step-by-step/process-data-block-permissions.png|frame]]
 12. For all the permissions select the ```.*``` role name, granting all the users ability to interact with the widget.
-13. Now when done with ```Advanced Data Block``` widget, click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. 
+13. Now when done with ```Process Data Block``` widget, click on the ```Process Comments``` widget and navigate to the ```Attributes``` tab. 
 14. Provide value for the following attributes:
     * Caption: Process Comments
     * Comment: This is a place when one can insert own comments.
@@ -189,7 +192,7 @@ So far the process contains only human tasks. This is rarely seen in real world 
 4. Provide ```Message``` which will display process attributes. Remember the ```bind``` attributes in ```Advanced Data Block``` you have supplied when creating the user interface? We are going to use them here, enclosed with ```${``` and ```}```.
 [[/images/modeler/step-by-step/log-step-message.png|frame]]
     * Message: A new quote was accepted: ${quote} -- ${author}
-5. You work is done for the ```back to input``` sequence flow. Save it by pressing the editor ```Save``` button. 
+5. You work is done for the ```echo-data``` sequence flow. Save it by pressing the editor ```Save``` button. 
 6. Make sure to save the process diagram.
 
 
@@ -228,13 +231,15 @@ By this point the process should be fully developed and thus ready for deploying
 ## Testing the process
 To test the process you will need to navigate to Aperte Workflow runtime environment and display [[Aperte Workflow Activities]] portlet.
 
-1. Start new process instance for ```Favorite Quote Submissions``` process. 
+1. Start new process press: *Start Task*. 
 [[/images/modeler/step-by-step/activities-start-new-process.png|frame]]
-2. Fill in the quote and it's author. You may also provide comments by pressing the ```Add comment``` button. Press ```Submit``` when done.
-3. You should see that new task has appeared in ```Submitted Quotes```. Click on the queue name and claim the task. Do note that you need Liferay Administrator role for that. If you have submitted the quote from normal Liferay User account, you may need to switch accounts and login again. We configured that intentionally in [defining task assignment section](#wiki-defining-task-assignment).
+2. Select the process FavoriteQuoteProcess and select the link "Begin task" 
+[[/images/modeler/step-by-step/activities-start-new-process2.png|frame]]
+3. Fill in the quote and it's author. You may also provide comments by pressing the ```Add comment``` button. Press ```Submit``` when done.
+4. You should see that new task has appeared in ```Submitted Quotes```. Click on the queue name and claim the task. Do note that you need Liferay Administrator role for that. If you have submitted the quote from normal Liferay User account, you may need to switch accounts and login again. We configured that intentionally in [defining task assignment section](#wiki-defining-task-assignment).
 [[/images/modeler/step-by-step/activities-queues-new-submission.png|frame]] 
-4. If you decide to accept the quote, by pressing the ```Accept data```, open your web server logs (if you use our bundles open the _<bundle-home>/tomcat-6.0.29/logs/catalina.out_ file) and search for it there. 
-5. If you decide to reject the quote you are going to be asked to provide short comment after pressing ```Reject data``` button. The process is going to be redirected to ```input-data``` task and assigned to the user who created it.
+5. If you decide to accept the quote, by pressing the ```Accept data```, open your web server logs (if you use our bundles open the _<bundle-home>/tomcat-6.0.29/logs/catalina.out_ file) and search for it there. 
+6. If you decide to reject the quote you are going to be asked to provide short comment after pressing ```Reject data``` button. The process is going to be redirected to ```input-data``` task and assigned to the user who created it.
 
 
 ## Epilogue
