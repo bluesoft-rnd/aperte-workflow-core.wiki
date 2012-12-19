@@ -56,7 +56,7 @@ The process messages tab provides a simple properties editor that can be used to
 
 Each nested tab represents one particular set of language translations.
 
-[[/images/modeler/process-editor/process-messages.png|alt=Process messages editor with UTF-8 characters|frame|align=center]] 
+[[/images/modeler/process-editor/processEditorMessages.png|alt=Process messages editor with UTF-8 characters|frame|align=center]] 
 
 ## Dictionary
 
