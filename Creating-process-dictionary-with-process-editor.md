@@ -1,4 +1,4 @@
-In this tutorial, you will learn how to build i18n dictionaries, to build dynamic lists.
+In this tutorial, you will learn how to build i18n dictionaries, for dynamic lists.
 
 Table of contents:
 1. Assumptions
