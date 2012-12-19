@@ -39,8 +39,12 @@ Now we will edit step layout with Step Editor.
     [[/images/modeler/tutorials/interface/4.png|frame]]
 2. Click on _Assignment_ tab and set _Assignee_ field to value _#{initiator}_:
     [[/images/modeler/tutorials/interface/2.1.png|frame]]
-3. Drag _Advanced Data Block_ from available widgets list and drop below _Step_ in the _Step Structure_ tree. Click on the new node to edit its attributes.
+3. Drag _Process Data Block_ from available widgets list and drop below _Step_ in the _Step Structure_ tree. Click on the new node to edit its attributes.
     [[/images/modeler/tutorials/interface/5.png|frame]]
+4. Switch to Permissions tab in the ProcessDataBlock widget.
+[[/images/modeler/tutorials/interface/5-1.png|frame]]
+5. For all the permissions select the .* role, granting all the users ability to interact with the widget.
+[[/images/modeler/tutorials/interface/5-2.png|frame]]
 4. In the _Hierarchy editor_, drag and drop elements to widget hierarchy tree to create structure as on the picture below.
     [[/images/modeler/tutorials/interface/6.png|frame]]
 5. Edit each properties as shown on pictures below:
