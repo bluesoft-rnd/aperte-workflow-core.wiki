@@ -1,10 +1,11 @@
 In this tutorial, you will learn how to build i18n dictionaries, for dynamic lists.
 
 Table of contents:
-1. Assumptions
-2. Building simple dictionary.
-3. Binding dictionary to widgets.
-4. Generated xml example
+
+ 1. Assumptions
+ 2. Building simple dictionary.
+ 3. Binding dictionary to widgets.
+ 4. Generated xml example
 
 # Assumptions
 
