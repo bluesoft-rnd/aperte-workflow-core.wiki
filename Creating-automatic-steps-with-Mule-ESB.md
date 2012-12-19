@@ -32,7 +32,7 @@ During this tutorial we will create a simple process, which:
     [[/images/modeler/tutorials/mulestep/3.png|frame]]
 4. Edit _Process data_ task
     [[/images/modeler/tutorials/mulestep/4.png|frame]]
-5. Create simple forms in human tasks, adding AdvancedDataBlock widget with one InputWidgetElement in each. Bind elements to process instance's attributes with _bind_ property:
+5. Create simple forms in human tasks, adding ProcessDataBlock widget with one InputWidgetElement in each. Bind elements to process instance's attributes with _bind_ property:
      [[/images/modeler/tutorials/mulestep/2.1.png|frame|alt=Enter data task]]
      [[/images/modeler/tutorials/mulestep/2.2.png|frame|alt=Display data task]]
      Don't forget about setting permissions and assignments in those tasks!
