@@ -5,6 +5,7 @@ Table of contents:
 2. Building simple dictionary.
 3. Binding dictionary to widgets.
 4. Generated xml example
+
 # Assumptions
 
 We assume that you have previously [[installed|Quick start guide]] Aperte Workflow 2.0 or higher with Aperte Modeler, and know how to construct simple process described in: [[Creating user interfaces with step editor]] and have deployed those bundles:
@@ -36,7 +37,6 @@ We assume that you have previously [[installed|Quick start guide]] Aperte Workfl
 3. In element provider write *"db"*
 4. Now it should look like this:
 [[/images/modeler/tutorials/dictionary/ped9.png|frame]] 
-5. And voila
 
 # Generated xml example:
 Example of generated xml build in dictionary editor:
