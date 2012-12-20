@@ -43,4 +43,5 @@ The rest of the controls seem to be intuitive, and requires no explanation.
 [[/images/tutorial/bpm-notification/notification_notification.png]]
 
 4) "Sent Notification" is a list of all sent notification.
+
 5) "Others" allows to send test message.
