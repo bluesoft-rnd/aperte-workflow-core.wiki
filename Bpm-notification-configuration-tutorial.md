@@ -1,7 +1,7 @@
 Since 2.0, BPM Notification configuration is available from portlet, but it must be first properly configured:
 
 1) First we need to configure account, from which emails will be send. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
-[[/images/tutorial/bpm-notification/notification_account.png]]
+[[/images/tutorials/bpm-notification/notification_account.png|frame]]
 
 On left side is, list of saved connection profiles.
 
@@ -30,7 +30,7 @@ On left side is, list of saved connection profiles.
  * Sender: should match email account configured in last step.
  * Body: Here you can construct your own template with using one of preconfigured parameters.
 
-[[/images/tutorial/bpm-notification/notification_template.png]]
+[[/images/tutorials/bpm-notification/notification_template.png|frame]]
 
 3) The last important configuration is: *"notification"*.
  
@@ -40,7 +40,7 @@ On left side is, list of saved connection profiles.
 
 The rest of the controls seem to be intuitive, and requires no explanation.
 
-[[/images/tutorial/bpm-notification/notification_notification.png]]
+[[/images/tutorials/bpm-notification/notification_notification.png|frame]]
 
 4) *"Sent Notification"* is a list of all sent notification.
 
