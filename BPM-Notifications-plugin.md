@@ -80,12 +80,13 @@ Or as portlet:
 
 [[/images/plugin/bpm-notification/notification_portlet.png]]
 
-In Admin panel the notification configuration is available out of the box, but as portlet, it must be first configured.
+In Admin panel the notification configuration is available out of the box, but as portlet, it must be first configured:
 
-### Adding BPM Notification as portlet:
+
+### 1) Adding BPM Notification as portlet:
 Add BPM notification according to: [[ Adding Widget configuration to GUI]]
 
 
-### Configuring BPM Notification:
+### 2) Configuring BPM Notification:
 
 See: [[BPM Notification Configuration Tutorial]]
