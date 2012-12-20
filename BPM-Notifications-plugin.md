@@ -85,16 +85,10 @@ In Admin panel the notification configuration is available out of the box, but a
 ### Adding BPM Notification as portlet:
 Add BPM notification according to: [[ Adding Widget configuration to GUI]]
 
-1. Add new portlet *"Aperte Workflow User Potlet"*:
-[[/images/plugin/bpm-notification/notification_add.png]]
-2. Then set *"Preference"* 
-[[/images/plugin/bpm-notification/notification_preferences.png]]
-3. And move BPM notification to right:
-[[/images/plugin/bpm-notification/notification_add2.png]]
-Of course you can add more than one widget.
-This step take place because, since 2.0 it is possible to have more widget configuration available from portlet.
 
 ### Configuring BPM Notification:
+
+See: [[BPM Notification Configuration Tutorial]]
  1 First we need to configure account, from which emails will be send,. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
 [[/images/plugin/bpm-notification/notification_account.png]]
 
