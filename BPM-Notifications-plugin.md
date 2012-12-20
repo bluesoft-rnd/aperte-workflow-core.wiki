@@ -59,8 +59,10 @@ Plugin runtime configuration is based on following database tables. Because the 
 
 This properties are used to construct [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) session with password authentication. User name is stored inside _mail.smtp.user_ and password is stored inside the _mail.smtp.password_ property. For further informations refer to Appendix A of Java Mail Specification.
 
+*WARNING* Since 2.0 this file is used only, when no configuration profile is available.
 
-## Sample configuration
+
+## Sample sql configuration
 
 ```sql
 INSERT INTO PT_EXT_BPM_NOTIFY_CONFIG(ID, ACTIVE, NOTIFYEMAILADDRESSES, NOTIFYTASKASSIGNEE, PROCESSTYPEREGEX, SENDHTML, SKIPNOTIFICATION, STATEREGEX, TEMPLATENAME)
@@ -69,4 +71,68 @@ VALUES (9999971, TRUE, 'someone1@aperteworkflow.org,someone2@aperteworkflow.org'
 INSERT INTO PT_EXT_BPM_NOTIFY_TEMPLATE(ID, SENDER, SUBJECTTEMPLATE, TEMPLATENAME, TEMPLATEBODY)
 VALUES (9999972, 'test@aperteworkflow.org', 'New state of ${process.internalId} - ${process.state}', 'state-bpm-notification', 'Process <b>${process.internalId}</b> experienced a state change to <b>${process.state}</b>, triggered by user <b>${user.login}</b>.<br/><br/>This is also a valid Freemarker template, one can use most of the language features.<br/><br/><#assign x=3><#list 1..x as i>${i}</#list>');
 ```
+## BPM notification portlet (Since 2.0)
+BPM Notification GUI is available from admin panel:
 
+[[/images/plugin/bpm-notification/notification_admin.png]]
+
+Or as portlet:
+
+[[/images/plugin/bpm-notification/notification_portlet.png]]
+
+In Admin panel the notification configuration is available out of the box, but as portlet it must be first configured.
+
+### Adding BPM Notification as portlet:
+Add BPM notification according to: [[ Adding Widget configuration to GUI]]
+1. Add new portlet *"Aperte Workflow User Potlet"*:
+[[/images/plugin/bpm-notification/notification_add.png]]
+2. Then set *"Preference"* 
+[[/images/plugin/bpm-notification/notification_preferences.png]]
+3. And move BPM notification to right:
+[[/images/plugin/bpm-notification/notification_add2.png]]
+Of course you can add more than one widget.
+This step take place because, since 2.0 it is possible to have more widget configuration available from portlet.
+
+### Configuring BPM Notification:
+1. First we need to configure account, from which emails will be send,. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
+[[/images/plugin/bpm-notification/notification_account.png]]
+
+On left side is, list of saved connection profiles.
+
+*Some example configurations:*
+ * GMAIL via TLS
+  * host: smtp.gmail.com
+  * port: 587
+  * start TLS: true
+  * SMPT auth: true
+  * user: username@gmail.com
+  * password: password
+
+ * GMAIL via SSL
+  * host: smtp.gmail.com
+  * port: 465
+  * socketFactory port: 465
+  * socketFactory class: "javax.net.ssl.SSLSocketFactory"
+  * SMPT auth: true
+  * user: username@gmail.com
+  * password: password
+
+2. Configuring template should not be difficult.
+
+ * Sender: should match email account configured in last step.
+ * Body: Here you can construct your own template with using one of preconfigured parameters.
+
+[[/images/plugin/bpm-notification/notification_template.png]]
+
+3. The last important configuration is: "notification".
+ 
+ * Profile: Chose one of created profile.
+ * Template: Chose one of created profile.
+ * Active : true if you want to selected notification be active.
+
+The rest of the controls seem to be intuitive, and requires no explanation.
+
+[[/images/plugin/bpm-notification/notification_notification.png]]
+
+4. "Sent Notification" is a list of all sent notification.
+%. "Others" allows to send test message.
