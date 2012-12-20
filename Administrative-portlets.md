@@ -22,3 +22,9 @@ This portlet provides allows to display process instances with their parameters:
 Administrator is also allowed to change instance's assignee or continue its flow.   
 
 [[/images/management/process instances.png|alt=Aperte Workflow Process Instances|frame|align=center]]
+
+## Aperte Workflow Admin Portlet(Since 2.0)
+
+This portlet allows to set widget configuration(of course if widget allows it), default BPM Noification is avalivable to configure. See: [[BPM Notifications plugin]]
+
+[[/images/management/notification_admin.png|alt=Aperte Workflow Admin Portlet|frame|align=center]]
