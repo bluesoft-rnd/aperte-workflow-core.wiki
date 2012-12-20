@@ -80,7 +80,7 @@ Or as portlet:
 
 [[/images/plugin/bpm-notification/notification_portlet.png]]
 
-In Admin panel the notification configuration is available out of the box, but as portlet it must be first configured.
+In Admin panel the notification configuration is available out of the box, but as portlet, it must be first configured.
 
 ### Adding BPM Notification as portlet:
 Add BPM notification according to: [[ Adding Widget configuration to GUI]]
@@ -89,47 +89,3 @@ Add BPM notification according to: [[ Adding Widget configuration to GUI]]
 ### Configuring BPM Notification:
 
 See: [[BPM Notification Configuration Tutorial]]
- 1 First we need to configure account, from which emails will be send,. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
-[[/images/plugin/bpm-notification/notification_account.png]]
-
-On left side is, list of saved connection profiles.
-
-*Some example configurations:*
- 
- * GMAIL via TLS
-  * host: smtp.gmail.com
-  * port: 587
-  * start TLS: true
-  * SMPT auth: true
-  * user: username@gmail.com
-  * password: password
-
-
- * GMAIL via SSL
-  * host: smtp.gmail.com
-  * port: 465
-  * socketFactory port: 465
-  * socketFactory class: "javax.net.ssl.SSLSocketFactory"
-  * SMPT auth: true
-  * user: username@gmail.com
-  * password: password
-
- 2 Configuring template should not be difficult.
-
- * Sender: should match email account configured in last step.
- * Body: Here you can construct your own template with using one of preconfigured parameters.
-
-[[/images/plugin/bpm-notification/notification_template.png]]
-
- 3 The last important configuration is: "notification".
- 
- * Profile: Chose one of created profile.
- * Template: Chose one of created profile.
- * Active : true if you want to selected notification be active.
-
-The rest of the controls seem to be intuitive, and requires no explanation.
-
-[[/images/plugin/bpm-notification/notification_notification.png]]
-
- 4 "Sent Notification" is a list of all sent notification.
- 5 "Others" allows to send test message.
