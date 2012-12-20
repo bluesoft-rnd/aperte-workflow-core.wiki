@@ -74,11 +74,11 @@ VALUES (9999972, 'test@aperteworkflow.org', 'New state of ${process.internalId} 
 ## BPM notification portlet (Since 2.0)
 BPM Notification GUI is available from admin panel:
 
-[[/images/plugin/bpm-notification/notification_admin.png]]
+[[/images/plugin/bpm-notification/notification_admin.png|frame]]
 
 Or as portlet:
 
-[[/images/plugin/bpm-notification/notification_portlet.png]]
+[[/images/plugin/bpm-notification/notification_portlet.png|frame]]
 
 In Admin panel the notification configuration is available out of the box, but as portlet, it must be first configured:
 
