@@ -51,5 +51,6 @@ Aperte Workflow is a compilation of well-known, stable and mature frameworks int
 
 
 # Other 
+* [[Changing osgi plugins and felix-cache directory ]]
 * [[Updating Vaadin inside Liferay]]
 * [Web Service API] (http://bluesoft-rnd.github.com/aperte-workflow-core/webservice-doc/)
