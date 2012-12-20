@@ -1,6 +1,6 @@
-Since 2.0 BPM Notification configuration is available from portlet but it must be first properly configured:
+Since 2.0, BPM Notification configuration is available from portlet, but it must be first properly configured:
 
-1. First we need to configure account, from which emails will be send. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
+1) First we need to configure account, from which emails will be send. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
 [[/images/tutorial/bpm-notification/notification_account.png]]
 
 On left side is, list of saved connection profiles.
@@ -25,14 +25,14 @@ On left side is, list of saved connection profiles.
   * user: username@gmail.com
   * password: password
 
-2. Configuring template should not be difficult.
+2) Configuring template should not be difficult.
 
  * Sender: should match email account configured in last step.
  * Body: Here you can construct your own template with using one of preconfigured parameters.
 
 [[/images/tutorial/bpm-notification/notification_template.png]]
 
-3. The last important configuration is: "notification".
+3) The last important configuration is: "notification".
  
  * Profile: Chose one of created profile.
  * Template: Chose one of created profile.
@@ -42,5 +42,5 @@ The rest of the controls seem to be intuitive, and requires no explanation.
 
 [[/images/tutorial/bpm-notification/notification_notification.png]]
 
- 4 "Sent Notification" is a list of all sent notification.
- 5 "Others" allows to send test message.
+4) "Sent Notification" is a list of all sent notification.
+5) "Others" allows to send test message.
