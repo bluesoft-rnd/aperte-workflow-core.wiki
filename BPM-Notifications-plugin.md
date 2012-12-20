@@ -95,12 +95,13 @@ Of course you can add more than one widget.
 This step take place because, since 2.0 it is possible to have more widget configuration available from portlet.
 
 ### Configuring BPM Notification:
- 1. First we need to configure account, from which emails will be send,. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
+ 1 First we need to configure account, from which emails will be send,. Its standard  [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html) configuration:
 [[/images/plugin/bpm-notification/notification_account.png]]
 
 On left side is, list of saved connection profiles.
 
 *Some example configurations:*
+ 
  * GMAIL via TLS
   * host: smtp.gmail.com
   * port: 587
@@ -119,14 +120,14 @@ On left side is, list of saved connection profiles.
   * user: username@gmail.com
   * password: password
 
- 2. Configuring template should not be difficult.
+ 2 Configuring template should not be difficult.
 
  * Sender: should match email account configured in last step.
  * Body: Here you can construct your own template with using one of preconfigured parameters.
 
 [[/images/plugin/bpm-notification/notification_template.png]]
 
- 3. The last important configuration is: "notification".
+ 3 The last important configuration is: "notification".
  
  * Profile: Chose one of created profile.
  * Template: Chose one of created profile.
@@ -136,5 +137,5 @@ The rest of the controls seem to be intuitive, and requires no explanation.
 
 [[/images/plugin/bpm-notification/notification_notification.png]]
 
- 4. "Sent Notification" is a list of all sent notification.
- 5. "Others" allows to send test message.
+ 4 "Sent Notification" is a list of all sent notification.
+ 5 "Others" allows to send test message.
