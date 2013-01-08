@@ -1,4 +1,6 @@
-This step implementation is part of [[BPM Notifications plugin]]. By invoking it, it is possible to send mail from process. With using BPM notification configuration.  Actually its add new notification to queue, and then Bpm notification sends it by using its configuration. 
+This step implementation is part of [[BPM Notifications plugin]]. By invoking it, it is possible to send mail from process. With using BPM notification configuration. 
+
+Actually it add new notification to queue, and then Bpm notification sends it, by using its own configuration. 
 
 
 
