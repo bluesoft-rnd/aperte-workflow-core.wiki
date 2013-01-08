@@ -9,6 +9,10 @@ BPM Notifications plugin introduces email notifications, that can be sent to Ape
 * Independence from any specific mail vendor or protocol, by using the [Java Mail](http://www.oracle.com/technetwork/java/javamail/index.html).
 * Advanced text formatting and transformations, by utilizing the [Freemarker](http://freemarker.sourceforge.net) template engine.
 
+## Provided components
+
+* [[Send Mail Step]]
+
 
 ## Plugin downloads
 
