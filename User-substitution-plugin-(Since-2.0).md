@@ -11,7 +11,7 @@ It consist from to elements: "UserSubstitutionRequest" widget in which user can 
 
 ## Provided components
 
-* [[UserSubstitutionRequest]]
+* [[Usersubstitutionrequest widget]]
 * [[HandleSubstitutionAcceptanceStep]]
 
 
