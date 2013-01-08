@@ -12,6 +12,17 @@ Base Widgets plugin provides the basic set of widgets that can be reused or exte
 * [[TabSheet widget]]
 * [[VerticalLayout widget]]
 
+## Provided buttons
+
+* [[AssignButton]]
+* [[CancelTaskButton]]
+* [[CommentButton]]
+* [[Deault]]
+* [[OpenURLButton]]
+* [[YesNoButton]]
+* [[YesNoCommentButton]]
+
+
 
 ## Plugin downloads
 
