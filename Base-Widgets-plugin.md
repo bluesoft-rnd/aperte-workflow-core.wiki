@@ -3,11 +3,12 @@ Base Widgets plugin provides the basic set of widgets that can be reused or exte
 
 ## Provided widgets 
 
-* [[LatestComments widget]]
-* [[LocaleCapture widget]]
+* [[CaptionPanel widet]]
 * [[ProcessComments widget]]
 * [[ProcessData widget]]
 * [[ProcessHistory widget]]
+* [[LatestComments widget]]
+* [[LocaleCapture widget]]
 * [[TabSheet widget]]
 * [[VerticalLayout widget]]
 
