@@ -47,7 +47,7 @@ Aperte Workflow is a compilation of well-known, stable and mature frameworks int
 * [[Process Deadlines plugin]]
 * [[Report Step plugin]]
 * [[Switch Widget plugin]]
-* [[User Substitution plugin]]
+* [[User substitution plugin (Since 2.0)]]
 * [[UserData Widget plugin]]
 
 
