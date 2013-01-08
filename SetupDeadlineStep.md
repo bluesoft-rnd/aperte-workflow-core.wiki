@@ -5,11 +5,14 @@ SetupDeadlineStep is part of [[Process Deadlines plugin]] that provides means to
 
 |**Parameter name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:-----------|:----------------|:--------------|
+| notifyUsersWithLogin | String | False | | Name of the user that is going to be notify. |
+| notifyUsersWithRole | String | False | | Name of the role that is going to be notify. |
+| skipAssignee | String | False | False | Should the assignee be notified?(True or False) |
 | taskName | String | False | _all outgoing process transition names_ | Comma separated list of task names that should have their deadlines set. | 
 | templateName | String | False | deadlineEmailTemplate | The name of the template that is going to be rendered. |
 | unit | String | False | day | Time unit symbol used to evaluate the deadline. Allowed values are _day_ or _min_. |
 | value | String | False | | Numeric value used to evaluate the deadline. Only integer values are supported. |
-
+| workingDays | String | False | False | Should the number of days be used rather than units, and normal days?(True or False) Working days skip weekends|
 
 ## Dates
 
