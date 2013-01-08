@@ -3,7 +3,7 @@ Base Widgets plugin provides the basic set of widgets that can be reused or exte
 
 ## Provided widgets 
 
-* [[CaptionPanel widet(Since 2.0)]]
+* [[CaptionPanel widget(Since 2.0)]]
 * [[ProcessComments widget]]
 * [[ProcessData widget]]
 * [[ProcessHistory widget]]
