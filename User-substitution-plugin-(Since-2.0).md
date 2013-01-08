@@ -12,7 +12,7 @@ It consist from to elements: "UserSubstitutionRequest" widget in which user can 
 ## Provided components
 
 * [[Usersubstitutionrequest widget]]
-* [[HandleSubstitutionAcceptanceStep]]
+* [[HandleSubstitutionAcceptance Step]]
 
 
 ## Plugin downloads
