@@ -1,4 +1,3 @@
-
 This widget is part of [[User substitution plugin (Since 2.0)]].
 
 It allows to set a request for substitution, if Handle Substitution Acceptance Step is reached in this process, then request is handled and user is substituted. 
