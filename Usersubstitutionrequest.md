@@ -1,6 +1,7 @@
 
+This widget is part of [[User substitution plugin (Since 2.0)]].
 
-This widget is part of [[Base Widgets plugin]].
+It allows to set a request for substitution, if Handle Substitution Acceptance Step is reached in this process, then request is handled and user is substituted. 
 
 
 ## Attributes
@@ -18,13 +19,15 @@ This widget is part of [[Base Widgets plugin]].
 
 ## Examples 
 
-This example demonstrates usage of Caption Panel widget. Please do note, that the screenshot below shows this widget nested inside parent [[VerticalLayout widget]].
+This example demonstrates usage of User Substitution Request Widget. Please do note, that the screenshot below shows this widget nested inside parent [[VerticalLayout widget]].
 
 ```xml
-<config.ProcessStateWidget className="CaptionPanel" priority="2">
+<config.ProcessStateWidget className="UserSubstitutionRequest" priority="3">
+<permissions>
+<config.ProcessStateWidgetPermission privilegeName="EDIT" roleName=".*"/><config.ProcessStateWidgetPermission privilegeName="VIEW" roleName=".*"/></permissions>
 <attributes>
-<config.ProcessStateWidgetAttribute name="caption" value="Example caption panel"/></attributes>
+<config.ProcessStateWidgetAttribute name="requestMode" value="true"/></attributes>
 </config.ProcessStateWidget>
 ```
 
-[[/images/plugin/base-widgets/caption-panel-widget.png]]
+[[/images/plugin/base-widgets/UserSubstitutionRequestWidget.png]]
