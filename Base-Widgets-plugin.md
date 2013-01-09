@@ -17,7 +17,7 @@ Base Widgets plugin provides the basic set of widgets that can be reused or exte
 * [[AssignButton]]
 * [[CancelTaskButton]]
 * [[CommentButton]]
-* [[Deault]]
+* [[Default]]
 * [[OpenURLButton]]
 * [[YesNoButton]]
 * [[YesNoCommentButton]]
