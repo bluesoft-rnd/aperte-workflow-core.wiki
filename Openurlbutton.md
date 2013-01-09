@@ -1,4 +1,5 @@
-It is extension of default button, contend from url is opened. Warning! no transition is made.
+It is extension of default button, contend from url is opened in popup window. 
+Warning! no transition is made.
 
 
 ## Attributes
