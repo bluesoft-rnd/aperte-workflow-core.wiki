@@ -7,7 +7,8 @@ All the attributes are the same as in [[Default]], except:
 
 |**Attribute name**|**Type**|**Required**|**Default value**|**Description**|
 |:-----------------|:-------|:----------:|:----------------|:--------------|
-| mustAddComment| Boolean| False | False | If after confirming cancel of process, user should fill comment(true or false) 
+| mustAddComment| Boolean| False | False | If after confirming cancel of process, user should fill comment(true or false) |
+| askForCommentKey| String | False | true | Key for process Attribute, If attribute equals (true) or empty, then the comment form will be shown otherwise comment window will stay hiden  |
 
 
 ## Examples
