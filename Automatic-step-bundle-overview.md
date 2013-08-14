@@ -1,6 +1,6 @@
 Aperte Workflow provies a custom mechanism for integrating Java code into business processes. This functionality, achieved with automatic step bundles, allows to seamlessly integrate code with Aperte Workflow engine or [[Aperte Workflow Modeler]]. 
 
-Because this mechanism must be integrated with the underlying BPM engine functionality, one must provide needed bindings. Such bindings for jBPM4 are provided by [JbpmStepAction.java](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/core/jbpm-context/src/main/java/pl/net/bluesoft/rnd/pt/ext/jbpm/JbpmStepAction.java). Such approach separates automated step implementation from BPM engine details, resulting in the same steps being compatible with different BPM engines in Aperte Workflow.
+Because this mechanism must be integrated with the underlying BPM engine functionality, one must provide needed bindings. Such bindings for jBPM are provided by [JbpmStepAction.java](https://github.com/bluesoft-rnd/aperte-workflow-core/blob/master/core/jbpm-context/src/main/java/pl/net/bluesoft/rnd/pt/ext/jbpm/JbpmStepAction.java). Such approach separates automated step implementation from BPM engine details, resulting in the same steps being compatible with different BPM engines in Aperte Workflow.
 
 ## Automated step bundle headers 
 
