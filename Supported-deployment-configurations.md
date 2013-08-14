@@ -48,7 +48,7 @@ Aperte Workflow is made to run on Liferay Portal (mostly due to Liferay's awesom
 | Liferay 6.0.5 CE | OK | |
 | Liferay 6.1 CE | OK | tested on Tomcat version |
 | Liferay 6.0.12 EE | OK | tested on Tomcat version |
-| Liferay 6.1 EE | needs testing | waiting for the release of 6.1 EE|
+| Liferay 6.1 EE | POC | Our users has proven that it is possible|
 
 
 ## BPM engines
@@ -57,16 +57,13 @@ Aperte Workflow and Modeler have been designed to work with many diverse BPM eng
 
 |**BPM Engine**|**Status**|**Notes**|
 |:-------------|:---------|:--------|
-| jBPM4.4 | OK | jBPM Console works, Aperte Modeler works |
-| jBPM5| PoC | Proof of concept - please contact the team if you need jBPM5 support |
-| Activiti | todo | Is Activiti mature enough? Only BPM fox seems to support other RDBMS than Hypersonic |
-
-To use another BPM engine, it is enough to fullfill simple API - please see [https://github.com/bluesoft-rnd/aperte-workflow-core/tree/master/core/jbpm-context](jBPMv4 context) sample implementation. 
-
+| jBPM4.4 | OK | (From 3.0 beta is not supported)  |
+| jBPM5.4| OK | From 3.0 beta version. |
+| Activiti | OK| From 1.1 to 2.0 version (From 3.0 beta is not supported) |
 
 ## Java Development Kits
 
 Aperte Workflow depends mostly on Liferay's and Servlet Container/Application Server JDK compability. It has been tested and verified against:
 
-* Recent version of Oracle JDK 6 (1.6.20 and above)
+* Recent version of Oracle JDK 7 
 * IBM JDK 1.6 - support for IBM JDK is not yet available in Open Source version
