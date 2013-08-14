@@ -44,6 +44,7 @@ Aperte Workflow is a compilation of well-known, stable and mature frameworks int
 * [[Drools Step plugin]]
 * [[Email Capture plugin]]
 * [[Files Capture plugin]]
+* [[Incident Process Plugin]]
 * [[Log Step plugin]]
 * [[Mule ESB plugin]]
 * [[Process Deadlines plugin]]
