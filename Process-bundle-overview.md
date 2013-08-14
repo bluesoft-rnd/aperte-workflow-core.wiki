@@ -17,15 +17,16 @@ As the example of [[Mule ESB Plugin]] shows, it is also possible to support your
 
 
 ## Process bundle resources
-Complete process definition (for jBPM4 Aperte Workflow package) consists of multiple files
+Complete process definition consists of multiple files
 
-* processdefinition.jpdl.xml - formal definition in jPDL language, mandatory
-* processtool-config.xml - mapping between jPDL steps and Aperte Workspace user interface configuration, mandatory
+* processdefinition.bpmn20 - formal definition in BPMN 2.0 language, mandatory(Since 3.0 version)
+* processdefinition.jpdl.xml - formal definition in jPDL language, mandatory(Since 3.0 jPDL is no longer supported)
+* processtool-config.xml - mapping between jBPM steps and Aperte Workspace user interface configuration, mandatory
 * queues-config.xml - definition of task queues/groups in the process, mandatory
 * processdefinition.png - image showing process flow, optional
 * processdefinition-logo.png - small process logo displayed inside Activities Portlet, optional
 * [[roles-config.xml]] - (Since 2.0) When found in bundle, aperte creates new roles in liferay, optional 
-* process-dictionaries.xml - (Since 2.0) Dictionary which can be used in process, build with modeler, optional
+* process-dictionaries.xml -  Dictionary which can be used in process, build with modeler, optional (Only in 2.0 version)
 
 
 ## Process bundle installation
