@@ -50,6 +50,37 @@ resource.ds1.driverProperties.databaseName=aperteworkflow
 resource.ds1.driverProperties.serverName=localhost
 ```
 
+Add to _conf btm-config.properties:
+
+```
+bitronix.tm.serverId=tomcat-btm-node0
+bitronix.tm.journal.disk.logPart1Filename=${btm.root}/work/btm1.tlog
+bitronix.tm.journal.disk.logPart2Filename=${btm.root}/work/btm2.tlog
+bitronix.tm.resource.configuration=${btm.root}/conf/resources.properties
+bitronix.tm.timer.defaultTransactionTimeout=3600
+```
+
+Add to _conf server.xml:
+
+```
+<Listener className="bitronix.tm.integration.tomcat55.BTMLifecycleListener" />
+```
+Also set envairmental variable (i.e. add line to setEnv.bat/sh):
+
+```
+set CATALINA_OPTS=-Dbtm.root=%CATALINA_HOME% -Dbitronix.tm.configuration=%CATALINA_HOME%\conf\btm-config.properties<Listener className="bitronix.tm.integration.tomcat55.BTMLifecycleListener" />
+```
+
+Add some libs (i.e. add line to setEnv.bat/sh):
+
+```
+btm-2.1.0.jar
+jta-1.1.jar
+slf4j-api-1.6.0.jar
+slf4j-jdk14-1.6.0.jar
+btm-tomcat55-lifecycle-2.1.0.jar
+```
+
 #JBoss AS 5.1
 
 JBoss comes with default transaction manager, and therefore things should be much easier. But they are not. Liferay bundle comes with Jboss 5.1 without UserTransaction in JNDI scope, so it must be brought back. To do so, you have to restore following files (their contents have been taken from default jBPM 4.4 JBoss installation):
