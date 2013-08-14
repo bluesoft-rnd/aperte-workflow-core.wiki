@@ -12,7 +12,7 @@ Aperte Workflow is regularly tested against database engines listed below. Pleas
 |**Database**|**Status**|**Notes**|
 |:-----------|:---------|:--------|
 | HSQL | OK | The same version as Liferay Portal 6.0.6 CE uses |
-| PostgreSQL 8 | OK | |
+| PostgreSQL 8 | OK |From 3.0 version min 8.4 version is required JDBC drivers update is necessary |
 | PostgreSQL 9 | OK | Requires JDBC driver update for Activiti - unless you are using Liferay 6.1 |
 | MySQL 5.1 | OK | |
 | Oracle 10g | OK* | *due to a bug in jBPMv4 configuration, you have to change the type of column name\_ in table jbpm4\_lob to varchar2 |
