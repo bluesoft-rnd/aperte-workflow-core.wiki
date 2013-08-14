@@ -65,13 +65,13 @@ Add to _conf server.xml:
 ```
 <Listener className="bitronix.tm.integration.tomcat55.BTMLifecycleListener" />
 ```
-Also set envairmental variable (i.e. add line to setEnv.bat/sh):
+Also set environment variable (i.e. add line to setEnv.bat/sh):
 
 ```
 set CATALINA_OPTS=-Dbtm.root=%CATALINA_HOME% -Dbitronix.tm.configuration=%CATALINA_HOME%\conf\btm-config.properties<Listener className="bitronix.tm.integration.tomcat55.BTMLifecycleListener" />
 ```
 
-Add some libs (i.e. add line to setEnv.bat/sh):
+Add some libs to Tomcat:
 
 ```
 btm-2.1.0.jar
