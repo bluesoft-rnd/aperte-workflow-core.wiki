@@ -7,8 +7,8 @@ Incident process plugin is a demonstration plugin, which task is to present new 
 
 ## Provided components
 
-* [[ConfirmationWidget]]
-* [[OrderWidget]]
+* [[Confirmation Widget]]
+* [[Order Widget]]
 * [[SampleCustomStep]]
 
 
