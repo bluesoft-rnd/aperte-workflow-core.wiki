@@ -1,5 +1,7 @@
 This step implementation is part of [[Incident-process-plugin]]. This step is only demonstration of new way of creating user tasks, it has no attributes in modeler. All components and UI is defined inside plugin in html file with use of FreeMarker.
 
+This widget demonstrate reported step confirmation in [[Order widget]]  
+
 ## Example
 
 This examples shows how UI is declared inside jar.
