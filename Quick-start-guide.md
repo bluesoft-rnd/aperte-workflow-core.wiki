@@ -8,7 +8,7 @@ By downloading this bundle one will get preconfigured Liferay with Aperte Workfl
 * Liferay 6.0.6
 * Tomcat 6
 * HSQL Database
-* Aperte Workflow (on top of jBPM4.4)
+* Aperte Workflow (on top of jBPM 5.4)
 * Aperte Workflow Modeler
 * Vaadin Control Panel
 
