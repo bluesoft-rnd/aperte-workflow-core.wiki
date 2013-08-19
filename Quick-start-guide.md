@@ -16,7 +16,7 @@ Please note, that it is advised, to configure datasources and connection pool fo
 
 ### Step by step instructions
 
-1. Download latest bundle from [[http://sourceforge.net/projects/aperteworkflow/files/AW1.0/]].
+1. Download latest bundle from [[https://sourceforge.net/projects/aperteworkflow/files/AW2.0/]].
 2. Unpack to a new directory.
 3. Make sure nothing runs on local port 8080.
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
@@ -41,14 +41,14 @@ This bundle provides all the functionality included in _Aperte Workflow bundle_ 
 * Liferay 6.0.6
 * Tomcat 6
 * HSQL Database
-* Aperte Workflow (on top of jBPM4)
+* Aperte Workflow (on top of jBPM 5.4)
 * Sample process developed with Aperte Workflow
 * Aperte Workflow Modeler
 * Vaadin Control Panel
 
 ### Step by step instructions
 
-1. Download latest demo bundle from [[http://sourceforge.net/projects/aperteworkflow/files/AW1.0/]].
+1. Download latest demo bundle from [[https://sourceforge.net/projects/aperteworkflow/files/AW2.0/]].
 2. Unpack to a new directory.
 3. Make sure nothing runs on local port 8080.
 4. Run _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.bat_ (on Windows) or _$INSTALLATION_DIR/aperteworkflow-bundle/tomcat-6.0.29/bin/startup.sh_ (on Linux/UNIX/*BSD/AIX/etc.).
@@ -79,4 +79,3 @@ This approach assumes one has previously installed and configured Liferay Portal
 8. You can put any additional Aperte Workflow plugins (widgets, mule plugin, process definitions) into _osgi-plugins_ directory - they should be detected and deployed automatically. Or you can use administrative portlets from Liferay Control Panel to manage plugins, process definitions and process instances.
 9. To install Aperte Modeler, follow these [[instructions | Getting started with the Aperte Modeler]].
 10. Please note, that in this configuration, no plugins have been installed. You can download ready-to-use plugins from [[https://sourceforge.net/projects/aperteworkflow/files/AW1.0/plugins/]] and deploy them using Aperte Workflow Plugin Manager portlet available in Liferay Control Panel or by putting them inside of _$LIFERAY_HOME/osgi-plugins_ directory. (Since 2.0, you can change OSGI default folder: [[Changing osgi plugins and felix-cache directory ]] ) 
-
